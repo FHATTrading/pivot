@@ -62,16 +62,20 @@ td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:
 .cal td.t{white-space:nowrap}
 .cal td.w{color:#b45309;font-weight:400!important;letter-spacing:1px;white-space:nowrap;font-size:16px}
 .cal td.y{font-size:14px;color:#1f2937}
-.cal tr:nth-child(even) td{background:#f8fafc}
+.cal tr.d1 td{background:#eaf0f7}
 .cal tr.hi td.e{font-weight:800}
-.cal tr.past td{opacity:.45}
+.cal tr.past td{opacity:.5}
+.cal tr.dfirst td{border-top:2px solid #94a3b8}
+.cal-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+#calMsg{font-size:14px;font-weight:700;min-height:20px;color:#166534;margin-top:6px}
+#calSnap{display:none;max-width:100%;margin-top:10px;border:1px solid #d9dde3}
 .cal tr.today td:first-child{border-left-color:#1565C0}
 .cal tr.none td{color:#6b7280;font-style:italic}
 .cal-foot{padding:12px 18px 16px;font-size:13px;color:var(--muted)}
 .cal-foot b{color:#0f172a}
 @media(max-width:700px){.cal table{min-width:0}.cal thead{display:none}.cal tbody,.cal table{display:block}
 .cal tr{display:grid;grid-template-columns:auto auto 1fr;column-gap:10px;padding:10px 12px;border-left:5px solid #b4975a;border-bottom:1px solid #d9dde3}
-.cal tr:nth-child(even){background:#f8fafc}.cal tr.today{border-left-color:#1565C0}.cal tr.past{opacity:.45}.cal tr.past td{opacity:1}
+.cal tr.d1{background:#eaf0f7}.cal tr.today{border-left-color:#1565C0}.cal tr.past{opacity:.45}.cal tr.past td{opacity:1}
 .cal td{display:block;padding:0;border:0!important;background:none!important}
 .cal td:first-child{grid-column:1;grid-row:1}.cal td.t{grid-column:2;grid-row:1;font-weight:700}.cal td.w{grid-column:3;grid-row:1;text-align:right!important}
 .cal td.e{grid-column:1/-1;margin-top:4px;font-size:16px}.cal td.f{grid-column:1/-1;font-size:14px;color:#374151}.cal td.y{display:none}}
@@ -115,6 +119,9 @@ td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:
       <p class="cal-kick">FHAT · Week-ahead events and data, with weights</p>
       <h2 id="calTitle">Events &amp; data that can move SOXL <span id="calRange"></span></h2>
       <p class="cal-meta" id="calMeta">Loading this week's calendar…</p>
+      <div class="cal-act"><button type="button" id="calImg">Copy image</button><button type="button" class="ghost" id="calCopy">Copy table</button><button type="button" class="ghost" id="calShow">Show saveable image</button></div>
+      <div id="calMsg" role="status"></div>
+      <img id="calSnap" alt="Week-ahead calendar image (right-click or long-press to save)">
     </div>
     <div class="cal-scroll"><table id="calTb"><thead><tr><th>Date</th><th>Time (ET)</th><th>Event / Data</th><th>Forecast / Previous</th><th>Weight</th><th class="y">Why it matters for SOXL</th></tr></thead><tbody></tbody></table></div>
     <div class="cal-foot"><b>Weight:</b> ★★★★★ can set the week's direction · ★★★★ can move a single day sharply · ★★★ shapes the open or intraday rhythm · ★★ minor. Weights are rule-based by event type, not statistics. F = forecast, P = previous. <b>Sources:</b> Forex Factory weekly calendar (US releases), Nasdaq earnings calendar (chip earnings), plus hand-entered events. Updated automatically; forecasts can change before release.</div>
@@ -206,18 +213,65 @@ $('showImg').addEventListener('click',()=>{const s=$('snap');s.style.display=s.s
     rng.textContent='('+d.week_start+' to '+md(d.week_end)+')';
     meta.textContent='Data as of '+d.updated+(d.earnings_ok===false?' · earnings feed unavailable at last update':'');
     const days=[];for(let i=0;i<5;i++){const t=new Date(d.week_start+'T12:00:00Z');t.setUTCDate(t.getUTCDate()+i);days.push(t.toISOString().slice(0,10))}
-    let html='';
-    days.forEach(day=>{
+    let html='';CAL={d,days};
+    days.forEach((day,di)=>{
       const rs=d.rows.filter(r=>r.date===day);
-      const cls=(day<todayET?' past':'')+(day===todayET?' today':'');
-      if(!rs.length){html+=`<tr class="none${cls}"><td>${md(day)} ${dow(day)}</td><td class="t">—</td><td class="e">No major scheduled release</td><td class="f"></td><td class="w">—</td><td class="y">—</td></tr>`;return}
+      const cls=' d'+(di%2)+(day<todayET?' past':'')+(day===todayET?' today':'');
+      if(!rs.length){html+=`<tr class="none${cls}${di?' dfirst':''}"><td>${md(day)} ${dow(day)}</td><td class="t">—</td><td class="e">No major scheduled release</td><td class="f"></td><td class="w">—</td><td class="y">—</td></tr>`;return}
       rs.forEach(r=>{
         const w=Math.max(1,Math.min(5,r.w|0));
-        html+=`<tr class="${w>=4?'hi':''}${cls}"><td>${md(day)} ${dow(day)}</td><td class="t">${esc(r.time)}</td><td class="e">${esc(r.event)}</td><td class="f">${esc(r.fp)||'—'}</td><td class="w" aria-label="${w} of 5">${'★'.repeat(w)}${'☆'.repeat(5-w)}</td><td class="y">${esc(r.why)}</td></tr>`;
+        html+=`<tr class="${w>=4?'hi':''}${cls}${r===rs[0]&&di?' dfirst':''}"><td>${md(day)} ${dow(day)}</td><td class="t">${esc(r.time)}</td><td class="e">${esc(r.event)}</td><td class="f">${esc(r.fp)||'—'}</td><td class="w" aria-label="${w} of 5">${'★'.repeat(w)}${'☆'.repeat(5-w)}</td><td class="y">${esc(r.why)}</td></tr>`;
       });
     });
     tb.innerHTML=html;
   }).catch(()=>{meta.textContent='Calendar is temporarily unavailable.'});
+  // ---- copy: rows grouped by day, colours kept ----
+  let CAL=null;
+  const NAVY='#0f172a',GOLD='#b4975a',BAND=['#ffffff','#eaf0f7'],STAR='#b45309';
+  const cmsg=(t,bad)=>{const m=document.getElementById('calMsg');m.textContent=t;m.style.color=bad?'#b91c1c':'#166534'};
+  function flat(){const out=[];CAL.days.forEach((day,di)=>{const rs=CAL.d.rows.filter(r=>r.date===day);
+    const lab=md(day)+' '+dow(day);
+    if(!rs.length)out.push({di,first:true,c:[lab,'—','No major scheduled release','—',''],w:0,why:''});
+    rs.forEach((r,i)=>{const w=Math.max(1,Math.min(5,r.w|0));out.push({di,first:i===0,c:[lab,r.time,r.event,r.fp||'—','★'.repeat(w)+'☆'.repeat(5-w)],w,why:r.why||''})})});return out}
+  const HEAD=['Date','Time (ET)','Event / Data','Forecast / Previous','Weight','Why it matters for SOXL'];
+  function tableHTML(){
+    const td=(v,bg,x='')=>`<td bgcolor="${bg}" style="background:${bg};border:1px solid #cbd5e1;padding:6px 9px;color:#0b0b0b;font-family:Calibri,Arial,sans-serif;font-size:12pt;vertical-align:middle;${x}">${esc(v)}</td>`;
+    let h=`<table style="border-collapse:collapse;font-family:Calibri,Arial,sans-serif"><tr>`+HEAD.map(t=>`<th bgcolor="${NAVY}" style="background:${NAVY};color:#ffffff;font-weight:bold;border:1px solid ${NAVY};padding:7px 9px;text-align:left;font-family:Calibri,Arial,sans-serif;font-size:12pt">${t}</th>`).join('')+'</tr>';
+    flat().forEach(r=>{const bg=BAND[r.di%2];h+='<tr>'+td(r.c[0],bg,`font-weight:bold;border-left:5px solid ${GOLD};white-space:nowrap`)+td(r.c[1],bg,'white-space:nowrap')+td(r.c[2],bg,r.w>=4?'font-weight:bold':'')+td(r.c[3],bg)+td(r.c[4],bg,`color:${STAR};white-space:nowrap`)+td(r.why,bg,'font-size:11pt')+'</tr>'});
+    return h+'</table>'}
+  function tableText(){return [HEAD.join('\t')].concat(flat().map(r=>r.c.concat(r.why).join('\t'))).join('\n')}
+  function wrap(x,t,w){const out=[];let line='';String(t).split(' ').forEach(wd=>{const tt=line?line+' '+wd:wd;if(x.measureText(tt).width>w&&line){out.push(line);line=wd}else line=tt});if(line)out.push(line);return out.length?out:['']}
+  function drawImg(){
+    const S=2,W=1500,COL=[130,120,330,300,130,490],PAD=12,LH=24,cv=document.createElement('canvas'),x=cv.getContext('2d');
+    const F=(wt,sz)=>`${wt} ${sz}px "Schibsted Grotesk",Arial,sans-serif`;
+    const rows=flat().map(r=>{const cells=r.c.concat(r.why);const lines=cells.map((v,i)=>{x.font=F(i===0||(i===2&&r.w>=4)?800:500,i===5?16:18);return i===4?[v]:wrap(x,v,COL[i]-2*PAD)});return {...r,lines,h:Math.max(...lines.map(l=>l.length))*LH+2*PAD}});
+    const TOP=110,HH=48,FOOT=56,H=TOP+HH+rows.reduce((a,r)=>a+r.h,0)+FOOT;
+    cv.width=W*S;cv.height=H*S;x.scale(S,S);x.fillStyle='#fff';x.fillRect(0,0,W,H);x.textBaseline='middle';
+    let lx=24;if(LOGO.complete&&LOGO.naturalWidth){const lh=70;x.drawImage(LOGO,24,16,lh*LOGO.naturalWidth/LOGO.naturalHeight,lh);lx=24+lh*LOGO.naturalWidth/LOGO.naturalHeight+16}
+    x.fillStyle='#a8873f';x.font=F(800,15);x.fillText('FHAT · Week-ahead events and data, with weights',lx,34);
+    x.fillStyle='#0b0b0b';x.font=F(900,30);x.fillText('Events & data that can move SOXL '+rng.textContent,lx,68);
+    x.fillStyle=GOLD;x.fillRect(24,98,W-48,3);
+    let y=TOP;x.fillStyle=NAVY;x.fillRect(0,y,W,HH);x.fillStyle='#fff';x.font=F(800,18);let cx=0;HEAD.forEach((t,i)=>{x.fillText(t,cx+PAD,y+HH/2);cx+=COL[i]});y+=HH;
+    rows.forEach(r=>{x.fillStyle=BAND[r.di%2];x.fillRect(0,y,W,r.h);
+      x.fillStyle=r.first&&r.di?'#94a3b8':'#d9dde3';x.fillRect(0,y,W,r.first&&r.di?2:1);
+      x.fillStyle=GOLD;x.fillRect(0,y,6,r.h);
+      let cx=0;r.lines.forEach((ls,i)=>{const bold=i===0||(i===2&&r.w>=4);x.font=F(bold?800:500,i===5?16:i===4?20:18);x.fillStyle=i===4?STAR:i===5?'#1f2937':'#0b0b0b';
+        const y0=y+r.h/2-(ls.length-1)*LH/2;ls.forEach((l,k)=>x.fillText(l,cx+PAD+(i===0?6:0),y0+k*LH));cx+=COL[i]});
+      y+=r.h});
+    x.fillStyle='#d9dde3';x.fillRect(0,y,W,1);
+    x.fillStyle='#4b5563';x.font=F(600,15);x.fillText('Weights are rule-based by event type, not statistics. F = forecast, P = previous. '+meta.textContent+'  ·  fhattrading.github.io/pivot',24,y+FOOT/2);
+    x.strokeStyle='#0b0b0b';x.lineWidth=3;x.strokeRect(1.5,1.5,W-3,H-3);
+    return cv}
+  const LOGO=new Image();try{const m=[...document.scripts].map(s=>s.text).join('').match(/LOGO\.src='(data:image\/[^']+)'/);if(m)LOGO.src=m[1]}catch(e){}
+  document.getElementById('calCopy').addEventListener('click',async()=>{
+    if(!CAL)return;const html=tableHTML(),txt=tableText();
+    try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([txt],{type:'text/plain'})})]);cmsg('Table copied with colours — paste into PowerPoint, Word or Excel')}
+    catch(e){const box=document.createElement('div');box.innerHTML=html;box.style.cssText='position:fixed;left:-9999px';document.body.appendChild(box);const rg=document.createRange();rg.selectNode(box);const sl=getSelection();sl.removeAllRanges();sl.addRange(rg);const ok=document.execCommand('copy');sl.removeAllRanges();box.remove();cmsg(ok?'Table copied with colours':'Copy blocked by the browser; use Copy image',!ok)}});
+  document.getElementById('calImg').addEventListener('click',async()=>{
+    if(!CAL)return;const cv=drawImg();document.getElementById('calSnap').src=cv.toDataURL('image/png');
+    try{const b=await new Promise(r=>cv.toBlob(r,'image/png'));await navigator.clipboard.write([new ClipboardItem({'image/png':b})]);cmsg('Image copied — paste it anywhere')}
+    catch(e){document.getElementById('calSnap').style.display='block';cmsg('Image copy not supported here; right-click or long-press the image below to save',true)}});
+  document.getElementById('calShow').addEventListener('click',()=>{if(!CAL)return;const s=document.getElementById('calSnap');if(s.style.display!=='block'){s.src=drawImg().toDataURL('image/png');s.style.display='block'}else s.style.display='none'});
 })();
 
 // GoatCounter: visits and calculations (only on the public site)
