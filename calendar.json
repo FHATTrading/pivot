@@ -1,41 +1,107 @@
-name: Update SOXL week-ahead calendar and AI earnings
-
-on:
-  schedule:
-    - cron: '17 */6 * * *'   # every 6 hours (UTC)
-  workflow_dispatch:          # "Run workflow" button for a manual refresh
-  push:
-    paths:
-      - calendar_manual.json
-      - scripts/build_calendar.py
-      - scripts/build_ai_earnings.py
-
-permissions:
-  contents: write
-
-concurrency:
-  group: calendar
-  cancel-in-progress: false
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Build calendar.json
-        continue-on-error: true
-        run: python3 scripts/build_calendar.py
-      - name: Build ai_earnings.json
-        continue-on-error: true
-        run: python3 scripts/build_ai_earnings.py
-      - name: Commit if changed
-        run: |
-          if git diff --quiet -- calendar.json ai_earnings.json; then echo "No change"; exit 0; fi
-          git config user.name "fhat-calendar-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add calendar.json ai_earnings.json
-          git commit -m "Update calendars"
-          git push
+{
+ "week_start": "2026-11-30",
+ "week_end": "2026-12-04",
+ "updated": "2026-11-30 14:17 ET",
+ "earnings_ok": true,
+ "rows": [
+  {
+   "date": "2026-12-01",
+   "time": "10:00",
+   "event": "ISM Manufacturing PMI; Prices",
+   "fp": "PMI F 55.2 / P 55.5; Prices F 71.1 / P 75.2",
+   "w": 3,
+   "why": "Activity and price components move rate expectations; the 10:00 release lands just after the open.",
+   "src": "ff"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:00",
+   "event": "JOLTS job openings",
+   "fp": "F 7.49M / P 7.52M",
+   "w": 2,
+   "why": "Labor-demand data; usually secondary to other 10:00 releases.",
+   "src": "ff"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "After close",
+   "event": "Marvell (MRVL) earnings",
+   "fp": "EPS est. $0.79",
+   "w": 4,
+   "why": "Direct read on chip demand; after-hours move carries into the next open.",
+   "src": "nasdaq"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "After close",
+   "event": "Credo (CRDO) earnings",
+   "fp": "EPS est. $1.03",
+   "w": 3,
+   "why": "Direct read on chip demand; after-hours move carries into the next open.",
+   "src": "nasdaq"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "TBA",
+   "event": "Jensen Huang closed-door interview, three House committees",
+   "fp": "Closed-door; transcript",
+   "w": 4,
+   "why": "NVIDIA headline risk on export controls and national security; can spill over to the whole chip sector intraday or after hours.",
+   "src": "manual"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "08:15",
+   "event": "ADP private payrolls",
+   "fp": "F 80K / P 86K",
+   "w": 3,
+   "why": "Payrolls preview; pre-market move.",
+   "src": "ff"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "TBA",
+   "event": "NVIDIA GC Tim Teter closed-door House interview",
+   "fp": "Closed-door; transcript",
+   "w": 3,
+   "why": "Continues the NVIDIA export-control headline risk.",
+   "src": "manual"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "08:30",
+   "event": "Initial jobless claims",
+   "fp": "F 188K / P 189K",
+   "w": 2,
+   "why": "Weekly labor data; usually limited impact.",
+   "src": "ff"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:00",
+   "event": "ISM Services PMI",
+   "fp": "F 54.6 / P 54.5",
+   "w": 3,
+   "why": "Services activity and prices move rate expectations; the 10:00 release lands just after the open.",
+   "src": "ff"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "08:30",
+   "event": "Nonfarm Payrolls, Unemployment Rate, Avg Hourly Earnings",
+   "fp": "NFP F 92K / P 165K; UR F 4.1% / P 4.1%; AHE F 0.3% / P 0.4%",
+   "w": 5,
+   "why": "Highest-weight release of the week: resets rate expectations. 08:30 pre-market gap risk.",
+   "src": "ff"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:00",
+   "event": "UoM consumer sentiment; inflation expectations",
+   "fp": "Sentiment F 53.1 / P 51.0; Infl. exp. F — / P 4.3%",
+   "w": 2,
+   "why": "Sentiment and inflation expectations; 10:00 release.",
+   "src": "ff"
+  }
+ ]
+}
