@@ -1,0 +1,279 @@
+{
+ "start": "2026-11-30",
+ "end": "2027-02-26",
+ "updated": "2026-11-30 13:58 ET",
+ "updated_iso": "2026-11-30T13:58-05:00",
+ "ok": true,
+ "rows": [
+  {
+   "date": "2026-12-01",
+   "time": "After close",
+   "event": "Marvell (MRVL) earnings",
+   "sym": "MRVL",
+   "fp": "EPS est. $0.79",
+   "w": 4,
+   "why": "Direct read on AI chip demand; can move the whole chip sector; after-hours move carries into the next open.",
+   "est": false
+  },
+  {
+   "date": "2026-12-02",
+   "time": "After close",
+   "event": "Salesforce (CRM) earnings",
+   "sym": "CRM",
+   "fp": "EPS est. $2.41",
+   "w": 3,
+   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals; after-hours move carries into the next open.",
+   "est": false
+  },
+  {
+   "date": "2026-12-02",
+   "time": "After close",
+   "event": "Snowflake (SNOW) earnings",
+   "sym": "SNOW",
+   "fp": "EPS est. ($0.32)",
+   "w": 2,
+   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals; after-hours move carries into the next open.",
+   "est": false
+  },
+  {
+   "date": "2026-12-09",
+   "time": "After close",
+   "event": "Broadcom (AVGO) earnings",
+   "sym": "AVGO",
+   "fp": "EPS est. $3.45",
+   "w": 4,
+   "why": "Direct read on AI chip demand; can move the whole chip sector; after-hours move carries into the next open.",
+   "est": false
+  },
+  {
+   "date": "2026-12-09",
+   "time": "After close",
+   "event": "Adobe (ADBE) earnings",
+   "sym": "ADBE",
+   "fp": "EPS est. $5.11",
+   "w": 2,
+   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals; after-hours move carries into the next open.",
+   "est": false
+  },
+  {
+   "date": "2026-12-14",
+   "time": "After close",
+   "event": "Oracle (ORCL) earnings",
+   "sym": "ORCL",
+   "fp": "EPS est. $1.56",
+   "w": 3,
+   "why": "AI capex guidance sets the demand outlook for GPUs, custom chips and memory; can move the whole chip sector; after-hours move carries into the next open.",
+   "est": false
+  },
+  {
+   "date": "2026-12-17",
+   "time": "After close",
+   "event": "Micron (MU) earnings",
+   "sym": "MU",
+   "fp": "EPS est. $37.95",
+   "w": 4,
+   "why": "Direct read on AI chip demand; can move the whole chip sector; after-hours move carries into the next open.",
+   "est": false
+  },
+  {
+   "date": "2027-01-21",
+   "time": "TBA",
+   "event": "TSMC (TSM) earnings",
+   "sym": "TSM",
+   "fp": "EPS est. $5.17",
+   "w": 4,
+   "why": "Direct read on AI chip demand; can move the whole chip sector; time not confirmed.",
+   "est": false
+  },
+  {
+   "date": "2027-01-27",
+   "time": "Est.",
+   "event": "Microsoft (MSFT) earnings",
+   "sym": "MSFT",
+   "fp": "Not yet announced; last year 01-28",
+   "w": 5,
+   "why": "AI capex guidance sets the demand outlook for GPUs, custom chips and memory; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-01-27",
+   "time": "Est.",
+   "event": "Meta (META) earnings",
+   "sym": "META",
+   "fp": "Not yet announced; last year 01-28",
+   "w": 5,
+   "why": "AI capex guidance sets the demand outlook for GPUs, custom chips and memory; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-01-27",
+   "time": "Est.",
+   "event": "ASML (ASML) earnings",
+   "sym": "ASML",
+   "fp": "Not yet announced; last year 01-28",
+   "w": 4,
+   "why": "Direct read on AI chip demand; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-01-27",
+   "time": "Est.",
+   "event": "Tesla (TSLA) earnings",
+   "sym": "TSLA",
+   "fp": "Not yet announced; last year 01-28",
+   "w": 3,
+   "why": "Mega-cap index weight; AI plans and spending shape Nasdaq risk appetite. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-01-27",
+   "time": "Est.",
+   "event": "ServiceNow (NOW) earnings",
+   "sym": "NOW",
+   "fp": "Not yet announced; last year 01-28",
+   "w": 3,
+   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-01-27",
+   "time": "Est.",
+   "event": "IBM (IBM) earnings",
+   "sym": "IBM",
+   "fp": "Not yet announced; last year 01-28",
+   "w": 2,
+   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-01-28",
+   "time": "Est.",
+   "event": "Apple (AAPL) earnings",
+   "sym": "AAPL",
+   "fp": "Not yet announced; last year 01-29",
+   "w": 3,
+   "why": "Mega-cap index weight; AI plans and spending shape Nasdaq risk appetite. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-01",
+   "time": "Est.",
+   "event": "Palantir (PLTR) earnings",
+   "sym": "PLTR",
+   "fp": "Not yet announced; last year 02-02",
+   "w": 3,
+   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-02",
+   "time": "Est.",
+   "event": "AMD (AMD) earnings",
+   "sym": "AMD",
+   "fp": "Not yet announced; last year 02-03",
+   "w": 4,
+   "why": "Direct read on AI chip demand; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-02",
+   "time": "Est.",
+   "event": "Super Micro (SMCI) earnings",
+   "sym": "SMCI",
+   "fp": "Not yet announced; last year 02-03",
+   "w": 3,
+   "why": "AI data-center build-out (networking, servers, power); read-through to chip orders. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-03",
+   "time": "Est.",
+   "event": "Alphabet (GOOGL) earnings",
+   "sym": "GOOGL",
+   "fp": "Not yet announced; last year 02-04",
+   "w": 5,
+   "why": "AI capex guidance sets the demand outlook for GPUs, custom chips and memory; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-03",
+   "time": "Est.",
+   "event": "Arm (ARM) earnings",
+   "sym": "ARM",
+   "fp": "Not yet announced; last year 02-04",
+   "w": 3,
+   "why": "Direct read on AI chip demand; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-04",
+   "time": "Est.",
+   "event": "Amazon (AMZN) earnings",
+   "sym": "AMZN",
+   "fp": "Not yet announced; last year 02-05",
+   "w": 5,
+   "why": "AI capex guidance sets the demand outlook for GPUs, custom chips and memory; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-10",
+   "time": "Est.",
+   "event": "Vertiv (VRT) earnings",
+   "sym": "VRT",
+   "fp": "Not yet announced; last year 02-11",
+   "w": 3,
+   "why": "AI data-center build-out (networking, servers, power); read-through to chip orders. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-10",
+   "time": "Est.",
+   "event": "Cisco (CSCO) earnings",
+   "sym": "CSCO",
+   "fp": "Not yet announced; last year 02-11",
+   "w": 3,
+   "why": "AI data-center build-out (networking, servers, power); read-through to chip orders. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-11",
+   "time": "Est.",
+   "event": "Arista Networks (ANET) earnings",
+   "sym": "ANET",
+   "fp": "Not yet announced; last year 02-12",
+   "w": 3,
+   "why": "AI data-center build-out (networking, servers, power); read-through to chip orders. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-24",
+   "time": "Est.",
+   "event": "NVIDIA (NVDA) earnings",
+   "sym": "NVDA",
+   "fp": "Not yet announced; last year 02-25",
+   "w": 5,
+   "why": "Direct read on AI chip demand; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-25",
+   "time": "Est.",
+   "event": "Dell (DELL) earnings",
+   "sym": "DELL",
+   "fp": "Not yet announced; last year 02-26",
+   "w": 3,
+   "why": "AI data-center build-out (networking, servers, power); read-through to chip orders. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-25",
+   "time": "Est.",
+   "event": "CoreWeave (CRWV) earnings",
+   "sym": "CRWV",
+   "fp": "Not yet announced; last year 02-26",
+   "w": 3,
+   "why": "AI data-center build-out (networking, servers, power); read-through to chip orders. Date estimated from last year.",
+   "est": true
+  }
+ ]
+}

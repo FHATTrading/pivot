@@ -79,7 +79,17 @@ td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:
 .cal td{display:block;padding:0;border:0!important;background:none!important}
 .cal td:first-child{grid-column:1;grid-row:1}.cal td.t{grid-column:2;grid-row:1;font-weight:700}.cal td.w{grid-column:3;grid-row:1;text-align:right!important}
 .cal td.e{grid-column:1/-1;margin-top:4px;font-size:16px}.cal td.f{grid-column:1/-1;font-size:14px;color:#374151}.cal td.y{display:none}}
+.links{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 18px}
+.links span{font-size:13px;font-weight:800;color:#a8873f;margin-right:2px}
+.links a{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:2px solid #b4975a;border-radius:999px;background:#fff;color:#0f172a;font-weight:800;font-size:14px;text-decoration:none;line-height:1.2}
+.links a:hover{background:#0f172a;color:#fff;border-color:#0f172a}
+.links a i{font-style:normal;font-size:12px;font-weight:900;color:#fff;border-radius:4px;padding:1px 5px}
+.links.foot{justify-content:center;margin:22px 0 0}
+@media(max-width:700px){.links span{flex-basis:100%}.links a{padding:5px 10px;font-size:13px}}
 .cal th:nth-child(3){min-width:220px}
+.cal tr.est td.e,.cal tr.est td.f{font-style:italic}
+.cal tr.est td.t{color:#b45309;font-weight:800}
+
 @media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}.ladder{order:2}}
 </style>
 </head>
@@ -87,6 +97,12 @@ td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:
 <div class="wrap">
   <h1>Free Pivot Point Calculator</h1>
   <p class="sub">Enter the prior regular session's High, Low and Close, get the next session's pivot levels with midpoints.</p>
+  <nav class="links" aria-label="FHAT links"><span>FHAT research &amp; channels:</span>
+    <a href="https://www.youtube.com/@AskAI1st" target="_blank" rel="noopener"><i style="background:#e11d1d">▶</i>YouTube</a>
+    <a href="https://www.linkedin.com/in/yingshan-han-b00088249/" target="_blank" rel="noopener"><i style="background:#0a66c2">in</i>LinkedIn</a>
+    <a href="https://zenodo.org/search?q=creators.name%3A%22Han%2C%20Yingshan%22&amp;sort=newest" target="_blank" rel="noopener"><i style="background:#1f5fa8">Z</i>Zenodo reports</a>
+    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7644358" target="_blank" rel="noopener"><i style="background:#0f3d6e">SSRN</i>SSRN paper</a>
+  </nav>
   <div class="grid">
     <div class="card ladder">
       <canvas id="cv" aria-label="Pivot ladder chart"></canvas>
@@ -126,12 +142,30 @@ td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:
     <div class="cal-scroll"><table id="calTb"><thead><tr><th>Date</th><th>Time (ET)</th><th>Event / Data</th><th>Forecast / Previous</th><th>Weight</th><th class="y">Why it matters for SOXL</th></tr></thead><tbody></tbody></table></div>
     <div class="cal-foot"><b>Weight:</b> ★★★★★ can set the week's direction · ★★★★ can move a single day sharply · ★★★ shapes the open or intraday rhythm · ★★ minor. Weights are rule-based by event type, not statistics. F = forecast, P = previous. <b>Sources:</b> Forex Factory weekly calendar (US releases), Nasdaq earnings calendar (chip earnings), plus hand-entered events. Updated automatically; forecasts can change before release.</div>
   </section>
+  <section class="card cal" id="ai" aria-labelledby="aiTitle">
+    <div class="cal-hd">
+      <p class="cal-kick">FHAT · AI earnings ahead, with weights</p>
+      <h2 id="aiTitle">AI earnings that can move SOXL <span id="aiRange"></span></h2>
+      <p class="cal-meta" id="aiMeta">Loading AI earnings dates…</p>
+      <div class="cal-act"><button type="button" id="aiImg">Copy image</button><button type="button" class="ghost" id="aiCopy">Copy table</button><button type="button" class="ghost" id="aiShow">Show saveable image</button></div>
+      <div id="aiMsg" role="status" style="font-size:14px;font-weight:700;min-height:20px;color:#166534;margin-top:6px"></div>
+      <img id="aiSnap" alt="AI earnings calendar image (right-click or long-press to save)" style="display:none;max-width:100%;margin-top:10px;border:1px solid #d9dde3">
+    </div>
+    <div class="cal-scroll"><table id="aiTb"><thead><tr><th>Date</th><th>Time (ET)</th><th>Company</th><th>EPS est. / Status</th><th>Weight</th><th class="y">Why it matters for SOXL</th></tr></thead><tbody></tbody></table></div>
+    <div class="cal-foot"><b>Weight:</b> ★★★★★ can set the week's direction for chips · ★★★★ can move a single day sharply · ★★★ shapes the open or intraday rhythm · ★★ minor. Weights are rule-based by company tier, not statistics. <b>Est.</b> = date not yet announced, estimated from the same quarter last year (same weekday); it is replaced by the confirmed date once published. Weeks without AI earnings are not shown. <b>Sources:</b> Nasdaq earnings calendar and earnings history. Updated automatically.</div>
+  </section>
   <section class="card about" style="margin-top:24px">
     <h2 style="margin:0 0 8px;font-size:20px">What is Pivot Ladder?</h2>
     <p class="note" style="font-size:15px;color:#1f2937">Pivot Ladder is a free stock pivot point calculator for day traders. It uses the classic (floor) pivot point formula on the prior regular session's High, Low and Close, and lists the pivot point (PP), resistance levels R1–R4 and support levels S1–S4, with the midpoint between every pair of adjacent levels. Use it for stocks, ETFs and leveraged ETFs such as SOXL and SOXS.</p>
     <h2 style="margin:16px 0 8px;font-size:20px">How to use the pivot point calculator</h2>
     <p class="note" style="font-size:15px;color:#1f2937">1. Enter the ticker and the trading date. 2. Enter the prior session's High, Low and Close. 3. Read the support and resistance ladder, then copy the image or the values for your trading plan.</p>
   </section>
+  <nav class="links foot" aria-label="FHAT links"><span>FHAT research &amp; channels:</span>
+    <a href="https://www.youtube.com/@AskAI1st" target="_blank" rel="noopener"><i style="background:#e11d1d">▶</i>YouTube</a>
+    <a href="https://www.linkedin.com/in/yingshan-han-b00088249/" target="_blank" rel="noopener"><i style="background:#0a66c2">in</i>LinkedIn</a>
+    <a href="https://zenodo.org/search?q=creators.name%3A%22Han%2C%20Yingshan%22&amp;sort=newest" target="_blank" rel="noopener"><i style="background:#1f5fa8">Z</i>Zenodo reports</a>
+    <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7644358" target="_blank" rel="noopener"><i style="background:#0f3d6e">SSRN</i>SSRN paper</a>
+  </nav>
   <p class="note" style="text-align:center;margin-top:24px">For reference only; not investment advice. © FHAT Project</p>
   <p class="note" id="gcStats" style="text-align:center;margin-top:6px;display:none"></p>
 </div>
@@ -272,6 +306,75 @@ $('showImg').addEventListener('click',()=>{const s=$('snap');s.style.display=s.s
     try{const b=await new Promise(r=>cv.toBlob(r,'image/png'));await navigator.clipboard.write([new ClipboardItem({'image/png':b})]);cmsg('Image copied — paste it anywhere')}
     catch(e){document.getElementById('calSnap').style.display='block';cmsg('Image copy not supported here; right-click or long-press the image below to save',true)}});
   document.getElementById('calShow').addEventListener('click',()=>{if(!CAL)return;const s=document.getElementById('calSnap');if(s.style.display!=='block'){s.src=drawImg().toDataURL('image/png');s.style.display='block'}else s.style.display='none'});
+})();
+
+// AI earnings ahead (ai_earnings.json is rebuilt by a GitHub Action)
+(function(){
+  const $=id=>document.getElementById(id);
+  const tb=document.querySelector('#aiTb tbody'),meta=$('aiMeta'),rng=$('aiRange');
+  const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const DAY=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  const md=iso=>iso.slice(5),dow=iso=>DAY[new Date(iso+'T12:00:00Z').getUTCDay()];
+  const monday=iso=>{const t=new Date(iso+'T12:00:00Z');t.setUTCDate(t.getUTCDate()-((t.getUTCDay()+6)%7));return t.toISOString().slice(0,10)};
+  const nowET=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}));
+  const todayET=nowET.getFullYear()+'-'+String(nowET.getMonth()+1).padStart(2,'0')+'-'+String(nowET.getDate()).padStart(2,'0');
+  let AI=null;
+  const NAVY='#0f172a',GOLD='#b4975a',BAND=['#ffffff','#eaf0f7'],STAR='#b45309';
+  function flat(){const wk=[];AI.rows.forEach(r=>{const m=monday(r.date);if(!wk.includes(m))wk.push(m)});
+    return AI.rows.map((r,i)=>{const wi=wk.indexOf(monday(r.date)),prev=AI.rows[i-1];const w=Math.max(1,Math.min(5,r.w|0));
+      return {r,wi,first:!prev||monday(prev.date)!==monday(r.date),w,est:!!r.est,c:[md(r.date)+' '+dow(r.date),r.time,r.event,r.fp||'—','★'.repeat(w)+'☆'.repeat(5-w)],why:r.why||''}})}
+  fetch('ai_earnings.json?v='+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+    AI=d;rng.textContent='('+d.start+' to '+md(d.end)+')';
+    meta.textContent='Data as of '+d.updated+(d.ok===false?' · part of the Nasdaq feed was unavailable at last update':'');
+    let html='';
+    flat().forEach((x,i)=>{const r=x.r;
+      const cls=' d'+(x.wi%2)+(x.first&&i?' dfirst':'')+(r.date<todayET?' past':'')+(r.date===todayET?' today':'')+(x.est?' est':'')+(x.w>=4?' hi':'');
+      html+=`<tr class="${cls.trim()}"><td>${x.c[0]}</td><td class="t">${esc(r.time)}</td><td class="e">${esc(r.event)}</td><td class="f">${esc(x.c[3])}</td><td class="w" aria-label="${x.w} of 5">${x.c[4]}</td><td class="y">${esc(x.why)}</td></tr>`});
+    tb.innerHTML=html||'<tr class="none"><td>—</td><td class="t">—</td><td class="e">No AI earnings in the next 13 weeks</td><td class="f"></td><td class="w">—</td><td class="y">—</td></tr>';
+  }).catch(()=>{meta.textContent='AI earnings dates are temporarily unavailable.'});
+  const amsg=(t,bad)=>{const m=$('aiMsg');m.textContent=t;m.style.color=bad?'#b91c1c':'#166534'};
+  const HEAD=['Date','Time (ET)','Company','EPS est. / Status','Weight','Why it matters for SOXL'];
+  function tableHTML(){
+    const td=(v,bg,x='')=>`<td bgcolor="${bg}" style="background:${bg};border:1px solid #cbd5e1;padding:6px 9px;color:#0b0b0b;font-family:Calibri,Arial,sans-serif;font-size:12pt;vertical-align:middle;${x}">${esc(v)}</td>`;
+    let h=`<table style="border-collapse:collapse;font-family:Calibri,Arial,sans-serif"><tr>`+HEAD.map(t=>`<th bgcolor="${NAVY}" style="background:${NAVY};color:#ffffff;font-weight:bold;border:1px solid ${NAVY};padding:7px 9px;text-align:left;font-family:Calibri,Arial,sans-serif;font-size:12pt">${t}</th>`).join('')+'</tr>';
+    flat().forEach(x=>{const bg=BAND[x.wi%2],it=x.est?'font-style:italic;':'';h+='<tr>'+td(x.c[0],bg,`font-weight:bold;border-left:5px solid ${GOLD};white-space:nowrap`)+td(x.c[1],bg,'white-space:nowrap;'+(x.est?`color:${STAR};font-weight:bold`:''))+td(x.c[2],bg,it+(x.w>=4?'font-weight:bold':''))+td(x.c[3],bg,it)+td(x.c[4],bg,`color:${STAR};white-space:nowrap`)+td(x.why,bg,'font-size:11pt')+'</tr>'});
+    return h+'</table>'}
+  function tableText(){return [HEAD.join('\t')].concat(flat().map(x=>x.c.concat(x.why).join('\t'))).join('\n')}
+  function wrap(x,t,w){const out=[];let line='';String(t).split(' ').forEach(wd=>{const tt=line?line+' '+wd:wd;if(x.measureText(tt).width>w&&line){out.push(line);line=wd}else line=tt});if(line)out.push(line);return out.length?out:['']}
+  const LOGO=new Image();try{const m=[...document.scripts].map(s=>s.text).join('').match(/LOGO\.src='(data:image\/[^']+)'/);if(m)LOGO.src=m[1]}catch(e){}
+  function drawImg(){
+    const S=2,W=1500,COL=[130,120,300,300,130,520],PAD=12,LH=24,cv=document.createElement('canvas'),x=cv.getContext('2d');
+    const F=(wt,sz,it)=>`${it?'italic ':''}${wt} ${sz}px "Schibsted Grotesk",Arial,sans-serif`;
+    const rows=flat().map(r=>{const cells=r.c.concat(r.why);const lines=cells.map((v,i)=>{x.font=F(i===0||(i===2&&r.w>=4)?800:500,i===5?16:18,r.est&&(i===2||i===3));return i===4?[v]:wrap(x,v,COL[i]-2*PAD)});return {...r,lines,h:Math.max(...lines.map(l=>l.length))*LH+2*PAD}});
+    const TOP=110,HH=48,FOOT=80,H=TOP+HH+rows.reduce((a,r)=>a+r.h,0)+FOOT;
+    cv.width=W*S;cv.height=H*S;x.scale(S,S);x.fillStyle='#fff';x.fillRect(0,0,W,H);x.textBaseline='middle';
+    let lx=24;if(LOGO.complete&&LOGO.naturalWidth){const lh=70;x.drawImage(LOGO,24,16,lh*LOGO.naturalWidth/LOGO.naturalHeight,lh);lx=24+lh*LOGO.naturalWidth/LOGO.naturalHeight+16}
+    x.fillStyle='#a8873f';x.font=F(800,15);x.fillText('FHAT · AI earnings ahead, with weights',lx,34);
+    x.fillStyle='#0b0b0b';x.font=F(900,30);x.fillText('AI earnings that can move SOXL '+rng.textContent,lx,68);
+    x.fillStyle=GOLD;x.fillRect(24,98,W-48,3);
+    let y=TOP;x.fillStyle=NAVY;x.fillRect(0,y,W,HH);x.fillStyle='#fff';x.font=F(800,18);let cx=0;HEAD.forEach((t,i)=>{x.fillText(t,cx+PAD,y+HH/2);cx+=COL[i]});y+=HH;
+    rows.forEach((r,k)=>{x.fillStyle=BAND[r.wi%2];x.fillRect(0,y,W,r.h);
+      const sep=r.first&&k;x.fillStyle=sep?'#94a3b8':'#d9dde3';x.fillRect(0,y,W,sep?2:1);
+      x.fillStyle=GOLD;x.fillRect(0,y,6,r.h);
+      let cx=0;r.lines.forEach((ls,i)=>{const bold=i===0||(i===2&&r.w>=4)||(i===1&&r.est);x.font=F(bold?800:500,i===5?16:i===4?20:18,r.est&&(i===2||i===3));
+        x.fillStyle=i===4||(i===1&&r.est)?STAR:i===5?'#1f2937':'#0b0b0b';
+        const y0=y+r.h/2-(ls.length-1)*LH/2;ls.forEach((l,j)=>x.fillText(l,cx+PAD+(i===0?6:0),y0+j*LH));cx+=COL[i]});
+      y+=r.h});
+    x.fillStyle='#d9dde3';x.fillRect(0,y,W,1);
+    x.fillStyle='#4b5563';x.font=F(600,15);
+    x.fillText('Weights are rule-based by company tier, not statistics. Est. = not yet announced; estimated from the same quarter last year.',24,y+FOOT/2-12);
+    x.fillText(meta.textContent+'  ·  Source: Nasdaq  ·  fhattrading.github.io/pivot',24,y+FOOT/2+12);
+    x.strokeStyle='#0b0b0b';x.lineWidth=3;x.strokeRect(1.5,1.5,W-3,H-3);
+    return cv}
+  $('aiCopy').addEventListener('click',async()=>{
+    if(!AI)return;const html=tableHTML(),txt=tableText();
+    try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([txt],{type:'text/plain'})})]);amsg('Table copied with colours — paste into PowerPoint, Word or Excel')}
+    catch(e){const box=document.createElement('div');box.innerHTML=html;box.style.cssText='position:fixed;left:-9999px';document.body.appendChild(box);const rg=document.createRange();rg.selectNode(box);const sl=getSelection();sl.removeAllRanges();sl.addRange(rg);const ok=document.execCommand('copy');sl.removeAllRanges();box.remove();amsg(ok?'Table copied with colours':'Copy blocked by the browser; use Copy image',!ok)}});
+  $('aiImg').addEventListener('click',async()=>{
+    if(!AI)return;const cv=drawImg();$('aiSnap').src=cv.toDataURL('image/png');
+    try{const b=await new Promise(r=>cv.toBlob(r,'image/png'));await navigator.clipboard.write([new ClipboardItem({'image/png':b})]);amsg('Image copied — paste it anywhere')}
+    catch(e){$('aiSnap').style.display='block';amsg('Image copy not supported here; right-click or long-press the image below to save',true)}});
+  $('aiShow').addEventListener('click',()=>{if(!AI)return;const s=$('aiSnap');if(s.style.display!=='block'){s.src=drawImg().toDataURL('image/png');s.style.display='block'}else s.style.display='none'});
 })();
 
 // GoatCounter: visits and calculations (only on the public site)
