@@ -1,14 +1,14 @@
 {
  "week_start": "2026-11-30",
  "week_end": "2026-12-04",
- "updated": "2026-11-30 14:17 ET",
+ "updated": "2026-11-30 20:57 ET",
  "earnings_ok": true,
  "rows": [
   {
    "date": "2026-12-01",
    "time": "10:00",
    "event": "ISM Manufacturing PMI; Prices",
-   "fp": "PMI F 55.2 / P 55.5; Prices F 71.1 / P 75.2",
+   "fp": "PMI F 55.0 / P 55.5; Prices F 71.4 / P 75.2",
    "w": 3,
    "why": "Activity and price components move rate expectations; the 10:00 release lands just after the open.",
    "src": "ff"
@@ -17,7 +17,7 @@
    "date": "2026-12-01",
    "time": "10:00",
    "event": "JOLTS job openings",
-   "fp": "F 7.49M / P 7.52M",
+   "fp": "F 7.44M / P 7.52M",
    "w": 2,
    "why": "Labor-demand data; usually secondary to other 10:00 releases.",
    "src": "ff"
@@ -71,7 +71,7 @@
    "date": "2026-12-03",
    "time": "08:30",
    "event": "Initial jobless claims",
-   "fp": "F 188K / P 189K",
+   "fp": "F 190K / P 189K",
    "w": 2,
    "why": "Weekly labor data; usually limited impact.",
    "src": "ff"
@@ -89,7 +89,7 @@
    "date": "2026-12-04",
    "time": "08:30",
    "event": "Nonfarm Payrolls, Unemployment Rate, Avg Hourly Earnings",
-   "fp": "NFP F 92K / P 165K; UR F 4.1% / P 4.1%; AHE F 0.3% / P 0.4%",
+   "fp": "NFP F 94K / P 165K; UR F 4.1% / P 4.1%; AHE F 0.3% / P 0.4%",
    "w": 5,
    "why": "Highest-weight release of the week: resets rate expectations. 08:30 pre-market gap risk.",
    "src": "ff"
@@ -98,7 +98,7 @@
    "date": "2026-12-04",
    "time": "10:00",
    "event": "UoM consumer sentiment; inflation expectations",
-   "fp": "Sentiment F 53.1 / P 51.0; Infl. exp. F — / P 4.3%",
+   "fp": "Sentiment F 53.4 / P 51.0; Infl. exp. F — / P 4.3%",
    "w": 2,
    "why": "Sentiment and inflation expectations; 10:00 release.",
    "src": "ff"
