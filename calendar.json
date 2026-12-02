@@ -1,7 +1,7 @@
 {
  "week_start": "2026-11-30",
  "week_end": "2026-12-04",
- "updated": "2026-11-30 20:57 ET",
+ "updated": "2026-12-01 21:21 ET",
  "earnings_ok": true,
  "rows": [
   {
@@ -71,7 +71,7 @@
    "date": "2026-12-03",
    "time": "08:30",
    "event": "Initial jobless claims",
-   "fp": "F 190K / P 189K",
+   "fp": "F 192K / P 189K",
    "w": 2,
    "why": "Weekly labor data; usually limited impact.",
    "src": "ff"
@@ -89,7 +89,7 @@
    "date": "2026-12-04",
    "time": "08:30",
    "event": "Nonfarm Payrolls, Unemployment Rate, Avg Hourly Earnings",
-   "fp": "NFP F 94K / P 165K; UR F 4.1% / P 4.1%; AHE F 0.3% / P 0.4%",
+   "fp": "NFP F 92K / P 165K; UR F 4.1% / P 4.1%; AHE F 0.3% / P 0.4%",
    "w": 5,
    "why": "Highest-weight release of the week: resets rate expectations. 08:30 pre-market gap risk.",
    "src": "ff"
