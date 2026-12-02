@@ -1,7 +1,7 @@
 {
  "week_start": "2026-11-30",
  "week_end": "2026-12-04",
- "updated": "2026-12-01 21:21 ET",
+ "updated": "2026-12-02 09:22 ET",
  "earnings_ok": true,
  "rows": [
   {
@@ -24,20 +24,20 @@
   },
   {
    "date": "2026-12-01",
-   "time": "After close",
+   "time": "TBA",
    "event": "Marvell (MRVL) earnings",
    "fp": "EPS est. $0.79",
    "w": 4,
-   "why": "Direct read on chip demand; after-hours move carries into the next open.",
+   "why": "Direct read on chip demand; time not confirmed.",
    "src": "nasdaq"
   },
   {
    "date": "2026-12-01",
-   "time": "After close",
+   "time": "TBA",
    "event": "Credo (CRDO) earnings",
    "fp": "EPS est. $1.03",
    "w": 3,
-   "why": "Direct read on chip demand; after-hours move carries into the next open.",
+   "why": "Direct read on chip demand; time not confirmed.",
    "src": "nasdaq"
   },
   {
