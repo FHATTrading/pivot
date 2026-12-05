@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Build calendar.json: this week's US events and data that can move SOXL.
+"""Build calendar.json: last week, this week and next week's US events and data that can move SOXL.
 
 Sources
-  - US macro releases: Forex Factory weekly feed (nfs.faireconomy.media/ff_calendar_thisweek.json)
+  - US macro releases: Forex Factory weekly feeds (nfs.faireconomy.media/ff_calendar_thisweek.json,
+    ff_calendar_nextweek.json when available)
+  - Last week: carried over from the previous build when the feed rolls to a new week
   - Semiconductor earnings: Nasdaq earnings calendar (api.nasdaq.com), filtered to the watchlist below
   - Hand-entered items (hearings, company events): calendar_manual.json
 
@@ -10,7 +12,7 @@ Weights are rule-based (event tier), not statistics:
   5 = can set the week's direction, 4 = can move a single day sharply,
   3 = shapes the open or the intraday rhythm, 2 = minor.
 
-Usage: python3 scripts/build_calendar.py [--ff-file F] [--earn-file F] [--out calendar.json]
+Usage: python3 scripts/build_calendar.py [--ff-file F] [--ff-next-file F] [--earn-file F] [--out calendar.json]
 Standard library only.
 """
 import argparse, json, sys, urllib.request
@@ -19,6 +21,7 @@ from zoneinfo import ZoneInfo
 
 ET = ZoneInfo('America/New_York')
 FF_URL = 'https://nfs.faireconomy.media/ff_calendar_thisweek.json'
+FF_NEXT_URL = 'https://nfs.faireconomy.media/ff_calendar_nextweek.json'
 NQ_URL = 'https://api.nasdaq.com/api/calendar/earnings?date={}'
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36',
       'Accept': 'application/json, text/plain, */*'}
@@ -163,9 +166,33 @@ def manual_rows(days, path='calendar_manual.json'):
                          'event': m['event'], 'fp': m.get('fp', ''), 'w': int(m.get('w', 3)), 'why': m.get('why', ''), 'src': 'manual'})
     return rows
 
+SORT_T = {'Before open': '07:00', 'After close': '16:05'}
+
+def build_week(days, ff, macro_ok, earn_file, old_week):
+    """Rows for one Mon-Fri week. ff may be None (no macro feed for that week)."""
+    rows = [r for r in macro_rows(ff) if date.fromisoformat(r['date']) in days] if ff else []
+    er, ok = earnings_rows(days, earn_file)
+    if old_week and old_week.get('week_start') == days[0].isoformat():
+        if not ok:  # keep earnings rows from the previous build of the same week
+            have = {(r['date'], r['event']) for r in er}
+            er += [dict(r, sort=SORT_T.get(r['time'], '23:00'))
+                   for r in old_week['rows'] if r.get('src') == 'nasdaq' and (r['date'], r['event']) not in have]
+        if not macro_ok:  # keep macro rows from the previous build of the same week
+            rows += [dict(r, sort=r['time'] if r['time'][:1].isdigit() else '23:00')
+                     for r in old_week['rows'] if r.get('src') == 'ff']
+            macro_ok = old_week.get('macro_ok', False)
+    rows += er + manual_rows(days)
+    rows.sort(key=lambda r: (r['date'], r['sort'], -r['w']))
+    for r in rows: r.pop('sort')
+    return {'week_start': days[0].isoformat(), 'week_end': days[-1].isoformat(),
+            'macro_ok': macro_ok, 'earnings_ok': ok, 'rows': rows}
+
+def week_of(d):
+    return d.get('prev'), {k: d[k] for k in ('week_start', 'week_end', 'macro_ok', 'earnings_ok', 'rows') if k in d}, d.get('next')
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--ff-file'); ap.add_argument('--earn-file'); ap.add_argument('--out', default='calendar.json')
+    ap.add_argument('--ff-file'); ap.add_argument('--ff-next-file'); ap.add_argument('--earn-file'); ap.add_argument('--out', default='calendar.json')
     a = ap.parse_args()
     ff = json.load(open(a.ff_file)) if a.ff_file else get_json(FF_URL)
     usd = [e for e in ff if e.get('country') == 'USD']
@@ -174,28 +201,32 @@ def main():
     mid = min(dts) + (max(dts) - min(dts)) / 2
     monday = mid - timedelta(days=mid.weekday())
     days = [monday + timedelta(days=i) for i in range(5)]
-    rows = [r for r in macro_rows(ff) if date.fromisoformat(r['date']) in days]
-    er, ok = earnings_rows(days, a.earn_file)
-    if not ok:  # keep earnings rows from the previous build of the same week
-        try:
-            old = json.load(open(a.out))
-            if old.get('week_start') == days[0].isoformat():
-                have = {(r['date'], r['event']) for r in er}
-                er += [dict(r, sort={'Before open': '07:00', 'After close': '16:05'}.get(r['time'], '23:00'))
-                       for r in old['rows'] if r.get('src') == 'nasdaq' and (r['date'], r['event']) not in have]
-        except Exception: pass
-    rows += er + manual_rows(days)
-    rows.sort(key=lambda r: (r['date'], r['sort'], -r['w']))
-    for r in rows: r.pop('sort')
+    ndays = [d + timedelta(days=7) for d in days]
     try:
-        prev = json.load(open(a.out))
-        if prev.get('week_start') == days[0].isoformat() and prev.get('rows') == rows:
-            print('no change'); return
-    except Exception: pass
-    out = {'week_start': days[0].isoformat(), 'week_end': days[-1].isoformat(),
-           'updated': datetime.now(ET).strftime('%Y-%m-%d %H:%M ET'), 'earnings_ok': ok, 'rows': rows}
+        old = json.load(open(a.out)); o_prev, o_this, o_next = week_of(old)
+        o_this.setdefault('macro_ok', True)
+    except Exception:
+        old, o_prev, o_this, o_next = None, None, None, None
+    # next week's macro feed is optional: Forex Factory may not publish it yet
+    try:
+        ffn = json.load(open(a.ff_next_file)) if a.ff_next_file else (None if a.ff_file else get_json(FF_NEXT_URL))
+    except Exception as e:
+        print('next-week feed unavailable:', e, file=sys.stderr); ffn = None
+    nmacro = bool(ffn) and any(e.get('country') == 'USD' and datetime.fromisoformat(e['date']).astimezone(ET).date() in ndays for e in ffn)
+    this = build_week(days, ff, True, a.earn_file, o_this if o_this and o_this.get('week_start') == days[0].isoformat()
+                      else (o_next if o_next and o_next.get('week_start') == days[0].isoformat() else None))
+    nxt = build_week(ndays, ffn if nmacro else None, nmacro, a.earn_file, o_next)
+    # last week: the old "this week" once the feed has rolled over, otherwise the old "last week"
+    pmon = (days[0] - timedelta(days=7)).isoformat()
+    prev = next((w for w in (o_this, o_prev) if w and w.get('week_start') == pmon), None)
+    out = dict(this, prev=prev, next=nxt)
+    if old:
+        same = all(json.dumps(x, sort_keys=True) == json.dumps(y, sort_keys=True) for x, y in
+                   ((this, o_this), (prev, o_prev), (nxt, o_next)))
+        if same: print('no change'); return
+    out['updated'] = datetime.now(ET).strftime('%Y-%m-%d %H:%M ET')
     json.dump(out, open(a.out, 'w'), indent=1, ensure_ascii=False)
-    print(f'{len(rows)} rows, week {days[0]} to {days[-1]}')
+    print(f"{len(this['rows'])} rows this week ({days[0]}), {len(nxt['rows'])} next week, last week {'kept' if prev else 'none'}")
 
 if __name__ == '__main__':
     main()
