@@ -1,0 +1,727 @@
+{
+ "filter": "Price > $1.00, Volume > 1M",
+ "sessions": {
+  "pre": {
+   "label": "Pre-market",
+   "as_of": "2026-12-05 16:05 ET",
+   "scanned": 200,
+   "rows": [
+    {
+     "symbol": "EVRL",
+     "name": "Everli Global Holdings, Inc.",
+     "chg": 220.12,
+     "price": 1.47,
+     "vol": 196476791,
+     "high": 1.83,
+     "low": 1.05,
+     "mcap": 34431931.0
+    },
+    {
+     "symbol": "EHGO",
+     "name": "Eshallgo International Inc",
+     "chg": 88.72,
+     "price": 3.68,
+     "vol": 37282455,
+     "high": 4.47,
+     "low": 2.72,
+     "mcap": 4072776.0
+    },
+    {
+     "symbol": "SXTC",
+     "name": "China Sxt Pharmaceuticals Inc",
+     "chg": 56.57,
+     "price": 4.854,
+     "vol": 23594531,
+     "high": 6.05,
+     "low": 3.27,
+     "mcap": 362512.0
+    },
+    {
+     "symbol": "ELPW",
+     "name": "Elong Power Holding Limited",
+     "chg": 37.68,
+     "price": 1.07,
+     "vol": 43388139,
+     "high": 1.28,
+     "low": 0.8663,
+     "mcap": 2905345.0
+    },
+    {
+     "symbol": "CHPT",
+     "name": "Chargepoint Holdings Inc",
+     "chg": 29.74,
+     "price": 10.95,
+     "vol": 9355426,
+     "high": 13.03,
+     "low": 9.4,
+     "mcap": 252393045.0
+    },
+    {
+     "symbol": "OFAL",
+     "name": "OFA Group",
+     "chg": 20.94,
+     "price": 2.31,
+     "vol": 13503347,
+     "high": 2.67,
+     "low": 1.93,
+     "mcap": 46255551.0
+    },
+    {
+     "symbol": "ALVO",
+     "name": "Alvotech",
+     "chg": 20.09,
+     "price": 4.239,
+     "vol": 10298924,
+     "high": 4.52,
+     "low": 3.87,
+     "mcap": 1502197709.0
+    },
+    {
+     "symbol": "PD",
+     "name": "Pagerduty",
+     "chg": 15.73,
+     "price": 17.0,
+     "vol": 3152052,
+     "high": 17.49,
+     "low": 15.47,
+     "mcap": 1222219026.0
+    },
+    {
+     "symbol": "DOCU",
+     "name": "Docusign",
+     "chg": 14.04,
+     "price": 87.49,
+     "vol": 10123769,
+     "high": 93.34,
+     "low": 86.21,
+     "mcap": 16499748462.0
+    },
+    {
+     "symbol": "S",
+     "name": "Sentinelone Inc",
+     "chg": 11.93,
+     "price": 29.75,
+     "vol": 41977258,
+     "high": 32.3,
+     "low": 28.65,
+     "mcap": 11099286341.0
+    },
+    {
+     "symbol": "EZGO",
+     "name": "Ezgo Technologies Ltd",
+     "chg": 10.08,
+     "price": 5.79,
+     "vol": 2959926,
+     "high": 6.52,
+     "low": 5.5,
+     "mcap": 24032499.0
+    },
+    {
+     "symbol": "TTD",
+     "name": "The Trade Desk",
+     "chg": 9.74,
+     "price": 16.22,
+     "vol": 34580761,
+     "high": 16.28,
+     "low": 14.8,
+     "mcap": 7079130515.0
+    },
+    {
+     "symbol": "WLTH",
+     "name": "Wealthfront Corp.",
+     "chg": 9.0,
+     "price": 10.42,
+     "vol": 4094889,
+     "high": 10.74,
+     "low": 9.68,
+     "mcap": 1610179096.0
+    },
+    {
+     "symbol": "KMT",
+     "name": "Kennametal",
+     "chg": 7.81,
+     "price": 25.0,
+     "vol": 1594463,
+     "high": 23.2,
+     "low": 22.57,
+     "mcap": 1753352401.0
+    },
+    {
+     "symbol": "NTHI",
+     "name": "NeOnc Technologies Holdings Inc",
+     "chg": 7.72,
+     "price": 3.63,
+     "vol": 1371522,
+     "high": 3.65,
+     "low": 1.2,
+     "mcap": 57412670.0
+    },
+    {
+     "symbol": "GTES",
+     "name": "GATES INDUSTRIAL CORP",
+     "chg": 7.18,
+     "price": 25.99,
+     "vol": 2658437,
+     "high": 24.08,
+     "low": 23.54,
+     "mcap": 5944422021.0
+    },
+    {
+     "symbol": "SWBI",
+     "name": "Smith & Wesson Brands Inc",
+     "chg": 7.12,
+     "price": 17.6,
+     "vol": 3294272,
+     "high": 17.87,
+     "low": 15.51,
+     "mcap": 890234202.0
+    },
+    {
+     "symbol": "PMVP",
+     "name": "Pmv Pharmaceuticals, Inc.",
+     "chg": 7.05,
+     "price": 1.29,
+     "vol": 1632003,
+     "high": 1.285,
+     "low": 1.17,
+     "mcap": 91397037.0
+    },
+    {
+     "symbol": "BRX",
+     "name": "Brixmor Ppty Group Inc",
+     "chg": 7.05,
+     "price": 32.5,
+     "vol": 4749543,
+     "high": 30.83,
+     "low": 30.51,
+     "mcap": 9436323717.0
+    },
+    {
+     "symbol": "FATE",
+     "name": "Fate Therapeutic",
+     "chg": 6.99,
+     "price": 1.07,
+     "vol": 2029534,
+     "high": 1.04,
+     "low": 0.9757,
+     "mcap": 121131107.0
+    },
+    {
+     "symbol": "EC",
+     "name": "Ecopetrol",
+     "chg": 6.46,
+     "price": 13.78,
+     "vol": 1228067,
+     "high": 12.98,
+     "low": 12.6,
+     "mcap": 26314684608.0
+    },
+    {
+     "symbol": "TTAN",
+     "name": "Servicetitan",
+     "chg": 6.41,
+     "price": 75.89,
+     "vol": 2357946,
+     "high": 81.87,
+     "low": 74.34,
+     "mcap": 7435745963.0
+    },
+    {
+     "symbol": "GFL",
+     "name": "Gfl Environmental Inc",
+     "chg": 6.23,
+     "price": 45.0,
+     "vol": 4101321,
+     "high": 43.22,
+     "low": 42.28,
+     "mcap": 18739994843.0
+    },
+    {
+     "symbol": "VSXY",
+     "name": "Victorias Secret And Co",
+     "chg": 5.98,
+     "price": 73.4,
+     "vol": 4255032,
+     "high": 77.45,
+     "low": 72.77,
+     "mcap": 6055685840.0
+    },
+    {
+     "symbol": "ACRS",
+     "name": "Aclaris Therapeutics Inc",
+     "chg": 5.75,
+     "price": 4.389,
+     "vol": 1307231,
+     "high": 4.24,
+     "low": 3.91,
+     "mcap": 623345745.0
+    }
+   ]
+  },
+  "after": {
+   "label": "After-hours",
+   "as_of": "2026-12-05 16:05 ET",
+   "scanned": 200,
+   "rows": [
+    {
+     "symbol": "TWG",
+     "name": "Top Wealth Grp",
+     "chg": 108.75,
+     "price": 3.549,
+     "vol": 7762460,
+     "high": 2.05,
+     "low": 1.62,
+     "mcap": 1066688.0
+    },
+    {
+     "symbol": "MOD",
+     "name": "Modexus Solutions Inc",
+     "chg": 63.63,
+     "price": 233.32,
+     "vol": 3201720,
+     "high": 145.0,
+     "low": 137.38,
+     "mcap": 7585348537.0
+    },
+    {
+     "symbol": "FIP",
+     "name": "FTAI INFRASTRUCTURE INC",
+     "chg": 12.68,
+     "price": 4.0,
+     "vol": 1199108,
+     "high": 3.76,
+     "low": 3.485,
+     "mcap": 419545166.0
+    },
+    {
+     "symbol": "NTHI",
+     "name": "NeOnc Technologies Holdings Inc",
+     "chg": 10.55,
+     "price": 2.2,
+     "vol": 1371522,
+     "high": 3.65,
+     "low": 1.2,
+     "mcap": 57412670.0
+    },
+    {
+     "symbol": "LAES",
+     "name": "Sealsq Corp",
+     "chg": 8.01,
+     "price": 3.64,
+     "vol": 56524578,
+     "high": 3.76,
+     "low": 3.2,
+     "mcap": 752961674.0
+    },
+    {
+     "symbol": "PLBY",
+     "name": "Playboy Inc",
+     "chg": 7.72,
+     "price": 1.325,
+     "vol": 1451284,
+     "high": 1.28,
+     "low": 1.215,
+     "mcap": 144261698.0
+    },
+    {
+     "symbol": "ACRS",
+     "name": "Aclaris Therapeutics Inc",
+     "chg": 6.87,
+     "price": 4.2,
+     "vol": 1307231,
+     "high": 4.24,
+     "low": 3.91,
+     "mcap": 623345745.0
+    },
+    {
+     "symbol": "GTX",
+     "name": "Garrett Motion",
+     "chg": 5.84,
+     "price": 23.0,
+     "vol": 1800455,
+     "high": 22.05,
+     "low": 21.44,
+     "mcap": 4011480861.0
+    },
+    {
+     "symbol": "CABO",
+     "name": "Cable One Inc",
+     "chg": 5.54,
+     "price": 2.269,
+     "vol": 1210477,
+     "high": 2.23,
+     "low": 1.88,
+     "mcap": 12212946.0
+    },
+    {
+     "symbol": "QNT",
+     "name": "Quantinuum Inc.",
+     "chg": 5.2,
+     "price": 54.2,
+     "vol": 10477488,
+     "high": 62.61,
+     "low": 51.2,
+     "mcap": 13694843256.0
+    },
+    {
+     "symbol": "GLAS",
+     "name": "Glass House Brands Inc",
+     "chg": 5.15,
+     "price": 2.04,
+     "vol": 1625763,
+     "high": 2.058,
+     "low": 1.825,
+     "mcap": 181787682.0
+    },
+    {
+     "symbol": "CDXS",
+     "name": "Codexis Inc",
+     "chg": 4.26,
+     "price": 1.47,
+     "vol": 1601186,
+     "high": 1.47,
+     "low": 1.35,
+     "mcap": 154532515.0
+    },
+    {
+     "symbol": "HBM",
+     "name": "Hudbay Minerals",
+     "chg": 4.12,
+     "price": 20.45,
+     "vol": 4118778,
+     "high": 19.81,
+     "low": 19.23,
+     "mcap": 8723122144.0
+    },
+    {
+     "symbol": "OLMA",
+     "name": "Olema Oncology Inc",
+     "chg": 4.06,
+     "price": 9.99,
+     "vol": 1589732,
+     "high": 9.71,
+     "low": 9.16,
+     "mcap": 841020124.0
+    },
+    {
+     "symbol": "JYD",
+     "name": "Jayud Global Logistics Limited",
+     "chg": 4.0,
+     "price": 1.82,
+     "vol": 3066714,
+     "high": 1.89,
+     "low": 1.6,
+     "mcap": 14803075.0
+    },
+    {
+     "symbol": "AAON",
+     "name": "Aaon Inc",
+     "chg": 3.9,
+     "price": 81.5,
+     "vol": 1852717,
+     "high": 81.97,
+     "low": 74.6,
+     "mcap": 6468361245.0
+    },
+    {
+     "symbol": "BLZE",
+     "name": "Backblaze, Inc.",
+     "chg": 3.88,
+     "price": 9.9,
+     "vol": 1734519,
+     "high": 9.91,
+     "low": 9.27,
+     "mcap": 602296000.0
+    },
+    {
+     "symbol": "SHMD",
+     "name": "SCHMID Group N.V.",
+     "chg": 3.86,
+     "price": 2.15,
+     "vol": 1096036,
+     "high": 2.32,
+     "low": 2.015,
+     "mcap": 130007728.0
+    },
+    {
+     "symbol": "LNG",
+     "name": "Cheniere Energy",
+     "chg": 3.66,
+     "price": 336.5,
+     "vol": 2437527,
+     "high": 325.96,
+     "low": 318.42,
+     "mcap": 66286632523.0
+    },
+    {
+     "symbol": "CSHR",
+     "name": "Coinshares",
+     "chg": 3.56,
+     "price": 3.2,
+     "vol": 1123915,
+     "high": 3.36,
+     "low": 3.06,
+     "mcap": 407200845.0
+    }
+   ]
+  },
+  "day": {
+   "label": "1 Day",
+   "as_of": "2026-12-05 16:05 ET",
+   "scanned": 200,
+   "rows": [
+    {
+     "symbol": "EVRL",
+     "name": "Everli Global Holdings, Inc.",
+     "chg": 170.03,
+     "price": 1.24,
+     "vol": 196476791,
+     "high": 1.83,
+     "low": 1.05,
+     "mcap": 34431931.0
+    },
+    {
+     "symbol": "EHGO",
+     "name": "Eshallgo International Inc",
+     "chg": 76.92,
+     "price": 3.45,
+     "vol": 37282455,
+     "high": 4.47,
+     "low": 2.72,
+     "mcap": 4072776.0
+    },
+    {
+     "symbol": "FGL",
+     "name": "Founder Group Ltd",
+     "chg": 64.96,
+     "price": 1.93,
+     "vol": 12842732,
+     "high": 2.16,
+     "low": 0.73,
+     "mcap": 88402.0
+    },
+    {
+     "symbol": "JAGX",
+     "name": "Jaguar Health Inc",
+     "chg": 61.52,
+     "price": 8.48,
+     "vol": 10232493,
+     "high": 11.73,
+     "low": 4.96,
+     "mcap": 4526954.0
+    },
+    {
+     "symbol": "SPWR",
+     "name": "Sunpower Inc.",
+     "chg": 55.17,
+     "price": 3.6,
+     "vol": 7168231,
+     "high": 4.31,
+     "low": 2.34,
+     "mcap": 33671610.0
+    },
+    {
+     "symbol": "GOVX",
+     "name": "Geovax Labs Inc",
+     "chg": 53.6,
+     "price": 8.31,
+     "vol": 21900528,
+     "high": 21.49,
+     "low": 5.36,
+     "mcap": 4524404.0
+    },
+    {
+     "symbol": "DPU",
+     "name": "Nexpu Ltd",
+     "chg": 49.16,
+     "price": 1.22,
+     "vol": 27048698,
+     "high": 1.23,
+     "low": 0.97,
+     "mcap": 53017245.0
+    },
+    {
+     "symbol": "ELPW",
+     "name": "Elong Power Holding Limited",
+     "chg": 36.42,
+     "price": 1.06,
+     "vol": 43388139,
+     "high": 1.28,
+     "low": 0.8663,
+     "mcap": 2905345.0
+    },
+    {
+     "symbol": "OXBR",
+     "name": "Oxbridge Re Hldgs Ltd",
+     "chg": 29.67,
+     "price": 1.07,
+     "vol": 1316040,
+     "high": 1.29,
+     "low": 0.7563,
+     "mcap": 8751077.0
+    },
+    {
+     "symbol": "FOFO",
+     "name": "Hang Feng Technology Innovation Co., Ltd.",
+     "chg": 29.39,
+     "price": 2.95,
+     "vol": 1358417,
+     "high": 3.65,
+     "low": 2.05,
+     "mcap": 23219450.0
+    },
+    {
+     "symbol": "PSNY",
+     "name": "Polestar Automotive Holding UK Ltd",
+     "chg": 28.64,
+     "price": 2.83,
+     "vol": 2403893,
+     "high": 2.99,
+     "low": 2.23,
+     "mcap": 464912765.0
+    },
+    {
+     "symbol": "ATRC",
+     "name": "Atricure",
+     "chg": 23.89,
+     "price": 66.02,
+     "vol": 2332172,
+     "high": 67.23,
+     "low": 55.35,
+     "mcap": 3361889123.0
+    },
+    {
+     "symbol": "BYND",
+     "name": "Beyond Meat",
+     "chg": 22.31,
+     "price": 7.95,
+     "vol": 6783090,
+     "high": 8.5,
+     "low": 6.56,
+     "mcap": 149108085.0
+    },
+    {
+     "symbol": "BNAI",
+     "name": "Brand Engagement",
+     "chg": 20.27,
+     "price": 12.46,
+     "vol": 2544103,
+     "high": 13.56,
+     "low": 10.42,
+     "mcap": 95379829.0
+    },
+    {
+     "symbol": "S",
+     "name": "Sentinelone Inc",
+     "chg": 19.98,
+     "price": 31.89,
+     "vol": 41977258,
+     "high": 32.3,
+     "low": 28.65,
+     "mcap": 11099286341.0
+    },
+    {
+     "symbol": "JMIA",
+     "name": "Jumia",
+     "chg": 19.34,
+     "price": 4.32,
+     "vol": 7424763,
+     "high": 4.34,
+     "low": 3.69,
+     "mcap": 577263633.0
+    },
+    {
+     "symbol": "ALVO",
+     "name": "Alvotech",
+     "chg": 19.26,
+     "price": 4.21,
+     "vol": 10298924,
+     "high": 4.52,
+     "low": 3.87,
+     "mcap": 1502197709.0
+    },
+    {
+     "symbol": "CABO",
+     "name": "Cable One Inc",
+     "chg": 18.78,
+     "price": 2.15,
+     "vol": 1210477,
+     "high": 2.23,
+     "low": 1.88,
+     "mcap": 12212946.0
+    },
+    {
+     "symbol": "ANVS",
+     "name": "Annovis Bio Inc",
+     "chg": 18.38,
+     "price": 1.61,
+     "vol": 6741685,
+     "high": 1.67,
+     "low": 1.37,
+     "mcap": 99856257.0
+    },
+    {
+     "symbol": "SPWH",
+     "name": "Sportsmans Warehouse",
+     "chg": 17.02,
+     "price": 1.65,
+     "vol": 1180956,
+     "high": 1.67,
+     "low": 1.435,
+     "mcap": 64583417.0
+    },
+    {
+     "symbol": "OFAL",
+     "name": "OFA Group",
+     "chg": 15.71,
+     "price": 2.21,
+     "vol": 13503347,
+     "high": 2.67,
+     "low": 1.93,
+     "mcap": 46255551.0
+    },
+    {
+     "symbol": "DOCU",
+     "name": "Docusign",
+     "chg": 15.07,
+     "price": 88.28,
+     "vol": 10123769,
+     "high": 93.34,
+     "low": 86.21,
+     "mcap": 16499748462.0
+    },
+    {
+     "symbol": "QXL",
+     "name": "Quantum X Labs Inc",
+     "chg": 14.87,
+     "price": 4.79,
+     "vol": 18501863,
+     "high": 5.4,
+     "low": 3.85,
+     "mcap": 105983161.0
+    },
+    {
+     "symbol": "OCGN",
+     "name": "Ocugen Inc",
+     "chg": 14.66,
+     "price": 1.11,
+     "vol": 15847351,
+     "high": 1.13,
+     "low": 0.9894,
+     "mcap": 376630329.0
+    },
+    {
+     "symbol": "SXTC",
+     "name": "China Sxt Pharmaceuticals Inc",
+     "chg": 12.9,
+     "price": 3.5,
+     "vol": 23594531,
+     "high": 6.05,
+     "low": 3.27,
+     "mcap": 362512.0
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-05 16:05 ET"
+}
