@@ -7,10 +7,10 @@
   {
    "date": "2026-12-09",
    "time": "14:00",
-   "event": "FOMC rate decision and press conference",
+   "event": "FOMC rate decision",
    "fp": "F 4.25% / P 4.00%",
    "w": 5,
-   "why": "Rate decision and guidance; the afternoon statement and press conference can reverse the day.",
+   "why": "Rate decision, statement and projections; the 14:00 release can reverse the day.",
    "src": "ff"
   },
   {
@@ -19,7 +19,7 @@
    "event": "FOMC Press Conference",
    "fp": "",
    "w": 5,
-   "why": "Rate decision and guidance; the afternoon statement and press conference can reverse the day.",
+   "why": "The Chair's guidance at 14:30 often reverses the first reaction to the decision.",
    "src": "ff"
   },
   {
@@ -55,7 +55,7 @@
    "event": "FOMC Member Waller Speaks",
    "fp": "",
    "w": 2,
-   "why": "Medium-impact US release.",
+   "why": "Fed speaker; post-FOMC tone check.",
    "src": "ff"
   }
  ],
