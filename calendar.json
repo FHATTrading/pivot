@@ -1,126 +1,196 @@
 {
- "week_start": "2026-11-30",
- "week_end": "2026-12-04",
+ "week_start": "2026-12-07",
+ "week_end": "2026-12-11",
  "macro_ok": true,
  "earnings_ok": true,
  "rows": [
   {
-   "date": "2026-12-01",
-   "time": "10:00",
-   "event": "ISM Manufacturing PMI; Prices",
-   "fp": "PMI F 55.0 / P 55.5; Prices F 71.4 / P 75.2",
-   "w": 3,
-   "why": "Activity and price components move rate expectations; the 10:00 release lands just after the open.",
+   "date": "2026-12-09",
+   "time": "14:00",
+   "event": "FOMC rate decision and press conference",
+   "fp": "F 4.25% / P 4.00%",
+   "w": 5,
+   "why": "Rate decision and guidance; the afternoon statement and press conference can reverse the day.",
    "src": "ff"
   },
   {
-   "date": "2026-12-01",
-   "time": "10:00",
-   "event": "JOLTS job openings",
-   "fp": "F 7.44M / P 7.52M",
-   "w": 2,
-   "why": "Labor-demand data; usually secondary to other 10:00 releases.",
+   "date": "2026-12-09",
+   "time": "14:30",
+   "event": "FOMC Press Conference",
+   "fp": "",
+   "w": 5,
+   "why": "Rate decision and guidance; the afternoon statement and press conference can reverse the day.",
    "src": "ff"
   },
   {
-   "date": "2026-12-01",
-   "time": "TBA",
-   "event": "Marvell (MRVL) earnings",
-   "fp": "EPS est. $0.79",
+   "date": "2026-12-09",
+   "time": "After close",
+   "event": "Broadcom (AVGO) earnings",
+   "fp": "EPS est. $3.45",
    "w": 4,
-   "why": "Direct read on chip demand; time not confirmed.",
+   "why": "Direct read on chip demand; after-hours move carries into the next open.",
    "src": "nasdaq"
   },
   {
-   "date": "2026-12-01",
-   "time": "TBA",
-   "event": "Credo (CRDO) earnings",
-   "fp": "EPS est. $1.03",
-   "w": 3,
-   "why": "Direct read on chip demand; time not confirmed.",
-   "src": "nasdaq"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "TBA",
-   "event": "Jensen Huang closed-door interview, three House committees",
-   "fp": "Closed-door; transcript",
-   "w": 4,
-   "why": "NVIDIA headline risk on export controls and national security; can spill over to the whole chip sector intraday or after hours.",
-   "src": "manual"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "08:15",
-   "event": "ADP private payrolls",
-   "fp": "F 80K / P 86K",
-   "w": 3,
-   "why": "Payrolls preview; pre-market move.",
+   "date": "2026-12-10",
+   "time": "08:30",
+   "event": "CPI inflation",
+   "fp": "CPI m/m F -0.1% / P 0.4%; Core m/m F 0.2% / P 0.3%; CPI y/y F 3.7% / P 3.7%; Core CPI y/y F 2.9% / P 2.6%",
+   "w": 5,
+   "why": "Inflation print drives rate expectations and chip valuations. 08:30 pre-market gap risk.",
    "src": "ff"
   },
   {
-   "date": "2026-12-02",
-   "time": "TBA",
-   "event": "NVIDIA GC Tim Teter closed-door House interview",
-   "fp": "Closed-door; transcript",
-   "w": 3,
-   "why": "Continues the NVIDIA export-control headline risk.",
-   "src": "manual"
-  },
-  {
-   "date": "2026-12-03",
+   "date": "2026-12-10",
    "time": "08:30",
    "event": "Initial jobless claims",
-   "fp": "F 192K / P 189K",
+   "fp": "F 193K / P 181K",
    "w": 2,
    "why": "Weekly labor data; usually limited impact.",
    "src": "ff"
   },
   {
-   "date": "2026-12-03",
-   "time": "10:00",
-   "event": "ISM Services PMI",
-   "fp": "F 54.6 / P 54.5",
-   "w": 3,
-   "why": "Services activity and prices move rate expectations; the 10:00 release lands just after the open.",
-   "src": "ff"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "08:30",
-   "event": "Nonfarm Payrolls, Unemployment Rate, Avg Hourly Earnings",
-   "fp": "NFP F 92K / P 165K; UR F 4.1% / P 4.1%; AHE F 0.3% / P 0.4%",
-   "w": 5,
-   "why": "Highest-weight release of the week: resets rate expectations. 08:30 pre-market gap risk.",
-   "src": "ff"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "10:00",
-   "event": "UoM consumer sentiment; inflation expectations",
-   "fp": "Sentiment F 53.4 / P 51.0; Infl. exp. F — / P 4.3%",
+   "date": "2026-12-11",
+   "time": "14:00",
+   "event": "FOMC Member Waller Speaks",
+   "fp": "",
    "w": 2,
-   "why": "Sentiment and inflation expectations; 10:00 release.",
+   "why": "Medium-impact US release.",
    "src": "ff"
   }
  ],
- "prev": null,
+ "prev": {
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-04",
+  "macro_ok": true,
+  "earnings_ok": true,
+  "rows": [
+   {
+    "date": "2026-12-01",
+    "time": "10:00",
+    "event": "ISM Manufacturing PMI; Prices",
+    "fp": "PMI F 55.0 / P 55.5; Prices F 71.4 / P 75.2",
+    "w": 3,
+    "why": "Activity and price components move rate expectations; the 10:00 release lands just after the open.",
+    "src": "ff"
+   },
+   {
+    "date": "2026-12-01",
+    "time": "10:00",
+    "event": "JOLTS job openings",
+    "fp": "F 7.44M / P 7.52M",
+    "w": 2,
+    "why": "Labor-demand data; usually secondary to other 10:00 releases.",
+    "src": "ff"
+   },
+   {
+    "date": "2026-12-01",
+    "time": "TBA",
+    "event": "Marvell (MRVL) earnings",
+    "fp": "EPS est. $0.79",
+    "w": 4,
+    "why": "Direct read on chip demand; time not confirmed.",
+    "src": "nasdaq"
+   },
+   {
+    "date": "2026-12-01",
+    "time": "TBA",
+    "event": "Credo (CRDO) earnings",
+    "fp": "EPS est. $1.03",
+    "w": 3,
+    "why": "Direct read on chip demand; time not confirmed.",
+    "src": "nasdaq"
+   },
+   {
+    "date": "2026-12-01",
+    "time": "TBA",
+    "event": "Jensen Huang closed-door interview, three House committees",
+    "fp": "Closed-door; transcript",
+    "w": 4,
+    "why": "NVIDIA headline risk on export controls and national security; can spill over to the whole chip sector intraday or after hours.",
+    "src": "manual"
+   },
+   {
+    "date": "2026-12-02",
+    "time": "08:15",
+    "event": "ADP private payrolls",
+    "fp": "F 80K / P 86K",
+    "w": 3,
+    "why": "Payrolls preview; pre-market move.",
+    "src": "ff"
+   },
+   {
+    "date": "2026-12-02",
+    "time": "TBA",
+    "event": "NVIDIA GC Tim Teter closed-door House interview",
+    "fp": "Closed-door; transcript",
+    "w": 3,
+    "why": "Continues the NVIDIA export-control headline risk.",
+    "src": "manual"
+   },
+   {
+    "date": "2026-12-03",
+    "time": "08:30",
+    "event": "Initial jobless claims",
+    "fp": "F 192K / P 189K",
+    "w": 2,
+    "why": "Weekly labor data; usually limited impact.",
+    "src": "ff"
+   },
+   {
+    "date": "2026-12-03",
+    "time": "10:00",
+    "event": "ISM Services PMI",
+    "fp": "F 54.6 / P 54.5",
+    "w": 3,
+    "why": "Services activity and prices move rate expectations; the 10:00 release lands just after the open.",
+    "src": "ff"
+   },
+   {
+    "date": "2026-12-04",
+    "time": "08:30",
+    "event": "Nonfarm Payrolls, Unemployment Rate, Avg Hourly Earnings",
+    "fp": "NFP F 92K / P 165K; UR F 4.1% / P 4.1%; AHE F 0.3% / P 0.4%",
+    "w": 5,
+    "why": "Highest-weight release of the week: resets rate expectations. 08:30 pre-market gap risk.",
+    "src": "ff"
+   },
+   {
+    "date": "2026-12-04",
+    "time": "10:00",
+    "event": "UoM consumer sentiment; inflation expectations",
+    "fp": "Sentiment F 53.4 / P 51.0; Infl. exp. F — / P 4.3%",
+    "w": 2,
+    "why": "Sentiment and inflation expectations; 10:00 release.",
+    "src": "ff"
+   }
+  ]
+ },
  "next": {
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-11",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-18",
   "macro_ok": false,
   "earnings_ok": true,
   "rows": [
    {
-    "date": "2026-12-09",
+    "date": "2026-12-14",
     "time": "After close",
-    "event": "Broadcom (AVGO) earnings",
-    "fp": "EPS est. $3.45",
+    "event": "Oracle (ORCL) earnings",
+    "fp": "EPS est. $1.56",
+    "w": 3,
+    "why": "Direct read on chip demand; after-hours move carries into the next open.",
+    "src": "nasdaq"
+   },
+   {
+    "date": "2026-12-17",
+    "time": "After close",
+    "event": "Micron (MU) earnings",
+    "fp": "EPS est. $37.95",
     "w": 4,
     "why": "Direct read on chip demand; after-hours move carries into the next open.",
     "src": "nasdaq"
    }
   ]
  },
- "updated": "2026-12-05 16:05 ET"
+ "updated": "2026-12-06 02:20 ET"
 }
