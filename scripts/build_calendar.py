@@ -106,6 +106,7 @@ def macro_rows(ff):
         dt = datetime.fromisoformat(e['date']).astimezone(ET)
         fam = family_of(e['title'])
         if fam is None and e.get('impact') not in ('High', 'Medium'): continue
+        if fam and fam[0] == 'FEDSPK' and e.get('impact') not in ('High', 'Medium'): continue
         if fam:
             key, name, w, why = fam
         else:
@@ -119,6 +120,7 @@ def macro_rows(ff):
         if len(parts) == 1: fps = parts[0][1]
         else: fps = '; '.join(f'{short(ti)} {v}' for ti, v in parts)
         name = g['name'] if len(g['parts']) > 1 or key not in FAM_KEYS else long(g['parts'][0][0])
+        if key == 'FEDSPK': name = '; '.join(ti for ti, _ in g['parts'])
         rows.append({'date': d.isoformat(), 'time': t, 'sort': g['dt'].strftime('%H:%M'), 'event': name,
                      'fp': fps, 'w': g['w'], 'why': g['why'], 'src': 'ff'})
     return rows
