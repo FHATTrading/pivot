@@ -51,26 +51,8 @@
   },
   {
    "date": "2026-12-11",
-   "time": "09:40",
-   "event": "Fed speaker",
-   "fp": "",
-   "w": 2,
-   "why": "Fed speaker; post-FOMC tone check.",
-   "src": "ff"
-  },
-  {
-   "date": "2026-12-11",
    "time": "14:00",
    "event": "FOMC Member Waller Speaks",
-   "fp": "",
-   "w": 2,
-   "why": "Fed speaker; post-FOMC tone check.",
-   "src": "ff"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "14:15",
-   "event": "FOMC Member Cook Speaks",
    "fp": "",
    "w": 2,
    "why": "Fed speaker; post-FOMC tone check.",
