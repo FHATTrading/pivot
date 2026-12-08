@@ -44,7 +44,7 @@
    "date": "2026-12-10",
    "time": "08:30",
    "event": "Initial jobless claims",
-   "fp": "F 193K / P 181K",
+   "fp": "F 192K / P 181K",
    "w": 2,
    "why": "Weekly labor data; usually limited impact.",
    "src": "ff"
@@ -192,5 +192,5 @@
    }
   ]
  },
- "updated": "2026-12-06 13:56 ET"
+ "updated": "2026-12-07 20:26 ET"
 }
