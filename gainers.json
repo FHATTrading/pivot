@@ -3,88 +3,58 @@
  "sessions": {
   "pre": {
    "label": "Pre-market",
-   "as_of": "2026-12-07 09:22 ET",
+   "as_of": "2026-12-08 09:09 ET",
    "scanned": 200,
    "rows": [
     {
-     "symbol": "WFF",
-     "name": "WF Holding Ltd.",
-     "chg": 102.81,
-     "price": 1.46,
-     "vol": 10658278,
-     "high": 1.02,
-     "low": 0.7,
-     "mcap": 1896748.0
+     "symbol": "CRE",
+     "name": "CRE8 ENTERPRISE LTD",
+     "chg": 54.42,
+     "price": 3.661,
+     "vol": 10249992,
+     "high": 2.57,
+     "low": 2.3,
+     "mcap": 4773345.0
     },
     {
-     "symbol": "POAS",
-     "name": "PHAOS TECHNOLOGY HLDGS (CAYMAN",
-     "chg": 84.93,
-     "price": 2.69,
-     "vol": 15283957,
-     "high": 1.46,
-     "low": 1.25,
-     "mcap": 3073025.0
+     "symbol": "STAK",
+     "name": "STAK inc.",
+     "chg": 47.29,
+     "price": 2.973,
+     "vol": 7504613,
+     "high": 4.4,
+     "low": 1.91,
+     "mcap": 38997008.0
     },
     {
      "symbol": "TWG",
      "name": "Top Wealth Grp",
-     "chg": 69.45,
-     "price": 2.88,
-     "vol": 6339902,
-     "high": 2.05,
-     "low": 1.62,
-     "mcap": 1066688.0
+     "chg": 25.18,
+     "price": 2.792,
+     "vol": 2259786,
+     "high": 3.38,
+     "low": 2.13,
+     "mcap": 2514309.0
     },
     {
-     "symbol": "PPBT",
-     "name": "Purple Biotech Ltd",
-     "chg": 32.8,
-     "price": 1.33,
-     "vol": 18046219,
-     "high": 1.01,
-     "low": 0.8902,
-     "mcap": 1629589.0
+     "symbol": "CHGA",
+     "name": "Change Agents Corp",
+     "chg": 9.48,
+     "price": 1.27,
+     "vol": 4244163,
+     "high": 1.37,
+     "low": 0.6,
+     "mcap": 1910966.0
     },
     {
-     "symbol": "SXTC",
-     "name": "China Sxt Pharmaceuticals Inc",
-     "chg": 28.29,
-     "price": 4.42,
-     "vol": 7754227,
-     "high": 6.05,
-     "low": 3.27,
-     "mcap": 362512.0
-    },
-    {
-     "symbol": "JEM",
-     "name": "707 Cayman Holding Limited",
-     "chg": 14.06,
-     "price": 1.301,
-     "vol": 3289713,
-     "high": 1.85,
-     "low": 0.95,
-     "mcap": 12192688.0
-    },
-    {
-     "symbol": "LAES",
-     "name": "Sealsq Corp",
-     "chg": 8.01,
-     "price": 3.638,
-     "vol": 4378643,
-     "high": 3.76,
-     "low": 3.2,
-     "mcap": 752961674.0
-    },
-    {
-     "symbol": "ICCM",
-     "name": "IceCure Medical Ltd.",
-     "chg": 7.4,
-     "price": 1.02,
-     "vol": 1413863,
-     "high": 0.95,
-     "low": 0.8774,
-     "mcap": 5283432.0
+     "symbol": "DPU",
+     "name": "Nexpu Ltd",
+     "chg": 5.35,
+     "price": 1.069,
+     "vol": 8071790,
+     "high": 1.15,
+     "low": 0.8511,
+     "mcap": 44108610.0
     }
    ]
   },
@@ -553,5 +523,5 @@
    ]
   }
  },
- "updated": "2026-12-07 19:42 ET"
+ "updated": "2026-12-08 09:09 ET"
 }
