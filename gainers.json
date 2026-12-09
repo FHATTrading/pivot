@@ -3,58 +3,158 @@
  "sessions": {
   "pre": {
    "label": "Pre-market",
-   "as_of": "2026-12-08 09:09 ET",
-   "scanned": 200,
+   "as_of": "2026-12-09 09:45 ET",
+   "scanned": 199,
    "rows": [
     {
-     "symbol": "CRE",
-     "name": "CRE8 ENTERPRISE LTD",
-     "chg": 54.42,
-     "price": 3.661,
-     "vol": 10249992,
-     "high": 2.57,
-     "low": 2.3,
-     "mcap": 4773345.0
+     "symbol": "CODX",
+     "name": "Co-Diagnostics Inc",
+     "chg": 133.91,
+     "price": 2.69,
+     "vol": 27136991,
+     "high": 2.86,
+     "low": 1.76,
+     "mcap": 1022634.0
     },
     {
-     "symbol": "STAK",
-     "name": "STAK inc.",
-     "chg": 47.29,
-     "price": 2.973,
-     "vol": 7504613,
-     "high": 4.4,
-     "low": 1.91,
-     "mcap": 38997008.0
+     "symbol": "MOBX",
+     "name": "Mobix Labs Inc",
+     "chg": 68.93,
+     "price": 1.58,
+     "vol": 77878765,
+     "high": 1.72,
+     "low": 1.45,
+     "mcap": 5672137.0
     },
     {
-     "symbol": "TWG",
-     "name": "Top Wealth Grp",
-     "chg": 25.18,
-     "price": 2.792,
-     "vol": 2259786,
-     "high": 3.38,
-     "low": 2.13,
-     "mcap": 2514309.0
+     "symbol": "GDHG",
+     "name": "Golden Heaven Gr",
+     "chg": 48.24,
+     "price": 3.78,
+     "vol": 11439404,
+     "high": 3.78,
+     "low": 3.25,
+     "mcap": 3119516.0
     },
     {
-     "symbol": "CHGA",
-     "name": "Change Agents Corp",
-     "chg": 9.48,
-     "price": 1.27,
-     "vol": 4244163,
-     "high": 1.37,
-     "low": 0.6,
-     "mcap": 1910966.0
+     "symbol": "NUS",
+     "name": "Nu Skin Enter",
+     "chg": 42.11,
+     "price": 5.13,
+     "vol": 1875284,
+     "high": 5.21,
+     "low": 5.09,
+     "mcap": 252152335.0
     },
     {
-     "symbol": "DPU",
-     "name": "Nexpu Ltd",
-     "chg": 5.35,
-     "price": 1.069,
-     "vol": 8071790,
-     "high": 1.15,
-     "low": 0.8511,
-     "mcap": 44108610.0
+     "symbol": "MBX",
+     "name": "MBX Biosciences Inc",
+     "chg": 39.84,
+     "price": 68.51,
+     "vol": 1773447,
+     "high": 70.75,
+     "low": 63.16,
+     "mcap": 3379605395.0
+    },
+    {
+     "symbol": "XHG",
+     "name": "XChange TEC",
+     "chg": 27.1,
+     "price": 4.08,
+     "vol": 6361220,
+     "high": 4.38,
+     "low": 3.26,
+     "mcap": 178355823.0
+    },
+    {
+     "symbol": "MOD",
+     "name": "Modexus Solutions Inc",
+     "chg": 23.7,
+     "price": 253.05,
+     "vol": 10501310,
+     "high": 253.25,
+     "low": 252.5,
+     "mcap": 13447116932.0
+    },
+    {
+     "symbol": "CHWY",
+     "name": "Chewy Inc",
+     "chg": 20.08,
+     "price": 24.7,
+     "vol": 7803291,
+     "high": 25.88,
+     "low": 24.4,
+     "mcap": 10281299029.0
+    },
+    {
+     "symbol": "AVAV",
+     "name": "Aerovironment",
+     "chg": 18.12,
+     "price": 123.6,
+     "vol": 1646687,
+     "high": 132.63,
+     "low": 121.05,
+     "mcap": 6638200095.0
+    },
+    {
+     "symbol": "NAVN",
+     "name": "NAVAN INC",
+     "chg": 15.09,
+     "price": 33.09,
+     "vol": 2618679,
+     "high": 34.93,
+     "low": 32.17,
+     "mcap": 8968537378.0
+    },
+    {
+     "symbol": "ASST",
+     "name": "Strive",
+     "chg": 8.28,
+     "price": 10.59,
+     "vol": 2938791,
+     "high": 11.07,
+     "low": 10.53,
+     "mcap": 1398732232.0
+    },
+    {
+     "symbol": "PURR",
+     "name": "Hyperliquid Strategies Inc",
+     "chg": 8.15,
+     "price": 7.7,
+     "vol": 1665809,
+     "high": 7.97,
+     "low": 7.59,
+     "mcap": 2199449205.0
+    },
+    {
+     "symbol": "OMSW",
+     "name": "Ohmyswift Limited",
+     "chg": 7.79,
+     "price": 1.66,
+     "vol": 7299241,
+     "high": 1.81,
+     "low": 1.58,
+     "mcap": 62355197.0
+    },
+    {
+     "symbol": "MSTR",
+     "name": "Strategy Inc",
+     "chg": 5.43,
+     "price": 67.9,
+     "vol": 8387796,
+     "high": 69.31,
+     "low": 67.62,
+     "mcap": 29212156393.0
+    },
+    {
+     "symbol": "CRCL",
+     "name": "CIRCLE INTERNET GROUP INC",
+     "chg": 5.23,
+     "price": 48.85,
+     "vol": 3154322,
+     "high": 51.1,
+     "low": 48.7,
+     "mcap": 13081642772.0
     }
    ]
   },
@@ -533,5 +633,5 @@
    ]
   }
  },
- "updated": "2026-12-08 19:47 ET"
+ "updated": "2026-12-09 09:45 ET"
 }
