@@ -33,11 +33,11 @@
   },
   {
    "date": "2026-12-09",
-   "time": "After close",
+   "time": "TBA",
    "event": "Broadcom (AVGO) earnings",
    "fp": "EPS est. $3.45",
    "w": 4,
-   "why": "Direct read on chip demand; after-hours move carries into the next open.",
+   "why": "Direct read on chip demand; time not confirmed.",
    "src": "nasdaq"
   },
   {
@@ -201,5 +201,5 @@
    }
   ]
  },
- "updated": "2026-12-08 14:10 ET"
+ "updated": "2026-12-10 08:57 ET"
 }
