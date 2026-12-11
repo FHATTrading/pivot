@@ -3,158 +3,108 @@
  "sessions": {
   "pre": {
    "label": "Pre-market",
-   "as_of": "2026-12-09 09:45 ET",
-   "scanned": 199,
+   "as_of": "2026-12-11 09:41 ET",
+   "scanned": 200,
    "rows": [
     {
-     "symbol": "CODX",
-     "name": "Co-Diagnostics Inc",
-     "chg": 133.91,
-     "price": 2.69,
-     "vol": 27136991,
-     "high": 2.86,
-     "low": 1.76,
-     "mcap": 1022634.0
-    },
-    {
-     "symbol": "MOBX",
-     "name": "Mobix Labs Inc",
-     "chg": 68.93,
-     "price": 1.58,
-     "vol": 77878765,
-     "high": 1.72,
-     "low": 1.45,
-     "mcap": 5672137.0
-    },
-    {
-     "symbol": "GDHG",
-     "name": "Golden Heaven Gr",
-     "chg": 48.24,
-     "price": 3.78,
-     "vol": 11439404,
-     "high": 3.78,
-     "low": 3.25,
-     "mcap": 3119516.0
-    },
-    {
-     "symbol": "NUS",
-     "name": "Nu Skin Enter",
-     "chg": 42.11,
-     "price": 5.13,
-     "vol": 1875284,
-     "high": 5.21,
-     "low": 5.09,
-     "mcap": 252152335.0
-    },
-    {
-     "symbol": "MBX",
-     "name": "MBX Biosciences Inc",
-     "chg": 39.84,
-     "price": 68.51,
-     "vol": 1773447,
-     "high": 70.75,
-     "low": 63.16,
-     "mcap": 3379605395.0
+     "symbol": "GNLN",
+     "name": "Greenlane Holdings",
+     "chg": 178.35,
+     "price": 1.35,
+     "vol": 46692512,
+     "high": 1.74,
+     "low": 1.33,
+     "mcap": 1685338.0
     },
     {
      "symbol": "XHG",
      "name": "XChange TEC",
-     "chg": 27.1,
-     "price": 4.08,
-     "vol": 6361220,
-     "high": 4.38,
-     "low": 3.26,
-     "mcap": 178355823.0
+     "chg": 29.66,
+     "price": 3.76,
+     "vol": 9246347,
+     "high": 5.47,
+     "low": 3.64,
+     "mcap": 229274865.0
     },
     {
-     "symbol": "MOD",
-     "name": "Modexus Solutions Inc",
-     "chg": 23.7,
-     "price": 253.05,
-     "vol": 10501310,
-     "high": 253.25,
-     "low": 252.5,
-     "mcap": 13447116932.0
+     "symbol": "YSXT",
+     "name": "YSX Tech. Co, Ltd",
+     "chg": 29.04,
+     "price": 4.31,
+     "vol": 22018268,
+     "high": 4.97,
+     "low": 4.14,
+     "mcap": 131993550.0
     },
     {
-     "symbol": "CHWY",
-     "name": "Chewy Inc",
-     "chg": 20.08,
-     "price": 24.7,
-     "vol": 7803291,
-     "high": 25.88,
-     "low": 24.4,
-     "mcap": 10281299029.0
+     "symbol": "XTLB",
+     "name": "Xtl Biopharmaceu",
+     "chg": 27.87,
+     "price": 1.56,
+     "vol": 27181615,
+     "high": 1.83,
+     "low": 1.51,
+     "mcap": 7533001.0
     },
     {
-     "symbol": "AVAV",
-     "name": "Aerovironment",
-     "chg": 18.12,
-     "price": 123.6,
-     "vol": 1646687,
-     "high": 132.63,
-     "low": 121.05,
-     "mcap": 6638200095.0
+     "symbol": "SFIX",
+     "name": "Stitch Fix",
+     "chg": 19.82,
+     "price": 2.66,
+     "vol": 5476703,
+     "high": 3.1,
+     "low": 2.55,
+     "mcap": 388966991.0
     },
     {
-     "symbol": "NAVN",
-     "name": "NAVAN INC",
-     "chg": 15.09,
-     "price": 33.09,
-     "vol": 2618679,
-     "high": 34.93,
-     "low": 32.17,
-     "mcap": 8968537378.0
+     "symbol": "ARTV",
+     "name": "ARTIVA BIOTHERAPEUTICS INC",
+     "chg": 18.83,
+     "price": 4.67,
+     "vol": 5205641,
+     "high": 4.74,
+     "low": 4.63,
+     "mcap": 231348345.0
     },
     {
-     "symbol": "ASST",
-     "name": "Strive",
-     "chg": 8.28,
-     "price": 10.59,
-     "vol": 2938791,
-     "high": 11.07,
-     "low": 10.53,
-     "mcap": 1398732232.0
+     "symbol": "JBLU",
+     "name": "Jetblue Awys Corp",
+     "chg": 7.81,
+     "price": 3.45,
+     "vol": 2460465,
+     "high": 3.49,
+     "low": 3.375,
+     "mcap": 1299977137.0
     },
     {
-     "symbol": "PURR",
-     "name": "Hyperliquid Strategies Inc",
-     "chg": 8.15,
-     "price": 7.7,
-     "vol": 1665809,
-     "high": 7.97,
-     "low": 7.59,
-     "mcap": 2199449205.0
+     "symbol": "LI",
+     "name": "Li Auto Inc.",
+     "chg": 6.29,
+     "price": 11.32,
+     "vol": 1166871,
+     "high": 11.71,
+     "low": 11.29,
+     "mcap": 11893293153.0
     },
     {
-     "symbol": "OMSW",
-     "name": "Ohmyswift Limited",
-     "chg": 7.79,
-     "price": 1.66,
-     "vol": 7299241,
-     "high": 1.81,
-     "low": 1.58,
-     "mcap": 62355197.0
+     "symbol": "GFI",
+     "name": "Gold Fields",
+     "chg": 5.55,
+     "price": 39.38,
+     "vol": 1666595,
+     "high": 39.34,
+     "low": 38.61,
+     "mcap": 34789592480.0
     },
     {
-     "symbol": "MSTR",
-     "name": "Strategy Inc",
-     "chg": 5.43,
-     "price": 67.9,
-     "vol": 8387796,
-     "high": 69.31,
-     "low": 67.62,
-     "mcap": 29212156393.0
-    },
-    {
-     "symbol": "CRCL",
-     "name": "CIRCLE INTERNET GROUP INC",
-     "chg": 5.23,
-     "price": 48.85,
-     "vol": 3154322,
-     "high": 51.1,
-     "low": 48.7,
-     "mcap": 13081642772.0
+     "symbol": "AAL",
+     "name": "American Airline",
+     "chg": 5.25,
+     "price": 12.44,
+     "vol": 8783465,
+     "high": 12.65,
+     "low": 12.26,
+     "mcap": 8289290347.0
     }
    ]
   },
@@ -603,5 +553,5 @@
    ]
   }
  },
- "updated": "2026-12-10 19:52 ET"
+ "updated": "2026-12-11 09:41 ET"
 }
