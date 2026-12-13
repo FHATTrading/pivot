@@ -346,7 +346,7 @@ $('showImg').addEventListener('click',()=>{const s=$('snap');s.style.display=s.s
     const S=2,W=1500,COL=[130,120,330,300,130,490],PAD=12,LH=24,cv=document.createElement('canvas'),x=cv.getContext('2d');
     const F=(wt,sz)=>`${wt} ${sz}px "Schibsted Grotesk",Arial,sans-serif`;
     const rows=flat().map(r=>{const cells=r.c.concat(r.why);const lines=cells.map((v,i)=>{x.font=F(i===0||(i===2&&r.w>=4)?800:500,i===5?16:18);return i===4?[v]:wrap(x,v,COL[i]-2*PAD)});return {...r,lines,h:Math.max(...lines.map(l=>l.length))*LH+2*PAD}});
-    const TOP=110,HH=48,FOOT=56,H=TOP+HH+rows.reduce((a,r)=>a+r.h,0)+FOOT;
+    const TOP=110,HH=48,FOOT=80,H=TOP+HH+rows.reduce((a,r)=>a+r.h,0)+FOOT;
     cv.width=W*S;cv.height=H*S;x.scale(S,S);x.fillStyle='#fff';x.fillRect(0,0,W,H);x.textBaseline='middle';
     let lx=24;if(LOGO.complete&&LOGO.naturalWidth){const lh=70;x.drawImage(LOGO,24,16,lh*LOGO.naturalWidth/LOGO.naturalHeight,lh);lx=24+lh*LOGO.naturalWidth/LOGO.naturalHeight+16}
     x.fillStyle='#a8873f';x.font=F(800,15);x.fillText('FHAT · Week-ahead events and data, with weights',lx,34);
@@ -360,7 +360,8 @@ $('showImg').addEventListener('click',()=>{const s=$('snap');s.style.display=s.s
         const y0=y+r.h/2-(ls.length-1)*LH/2;ls.forEach((l,k)=>x.fillText(l,cx+PAD+(i===0?6:0),y0+k*LH));cx+=COL[i]});
       y+=r.h});
     x.fillStyle='#d9dde3';x.fillRect(0,y,W,1);
-    x.fillStyle='#4b5563';x.font=F(600,15);x.fillText('Weights are rule-based by event type, not statistics; PPI is ★★★★, raised to ★★★★★ in a week with no CPI, FOMC decision or payrolls. F = forecast, P = previous. '+meta.textContent+'  ·  fhattrading.github.io/pivot',24,y+FOOT/2);
+    x.fillStyle='#4b5563';x.font=F(600,15);x.fillText('Weights are rule-based by event type, not statistics; PPI is ★★★★, raised to ★★★★★ in a week with no CPI, FOMC decision or payrolls. F = forecast, P = previous.',24,y+FOOT/2-12);
+    x.fillText(meta.textContent+'  ·  fhattrading.github.io/pivot',24,y+FOOT/2+12);
     x.strokeStyle='#0b0b0b';x.lineWidth=3;x.strokeRect(1.5,1.5,W-3,H-3);
     return cv}
   const LOGO=new Image();try{const m=[...document.scripts].map(s=>s.text).join('').match(/LOGO\.src='(data:image\/[^']+)'/);if(m)LOGO.src=m[1]}catch(e){}
