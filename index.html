@@ -157,7 +157,7 @@ td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:
       <img id="calSnap" alt="Week-ahead calendar image (right-click or long-press to save)">
     </div>
     <div class="cal-scroll"><table id="calTb"><thead><tr><th>Date</th><th>Time (ET)</th><th>Event / Data</th><th>Forecast / Previous</th><th>Weight</th><th class="y">Why it matters for SOXL</th></tr></thead><tbody></tbody></table></div>
-    <div class="cal-foot"><b>Weight:</b> ★★★★★ can set the week's direction · ★★★★ can move a single day sharply · ★★★ shapes the open or intraday rhythm · ★★ minor. Weights are rule-based by event type, not statistics. F = forecast, P = previous. <b>Sources:</b> Forex Factory weekly calendar (US releases), Nasdaq earnings calendar (chip earnings), plus hand-entered events. Updated automatically; forecasts can change before release.</div>
+    <div class="cal-foot"><b>Weight:</b> ★★★★★ can set the week's direction · ★★★★ can move a single day sharply · ★★★ shapes the open or intraday rhythm · ★★ minor. Weights are rule-based by event type, not statistics; PPI is ★★★★, raised to ★★★★★ in a week with no CPI, FOMC decision or payrolls. F = forecast, P = previous. <b>Sources:</b> Forex Factory weekly calendar (US releases), Nasdaq earnings calendar (chip earnings), plus hand-entered events. Updated automatically; forecasts can change before release.</div>
   </section>
   <section class="card cal" id="ai" aria-labelledby="aiTitle">
     <div class="cal-hd">
@@ -360,7 +360,7 @@ $('showImg').addEventListener('click',()=>{const s=$('snap');s.style.display=s.s
         const y0=y+r.h/2-(ls.length-1)*LH/2;ls.forEach((l,k)=>x.fillText(l,cx+PAD+(i===0?6:0),y0+k*LH));cx+=COL[i]});
       y+=r.h});
     x.fillStyle='#d9dde3';x.fillRect(0,y,W,1);
-    x.fillStyle='#4b5563';x.font=F(600,15);x.fillText('Weights are rule-based by event type, not statistics. F = forecast, P = previous. '+meta.textContent+'  ·  fhattrading.github.io/pivot',24,y+FOOT/2);
+    x.fillStyle='#4b5563';x.font=F(600,15);x.fillText('Weights are rule-based by event type, not statistics; PPI is ★★★★, raised to ★★★★★ in a week with no CPI, FOMC decision or payrolls. F = forecast, P = previous. '+meta.textContent+'  ·  fhattrading.github.io/pivot',24,y+FOOT/2);
     x.strokeStyle='#0b0b0b';x.lineWidth=3;x.strokeRect(1.5,1.5,W-3,H-3);
     return cv}
   const LOGO=new Image();try{const m=[...document.scripts].map(s=>s.text).join('').match(/LOGO\.src='(data:image\/[^']+)'/);if(m)LOGO.src=m[1]}catch(e){}
