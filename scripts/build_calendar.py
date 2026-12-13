@@ -11,6 +11,8 @@ Sources
 Weights are rule-based (event tier), not statistics:
   5 = can set the week's direction, 4 = can move a single day sharply,
   3 = shapes the open or the intraday rhythm, 2 = minor.
+  Week context: PPI is 4, raised to 5 in a week with no CPI, FOMC decision or Nonfarm Payrolls
+  (it is then the week's main inflation print). Retail Sales is 4.
 
 Usage: python3 scripts/build_calendar.py [--ff-file F] [--ff-next-file F] [--earn-file F] [--out calendar.json]
 Standard library only.
@@ -44,8 +46,10 @@ FAMILIES = [
     ('GDP', ['Advance GDP', 'Prelim GDP', 'Final GDP'], 'GDP', 3, 'Growth print; 08:30 pre-market move.'),
     ('CHAIR', ['Fed Chair'], 'Fed Chair speaks', 4, 'Policy signals; intraday headline risk.'),
     ('FEDSPK', ['FOMC Member'], 'Fed speaker', 2, 'Fed speaker; post-FOMC tone check.'),
-    ('PPI', ['PPI m/m', 'Core PPI m/m'], 'PPI producer inflation', 3, 'Producer prices can foreshadow CPI.'),
-    ('RETAIL', ['Retail Sales m/m', 'Core Retail Sales m/m'], 'Retail Sales', 3, 'Consumer demand; 08:30 pre-market move.'),
+    ('PPI', ['PPI m/m', 'Core PPI m/m'], 'PPI producer inflation', 4,
+     'Producer prices can foreshadow CPI and move rate expectations; 08:30 pre-market gap risk.'),
+    ('RETAIL', ['Retail Sales m/m', 'Core Retail Sales m/m'], 'Retail Sales', 4,
+     'Consumer demand read that moves rate expectations; 08:30 pre-market gap risk.'),
     ('ISMM', ['ISM Manufacturing PMI', 'ISM Manufacturing Prices'], 'ISM Manufacturing PMI; Prices', 3,
      'Activity and price components move rate expectations; the 10:00 release lands just after the open.'),
     ('ISMS', ['ISM Services PMI', 'ISM Services Prices'], 'ISM Services PMI; Prices', 3,
@@ -122,7 +126,7 @@ def macro_rows(ff):
         name = g['name'] if len(g['parts']) > 1 or key not in FAM_KEYS else long(g['parts'][0][0])
         if key == 'FEDSPK': name = '; '.join(ti for ti, _ in g['parts'])
         rows.append({'date': d.isoformat(), 'time': t, 'sort': g['dt'].strftime('%H:%M'), 'event': name,
-                     'fp': fps, 'w': g['w'], 'why': g['why'], 'src': 'ff'})
+                     'fp': fps, 'w': g['w'], 'why': g['why'], 'src': 'ff', 'fam': key})
     return rows
 
 SHORT = {'Non-Farm Employment Change': 'NFP', 'Unemployment Rate': 'UR', 'Average Hourly Earnings m/m': 'AHE',
@@ -132,6 +136,8 @@ SHORT = {'Non-Farm Employment Change': 'NFP', 'Unemployment Rate': 'UR', 'Averag
          'CPI y/y': 'CPI y/y', 'Core PCE Price Index m/m': 'Core m/m', 'PCE Price Index m/m': 'PCE m/m'}
 def short(t): return SHORT.get(t, t)
 FAM_KEYS = {f[0]: f[1] for f in FAMILIES}
+FAMW = {f[0]: f[3] for f in FAMILIES}
+FAMWHY = {f[0]: f[4] for f in FAMILIES}
 LONG = {'Non-Farm Employment Change': 'Nonfarm Payrolls', 'ISM Manufacturing PMI': 'ISM Manufacturing PMI',
         'ISM Services PMI': 'ISM Services PMI', 'Unemployment Claims': 'Initial jobless claims',
         'JOLTS Job Openings': 'JOLTS job openings', 'ADP Non-Farm Employment Change': 'ADP private payrolls',
@@ -173,6 +179,33 @@ def manual_rows(days, path='calendar_manual.json'):
 
 SORT_T = {'Before open': '07:00', 'After close': '16:05'}
 
+# ---- week-context weights ----
+TOP_TIER = {'CPI', 'FOMC', 'FOMCPC', 'NFP'}   # releases that set a week's direction
+PPI_TOP_WHY = ('No CPI, FOMC or payrolls this week: PPI is the main inflation print and can set '
+               "the week's rate expectations. 08:30 pre-market gap risk.")
+
+def row_family(r):
+    """Family key of a macro row; rows carried over from older builds have no 'fam', so match the title."""
+    if r.get('fam'): return r['fam']
+    if r.get('src') != 'ff': return None
+    ev = r.get('event', '')
+    for key, pfxs, name, _, _ in FAMILIES:
+        if ev == name or any(ev.startswith(p) for p in pfxs): return key
+    if ev.startswith('Nonfarm Payrolls'): return 'NFP'
+    return None
+
+def apply_week_context(rows):
+    fams = {row_family(r) for r in rows}
+    ppi_top = not (fams & TOP_TIER)
+    for r in rows:
+        f = row_family(r)
+        if f == 'PPI':
+            r['w'], r['why'] = (5, PPI_TOP_WHY) if ppi_top else (FAMW['PPI'], FAMWHY['PPI'])
+        elif f == 'RETAIL':
+            r['w'], r['why'] = FAMW['RETAIL'], FAMWHY['RETAIL']
+        r.pop('fam', None)
+    return rows
+
 def build_week(days, ff, macro_ok, earn_file, old_week):
     """Rows for one Mon-Fri week. ff may be None (no macro feed for that week)."""
     rows = [r for r in macro_rows(ff) if date.fromisoformat(r['date']) in days] if ff else []
@@ -187,6 +220,7 @@ def build_week(days, ff, macro_ok, earn_file, old_week):
                      for r in old_week['rows'] if r.get('src') == 'ff']
             macro_ok = old_week.get('macro_ok', False)
     rows += er + manual_rows(days)
+    apply_week_context(rows)
     rows.sort(key=lambda r: (r['date'], r['sort'], -r['w']))
     for r in rows: r.pop('sort')
     return {'week_start': days[0].isoformat(), 'week_end': days[-1].isoformat(),
