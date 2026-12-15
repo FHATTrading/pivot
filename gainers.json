@@ -3,108 +3,138 @@
  "sessions": {
   "pre": {
    "label": "Pre-market",
-   "as_of": "2026-12-11 09:41 ET",
+   "as_of": "2026-12-15 09:43 ET",
    "scanned": 200,
    "rows": [
     {
-     "symbol": "GNLN",
-     "name": "Greenlane Holdings",
-     "chg": 178.35,
-     "price": 1.35,
-     "vol": 46692512,
-     "high": 1.74,
-     "low": 1.33,
-     "mcap": 1685338.0
+     "symbol": "AUUD",
+     "name": "Auddia Inc",
+     "chg": 129.14,
+     "price": 2.91,
+     "vol": 45358618,
+     "high": 3.47,
+     "low": 2.89,
+     "mcap": 1593180.0
     },
     {
-     "symbol": "XHG",
-     "name": "XChange TEC",
-     "chg": 29.66,
-     "price": 3.76,
-     "vol": 9246347,
-     "high": 5.47,
-     "low": 3.64,
-     "mcap": 229274865.0
+     "symbol": "SPWH",
+     "name": "Sportsmans Warehouse",
+     "chg": 102.16,
+     "price": 2.81,
+     "vol": 6550408,
+     "high": 2.855,
+     "low": 2.82,
+     "mcap": 111208193.0
     },
     {
-     "symbol": "YSXT",
-     "name": "YSX Tech. Co, Ltd",
-     "chg": 29.04,
-     "price": 4.31,
-     "vol": 22018268,
-     "high": 4.97,
-     "low": 4.14,
-     "mcap": 131993550.0
+     "symbol": "ATPC",
+     "name": "Agape Atp Corp",
+     "chg": 37.04,
+     "price": 1.59,
+     "vol": 30029483,
+     "high": 1.73,
+     "low": 1.52,
+     "mcap": 1550970.0
     },
     {
-     "symbol": "XTLB",
-     "name": "Xtl Biopharmaceu",
-     "chg": 27.87,
-     "price": 1.56,
-     "vol": 27181615,
-     "high": 1.83,
-     "low": 1.51,
-     "mcap": 7533001.0
+     "symbol": "PPCB",
+     "name": "Propanc Bio",
+     "chg": 36.95,
+     "price": 2.56,
+     "vol": 18387405,
+     "high": 2.685,
+     "low": 2.43,
+     "mcap": 2621980.0
     },
     {
-     "symbol": "SFIX",
-     "name": "Stitch Fix",
-     "chg": 19.82,
-     "price": 2.66,
-     "vol": 5476703,
+     "symbol": "NWGL",
+     "name": "CL Workshop Group Ltd",
+     "chg": 35.05,
+     "price": 2.89,
+     "vol": 4046326,
      "high": 3.1,
-     "low": 2.55,
-     "mcap": 388966991.0
+     "low": 2.28,
+     "mcap": 1914964.0
     },
     {
-     "symbol": "ARTV",
-     "name": "ARTIVA BIOTHERAPEUTICS INC",
-     "chg": 18.83,
-     "price": 4.67,
-     "vol": 5205641,
-     "high": 4.74,
-     "low": 4.63,
-     "mcap": 231348345.0
-    },
-    {
-     "symbol": "JBLU",
-     "name": "Jetblue Awys Corp",
-     "chg": 7.81,
+     "symbol": "CNEY",
+     "name": "Cn Energy Group Inc",
+     "chg": 26.37,
      "price": 3.45,
-     "vol": 2460465,
-     "high": 3.49,
-     "low": 3.375,
-     "mcap": 1299977137.0
+     "vol": 3108351,
+     "high": 3.45,
+     "low": 2.96,
+     "mcap": 92293471.0
     },
     {
-     "symbol": "LI",
-     "name": "Li Auto Inc.",
-     "chg": 6.29,
-     "price": 11.32,
-     "vol": 1166871,
-     "high": 11.71,
-     "low": 11.29,
-     "mcap": 11893293153.0
+     "symbol": "BRUN",
+     "name": "BOOST RUN INC",
+     "chg": 11.21,
+     "price": 3.069,
+     "vol": 1186321,
+     "high": 3.27,
+     "low": 2.95,
+     "mcap": 250859800.0
     },
     {
-     "symbol": "GFI",
-     "name": "Gold Fields",
-     "chg": 5.55,
-     "price": 39.38,
-     "vol": 1666595,
-     "high": 39.34,
-     "low": 38.61,
-     "mcap": 34789592480.0
+     "symbol": "RLAY",
+     "name": "Relay Therapeutics, Inc.",
+     "chg": 10.78,
+     "price": 21.69,
+     "vol": 1115275,
+     "high": 22.89,
+     "low": 21.43,
+     "mcap": 4940653749.0
     },
     {
-     "symbol": "AAL",
-     "name": "American Airline",
-     "chg": 5.25,
-     "price": 12.44,
-     "vol": 8783465,
-     "high": 12.65,
-     "low": 12.26,
-     "mcap": 8289290347.0
+     "symbol": "CABO",
+     "name": "Cable One Inc",
+     "chg": 7.62,
+     "price": 4.38,
+     "vol": 1721387,
+     "high": 4.9,
+     "low": 3.85,
+     "mcap": 23008622.0
+    },
+    {
+     "symbol": "RZLV",
+     "name": "Rezolve Ai",
+     "chg": 6.9,
+     "price": 1.24,
+     "vol": 3679681,
+     "high": 1.37,
+     "low": 1.23,
+     "mcap": 548182595.0
+    },
+    {
+     "symbol": "NET",
+     "name": "Cloudflare Inc",
+     "chg": 6.11,
+     "price": 330.56,
+     "vol": 2295424,
+     "high": 331.86,
+     "low": 313.37,
+     "mcap": 117586742743.0
+    },
+    {
+     "symbol": "SPCE",
+     "name": "Virgin Galactic Holdings Inc",
+     "chg": 5.71,
+     "price": 1.11,
+     "vol": 1359354,
+     "high": 1.155,
+     "low": 1.065,
+     "mcap": 162299730.0
+    },
+    {
+     "symbol": "KDK",
+     "name": "Kodiak AI, Inc.",
+     "chg": 5.21,
+     "price": 1.42,
+     "vol": 1026358,
+     "high": 1.53,
+     "low": 1.41,
+     "mcap": 311227494.0
     }
    ]
   },
@@ -583,5 +613,5 @@
    ]
   }
  },
- "updated": "2026-12-14 19:57 ET"
+ "updated": "2026-12-15 09:43 ET"
 }
