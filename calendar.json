@@ -17,7 +17,7 @@
    "date": "2026-12-15",
    "time": "08:30",
    "event": "PPI producer inflation",
-   "fp": "PPI m/m F -0.2% / P 0.3%; Core PPI m/m F 0.2% / P 0.3%",
+   "fp": "PPI m/m F -0.1% / P 0.3%; Core PPI m/m F 0.2% / P 0.3%",
    "w": 5,
    "why": "No CPI, FOMC or payrolls this week: PPI is the main inflation print and can set the week's rate expectations. 08:30 pre-market gap risk.",
    "src": "ff"
@@ -35,7 +35,7 @@
    "date": "2026-12-17",
    "time": "08:30",
    "event": "Philly Fed Manufacturing Index",
-   "fp": "F 11.8 / P 6.3",
+   "fp": "F 12.3 / P 6.3",
    "w": 2,
    "why": "Medium-impact US release.",
    "src": "ff"
@@ -146,5 +146,5 @@
   "earnings_ok": true,
   "rows": []
  },
- "updated": "2026-12-13 06:50 ET"
+ "updated": "2026-12-14 20:49 ET"
 }
