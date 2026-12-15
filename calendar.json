@@ -6,11 +6,11 @@
  "rows": [
   {
    "date": "2026-12-14",
-   "time": "After close",
+   "time": "TBA",
    "event": "Oracle (ORCL) earnings",
    "fp": "EPS est. $1.56",
    "w": 3,
-   "why": "Direct read on chip demand; after-hours move carries into the next open.",
+   "why": "Direct read on chip demand; time not confirmed.",
    "src": "nasdaq"
   },
   {
@@ -53,7 +53,7 @@
    "date": "2026-12-17",
    "time": "After close",
    "event": "Micron (MU) earnings",
-   "fp": "EPS est. $38.01",
+   "fp": "EPS est. $38.22",
    "w": 4,
    "why": "Direct read on chip demand; after-hours move carries into the next open.",
    "src": "nasdaq"
@@ -146,5 +146,5 @@
   "earnings_ok": true,
   "rows": []
  },
- "updated": "2026-12-14 20:49 ET"
+ "updated": "2026-12-15 08:50 ET"
 }
