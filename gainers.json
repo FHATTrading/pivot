@@ -3,138 +3,78 @@
  "sessions": {
   "pre": {
    "label": "Pre-market",
-   "as_of": "2026-12-15 09:43 ET",
+   "as_of": "2026-12-16 08:45 ET",
    "scanned": 200,
    "rows": [
     {
-     "symbol": "AUUD",
-     "name": "Auddia Inc",
-     "chg": 129.14,
-     "price": 2.91,
-     "vol": 45358618,
-     "high": 3.47,
-     "low": 2.89,
-     "mcap": 1593180.0
+     "symbol": "LIDR",
+     "name": "Aeye Inc",
+     "chg": 104.54,
+     "price": 1.2,
+     "vol": 61966764,
+     "high": 0.6805,
+     "low": 0.5802,
+     "mcap": 27434288.0
     },
     {
-     "symbol": "SPWH",
-     "name": "Sportsmans Warehouse",
-     "chg": 102.16,
-     "price": 2.81,
-     "vol": 6550408,
-     "high": 2.855,
-     "low": 2.82,
-     "mcap": 111208193.0
+     "symbol": "HCAI",
+     "name": "Huachen AI Parking Management Technology Holding Co.",
+     "chg": 42.11,
+     "price": 3.51,
+     "vol": 6833477,
+     "high": 2.63,
+     "low": 2.4,
+     "mcap": 1347792.0
     },
     {
-     "symbol": "ATPC",
-     "name": "Agape Atp Corp",
-     "chg": 37.04,
-     "price": 1.59,
-     "vol": 30029483,
-     "high": 1.73,
-     "low": 1.52,
-     "mcap": 1550970.0
+     "symbol": "NXL",
+     "name": "Nexalin Tech",
+     "chg": 22.93,
+     "price": 1.93,
+     "vol": 3373206,
+     "high": 1.59,
+     "low": 1.2,
+     "mcap": 1941399.0
     },
     {
-     "symbol": "PPCB",
-     "name": "Propanc Bio",
-     "chg": 36.95,
-     "price": 2.56,
-     "vol": 18387405,
-     "high": 2.685,
-     "low": 2.43,
-     "mcap": 2621980.0
+     "symbol": "TGEN",
+     "name": "Tecogen",
+     "chg": 22.89,
+     "price": 2.04,
+     "vol": 1288930,
+     "high": 1.87,
+     "low": 1.65,
+     "mcap": 50111784.0
     },
     {
-     "symbol": "NWGL",
-     "name": "CL Workshop Group Ltd",
-     "chg": 35.05,
-     "price": 2.89,
-     "vol": 4046326,
-     "high": 3.1,
-     "low": 2.28,
-     "mcap": 1914964.0
+     "symbol": "EXK",
+     "name": "Endeavour Sil",
+     "chg": 15.22,
+     "price": 7.72,
+     "vol": 1114492,
+     "high": 6.9,
+     "low": 6.64,
+     "mcap": 1984722635.0
     },
     {
-     "symbol": "CNEY",
-     "name": "Cn Energy Group Inc",
-     "chg": 26.37,
-     "price": 3.45,
-     "vol": 3108351,
-     "high": 3.45,
-     "low": 2.96,
-     "mcap": 92293471.0
+     "symbol": "GDHG",
+     "name": "Golden Heaven Gr",
+     "chg": 15.13,
+     "price": 1.37,
+     "vol": 3590761,
+     "high": 1.54,
+     "low": 1.17,
+     "mcap": 1108126.0
     },
     {
-     "symbol": "BRUN",
-     "name": "BOOST RUN INC",
-     "chg": 11.21,
-     "price": 3.069,
-     "vol": 1186321,
-     "high": 3.27,
-     "low": 2.95,
-     "mcap": 250859800.0
-    },
-    {
-     "symbol": "RLAY",
-     "name": "Relay Therapeutics, Inc.",
-     "chg": 10.78,
-     "price": 21.69,
-     "vol": 1115275,
-     "high": 22.89,
-     "low": 21.43,
-     "mcap": 4940653749.0
-    },
-    {
-     "symbol": "CABO",
-     "name": "Cable One Inc",
-     "chg": 7.62,
-     "price": 4.38,
-     "vol": 1721387,
-     "high": 4.9,
-     "low": 3.85,
-     "mcap": 23008622.0
-    },
-    {
-     "symbol": "RZLV",
-     "name": "Rezolve Ai",
-     "chg": 6.9,
-     "price": 1.24,
-     "vol": 3679681,
-     "high": 1.37,
-     "low": 1.23,
-     "mcap": 548182595.0
-    },
-    {
-     "symbol": "NET",
-     "name": "Cloudflare Inc",
-     "chg": 6.11,
-     "price": 330.56,
-     "vol": 2295424,
-     "high": 331.86,
-     "low": 313.37,
-     "mcap": 117586742743.0
-    },
-    {
-     "symbol": "SPCE",
-     "name": "Virgin Galactic Holdings Inc",
-     "chg": 5.71,
-     "price": 1.11,
-     "vol": 1359354,
-     "high": 1.155,
-     "low": 1.065,
-     "mcap": 162299730.0
-    },
-    {
-     "symbol": "KDK",
-     "name": "Kodiak AI, Inc.",
-     "chg": 5.21,
-     "price": 1.42,
-     "vol": 1026358,
-     "high": 1.53,
-     "low": 1.41,
-     "mcap": 311227494.0
+     "symbol": "YMAT",
+     "name": "J-Star Holding",
+     "chg": 14.84,
+     "price": 2.09,
+     "vol": 1753297,
+     "high": 2.16,
+     "low": 1.655,
+     "mcap": 1137252.0
     }
    ]
   },
@@ -603,5 +543,5 @@
    ]
   }
  },
- "updated": "2026-12-15 19:46 ET"
+ "updated": "2026-12-16 08:45 ET"
 }
