@@ -140,105 +140,75 @@
   },
   "after": {
    "label": "After-hours",
-   "as_of": "2026-12-15 17:45 ET",
+   "as_of": "2026-12-15 19:46 ET",
    "scanned": 200,
    "rows": [
     {
      "symbol": "NXL",
      "name": "Nexalin Tech",
-     "chg": 40.9,
-     "price": 2.219,
-     "vol": 10629623,
+     "chg": 47.13,
+     "price": 2.31,
+     "vol": 12061028,
      "high": 1.59,
      "low": 1.2,
      "mcap": 1941399.0
     },
     {
-     "symbol": "PROK",
-     "name": "ProKidney",
-     "chg": 16.22,
-     "price": 1.29,
-     "vol": 2184328,
-     "high": 1.115,
-     "low": 1.04,
-     "mcap": 335643700.0
-    },
-    {
-     "symbol": "CIIT",
-     "name": "Tianci Intrnl",
-     "chg": 14.39,
-     "price": 1.55,
-     "vol": 1175354,
-     "high": 1.4,
-     "low": 1.23,
-     "mcap": 1604136.0
-    },
-    {
      "symbol": "YSXT",
      "name": "YSX Tech. Co, Ltd",
-     "chg": 8.57,
-     "price": 1.52,
-     "vol": 8779820,
+     "chg": 13.57,
+     "price": 1.59,
+     "vol": 9036118,
      "high": 1.78,
      "low": 1.34,
      "mcap": 44635500.0
     },
     {
+     "symbol": "TMC",
+     "name": "Tmc The Metals Company Inc",
+     "chg": 13.29,
+     "price": 2.13,
+     "vol": 6937566,
+     "high": 1.95,
+     "low": 1.83,
+     "mcap": 829628065.0
+    },
+    {
+     "symbol": "PROK",
+     "name": "ProKidney",
+     "chg": 12.62,
+     "price": 1.25,
+     "vol": 2304420,
+     "high": 1.115,
+     "low": 1.04,
+     "mcap": 335643700.0
+    },
+    {
      "symbol": "ATPC",
      "name": "Agape Atp Corp",
-     "chg": 8.39,
-     "price": 1.68,
-     "vol": 38980511,
+     "chg": 9.68,
+     "price": 1.7,
+     "vol": 39216905,
      "high": 1.73,
      "low": 1.23,
      "mcap": 1550970.0
-    },
-    {
-     "symbol": "VOYG",
-     "name": "Voyager Technologies, Inc.",
-     "chg": 6.72,
-     "price": 20.0,
-     "vol": 1827671,
-     "high": 20.61,
-     "low": 18.32,
-     "mcap": 1163723734.0
     },
     {
      "symbol": "NEOV",
      "name": "Neovolta",
      "chg": 6.58,
      "price": 1.62,
-     "vol": 2093060,
+     "vol": 2096997,
      "high": 1.647,
      "low": 1.38,
      "mcap": 89836839.0
     },
     {
-     "symbol": "SCNX",
-     "name": "Scienture Holdings, Inc",
-     "chg": 6.1,
-     "price": 1.751,
-     "vol": 11436567,
-     "high": 1.9,
-     "low": 1.55,
-     "mcap": 2950122.0
-    },
-    {
-     "symbol": "RWT",
-     "name": "Redwood Trust",
-     "chg": 5.91,
-     "price": 2.51,
-     "vol": 3206295,
-     "high": 2.53,
-     "low": 2.325,
-     "mcap": 276413464.0
-    },
-    {
      "symbol": "CNEY",
      "name": "Cn Energy Group Inc",
-     "chg": 5.15,
-     "price": 2.871,
-     "vol": 7373929,
+     "chg": 6.22,
+     "price": 2.9,
+     "vol": 7435558,
      "high": 3.45,
      "low": 2.47,
      "mcap": 80756787.0
@@ -246,118 +216,138 @@
     {
      "symbol": "HUCK",
      "name": "Huckleberry.ai, Inc.",
-     "chg": 5.14,
-     "price": 3.07,
-     "vol": 1090634,
+     "chg": 6.16,
+     "price": 3.1,
+     "vol": 1091135,
      "high": 3.14,
      "low": 2.91,
      "mcap": 137345590.0
     },
     {
-     "symbol": "VRRM",
-     "name": "Verra Mobility Corp",
-     "chg": 5.11,
-     "price": 1.44,
-     "vol": 2933128,
-     "high": 1.385,
-     "low": 1.33,
-     "mcap": 208252799.0
+     "symbol": "MEI",
+     "name": "Methode Ele",
+     "chg": 5.02,
+     "price": 5.97,
+     "vol": 1079922,
+     "high": 5.81,
+     "low": 5.5,
+     "mcap": 202738114.0
     },
     {
-     "symbol": "LPTH",
-     "name": "Lightpath Technologies Inc",
-     "chg": 4.69,
-     "price": 6.03,
-     "vol": 1636040,
-     "high": 6.12,
-     "low": 5.75,
-     "mcap": 403707029.0
+     "symbol": "GNLN",
+     "name": "Greenlane Holdings",
+     "chg": 4.9,
+     "price": 1.92,
+     "vol": 1995665,
+     "high": 1.949,
+     "low": 1.61,
+     "mcap": 1964439.0
     },
     {
-     "symbol": "KYNB",
-     "name": "KYNTRA BIO INC",
-     "chg": 4.55,
-     "price": 2.76,
-     "vol": 7140168,
-     "high": 2.9,
-     "low": 1.8,
-     "mcap": 10691960.0
-    },
-    {
-     "symbol": "BDTX",
-     "name": "Black Diamond Therapeutics, Inc.",
-     "chg": 4.46,
-     "price": 1.17,
-     "vol": 1475675,
-     "high": 1.17,
-     "low": 1.09,
-     "mcap": 64364445.0
-    },
-    {
-     "symbol": "PHAT",
-     "name": "Phathom Pharmaceuticals, Inc.",
-     "chg": 4.33,
-     "price": 5.78,
-     "vol": 1746589,
-     "high": 5.88,
-     "low": 5.51,
-     "mcap": 450355020.0
-    },
-    {
-     "symbol": "PUSA",
-     "name": "Powerus Corp",
-     "chg": 4.22,
-     "price": 2.199,
-     "vol": 3881038,
-     "high": 2.4,
-     "low": 1.95,
-     "mcap": 360469616.0
+     "symbol": "MNTS",
+     "name": "Momentus Inc",
+     "chg": 4.9,
+     "price": 1.5,
+     "vol": 1100981,
+     "high": 1.67,
+     "low": 1.39,
+     "mcap": 34410663.0
     },
     {
      "symbol": "BETA",
      "name": "BETA TECHNOLOGIES INC",
-     "chg": 3.95,
-     "price": 15.8,
-     "vol": 1507335,
+     "chg": 4.29,
+     "price": 15.85,
+     "vol": 1507415,
      "high": 16.35,
      "low": 15.17,
      "mcap": 3571438998.0
+    },
+    {
+     "symbol": "UCAR",
+     "name": "U Power Limited",
+     "chg": 4.05,
+     "price": 3.08,
+     "vol": 5936794,
+     "high": 3.73,
+     "low": 2.83,
+     "mcap": 5253813.0
     },
     {
      "symbol": "VNCE",
      "name": "Vince Hldg Corp",
      "chg": 3.87,
      "price": 8.05,
-     "vol": 1103041,
+     "vol": 1103644,
      "high": 8.31,
      "low": 6.71,
      "mcap": 100321804.0
     },
     {
-     "symbol": "GLAS",
-     "name": "Glass House Brands Inc",
-     "chg": 3.85,
-     "price": 1.62,
-     "vol": 1160339,
-     "high": 1.77,
-     "low": 1.545,
-     "mcap": 146179785.0
+     "symbol": "POAS",
+     "name": "PHAOS TECHNOLOGY HLDGS (CAYMAN",
+     "chg": 3.87,
+     "price": 1.88,
+     "vol": 5005036,
+     "high": 2.04,
+     "low": 1.59,
+     "mcap": 3809709.0
     },
     {
-     "symbol": "MFG",
-     "name": "Mizuho Financial",
-     "chg": 3.74,
-     "price": 8.88,
-     "vol": 7754503,
-     "high": 8.72,
-     "low": 8.56,
-     "mcap": 104155386296.0
+     "symbol": "ETD",
+     "name": "Ethan Allen Interiors Inc",
+     "chg": 3.82,
+     "price": 14.39,
+     "vol": 1162882,
+     "high": 14.17,
+     "low": 13.79,
+     "mcap": 349333205.0
+    },
+    {
+     "symbol": "SUPV",
+     "name": "Grupo Supervielle S.A.",
+     "chg": 3.77,
+     "price": 5.5,
+     "vol": 1053474,
+     "high": 5.39,
+     "low": 4.91,
+     "mcap": 463995034.0
+    },
+    {
+     "symbol": "SCNX",
+     "name": "Scienture Holdings, Inc",
+     "chg": 3.64,
+     "price": 1.71,
+     "vol": 11455354,
+     "high": 1.9,
+     "low": 1.55,
+     "mcap": 2950122.0
+    },
+    {
+     "symbol": "GRAL",
+     "name": "Grail Inc",
+     "chg": 3.55,
+     "price": 90.09,
+     "vol": 3383402,
+     "high": 103.8,
+     "low": 85.85,
+     "mcap": 3911708877.0
+    },
+    {
+     "symbol": "BV",
+     "name": "Brightview Holdings",
+     "chg": 3.5,
+     "price": 9.45,
+     "vol": 1404184,
+     "high": 9.49,
+     "low": 9.01,
+     "mcap": 832656000.0
     }
    ]
   },
   "day": {
    "label": "1 Day",
-   "as_of": "2026-12-15 17:45 ET",
+   "as_of": "2026-12-15 19:46 ET",
    "scanned": 200,
    "rows": [
     {
@@ -365,7 +355,7 @@
      "name": "CL Workshop Group Ltd",
      "chg": 142.06,
      "price": 5.18,
-     "vol": 49817231,
+     "vol": 53064289,
      "high": 9.7,
      "low": 2.25,
      "mcap": 3660203.0
@@ -375,7 +365,7 @@
      "name": "Propanc Bio",
      "chg": 95.8,
      "price": 3.66,
-     "vol": 78080088,
+     "vol": 78276162,
      "high": 6.26,
      "low": 2.43,
      "mcap": 3836584.0
@@ -385,7 +375,7 @@
      "name": "Sportsmans Warehouse",
      "chg": 92.81,
      "price": 2.68,
-     "vol": 19007831,
+     "vol": 19037459,
      "high": 2.855,
      "low": 2.61,
      "mcap": 105128027.0
@@ -395,7 +385,7 @@
      "name": "Youxin Technology Ltd",
      "chg": 64.56,
      "price": 3.9,
-     "vol": 29555373,
+     "vol": 29621949,
      "high": 4.95,
      "low": 1.41,
      "mcap": 39286778.0
@@ -405,7 +395,7 @@
      "name": "SAVERONE 2014 LTD",
      "chg": 60.99,
      "price": 1.05,
-     "vol": 29278483,
+     "vol": 29447171,
      "high": 1.2,
      "low": 0.6451,
      "mcap": 2624825.0
@@ -415,7 +405,7 @@
      "name": "KYNTRA BIO INC",
      "chg": 59.04,
      "price": 2.64,
-     "vol": 7140168,
+     "vol": 7188329,
      "high": 2.9,
      "low": 1.8,
      "mcap": 10691960.0
@@ -425,7 +415,7 @@
      "name": "Auddia Inc",
      "chg": 51.18,
      "price": 1.92,
-     "vol": 67418114,
+     "vol": 67695735,
      "high": 3.47,
      "low": 1.65,
      "mcap": 961920.0
@@ -435,7 +425,7 @@
      "name": "Canaan Inc.",
      "chg": 40.48,
      "price": 1.77,
-     "vol": 2430400,
+     "vol": 2442243,
      "high": 1.86,
      "low": 1.27,
      "mcap": 50625538.0
@@ -445,7 +435,7 @@
      "name": "Beyond Meat",
      "chg": 36.18,
      "price": 10.69,
-     "vol": 5105818,
+     "vol": 5169515,
      "high": 10.7,
      "low": 7.71,
      "mcap": 200498796.0
@@ -455,7 +445,7 @@
      "name": "Agape Atp Corp",
      "chg": 33.62,
      "price": 1.55,
-     "vol": 38980511,
+     "vol": 39216905,
      "high": 1.73,
      "low": 1.23,
      "mcap": 1550970.0
@@ -465,7 +455,7 @@
      "name": "Rent The Runway, Inc.",
      "chg": 26.67,
      "price": 1.14,
-     "vol": 1176507,
+     "vol": 1191394,
      "high": 1.17,
      "low": 0.891,
      "mcap": 38502497.0
@@ -475,7 +465,7 @@
      "name": "Xtend AI Robotics Inc",
      "chg": 20.08,
      "price": 2.87,
-     "vol": 3001510,
+     "vol": 3015173,
      "high": 2.943,
      "low": 2.35,
      "mcap": 752772282.0
@@ -485,7 +475,7 @@
      "name": "Dave & Busters Entmt Inc",
      "chg": 18.63,
      "price": 6.05,
-     "vol": 8249741,
+     "vol": 8256369,
      "high": 6.61,
      "low": 5.12,
      "mcap": 210725396.0
@@ -495,7 +485,7 @@
      "name": "Fate Therapeutic",
      "chg": 18.47,
      "price": 1.12,
-     "vol": 4720685,
+     "vol": 4723858,
      "high": 1.19,
      "low": 0.9039,
      "mcap": 136157005.0
@@ -505,7 +495,7 @@
      "name": "XANADU QUANTUM TECHNOLOGIES",
      "chg": 17.56,
      "price": 3.08,
-     "vol": 17849020,
+     "vol": 17945916,
      "high": 3.22,
      "low": 2.64,
      "mcap": 937531364.0
@@ -515,7 +505,7 @@
      "name": "Kyverna Therapeutics",
      "chg": 16.67,
      "price": 4.62,
-     "vol": 2424075,
+     "vol": 2428243,
      "high": 4.63,
      "low": 3.99,
      "mcap": 292085501.0
@@ -525,7 +515,7 @@
      "name": "Relay Therapeutics, Inc.",
      "chg": 16.5,
      "price": 22.81,
-     "vol": 13254394,
+     "vol": 13258720,
      "high": 23.12,
      "low": 21.39,
      "mcap": 5040085510.0
@@ -535,7 +525,7 @@
      "name": "Yatra Online Inc",
      "chg": 15.24,
      "price": 1.06,
-     "vol": 1152547,
+     "vol": 1156071,
      "high": 1.12,
      "low": 0.9847,
      "mcap": 67908364.0
@@ -545,7 +535,7 @@
      "name": "One Stop Sys Inc",
      "chg": 14.78,
      "price": 5.98,
-     "vol": 1663344,
+     "vol": 1675704,
      "high": 6.2,
      "low": 5.25,
      "mcap": 149723921.0
@@ -555,7 +545,7 @@
      "name": "VERADERMICS INC",
      "chg": 14.31,
      "price": 147.17,
-     "vol": 1337044,
+     "vol": 1337609,
      "high": 149.38,
      "low": 135.29,
      "mcap": 6209907614.0
@@ -565,7 +555,7 @@
      "name": "Seacor Marine Ho",
      "chg": 14.06,
      "price": 9.25,
-     "vol": 3270177,
+     "vol": 3270220,
      "high": 9.37,
      "low": 9.21,
      "mcap": 251147878.0
@@ -575,7 +565,7 @@
      "name": "Kodiak AI, Inc.",
      "chg": 13.33,
      "price": 1.53,
-     "vol": 14361184,
+     "vol": 14417018,
      "high": 1.7,
      "low": 1.41,
      "mcap": 312247912.0
@@ -585,7 +575,7 @@
      "name": "Wolfspeed Inc",
      "chg": 13.08,
      "price": 20.4,
-     "vol": 3492606,
+     "vol": 3504288,
      "high": 20.67,
      "low": 18.31,
      "mcap": 1093070311.0
@@ -595,7 +585,7 @@
      "name": "Keel Infrastructure Corp",
      "chg": 12.61,
      "price": 1.34,
-     "vol": 35963233,
+     "vol": 36026420,
      "high": 1.37,
      "low": 1.21,
      "mcap": 827951000.0
@@ -605,7 +595,7 @@
      "name": "Twenty One Cap",
      "chg": 12.02,
      "price": 4.38,
-     "vol": 2577616,
+     "vol": 2578010,
      "high": 4.4,
      "low": 3.88,
      "mcap": 2463293586.0
@@ -613,5 +603,5 @@
    ]
   }
  },
- "updated": "2026-12-15 17:45 ET"
+ "updated": "2026-12-15 19:46 ET"
 }
