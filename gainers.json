@@ -3,68 +3,258 @@
  "sessions": {
   "pre": {
    "label": "Pre-market",
-   "as_of": "2026-12-17 08:48 ET",
+   "as_of": "2026-12-17 09:38 ET",
    "scanned": 200,
    "rows": [
     {
      "symbol": "WIMI",
      "name": "WiMi Hologram Cloud Inc.",
-     "chg": 268.75,
-     "price": 1.471,
-     "vol": 72297230,
-     "high": 0.445,
-     "low": 0.3375,
-     "mcap": 7335636.0
-    },
-    {
-     "symbol": "XPON",
-     "name": "Expion Energy Inc",
-     "chg": 26.0,
-     "price": 1.26,
-     "vol": 3385156,
-     "high": 1.27,
-     "low": 0.836,
-     "mcap": 1012498.0
-    },
-    {
-     "symbol": "MRNA",
-     "name": "Moderna",
-     "chg": 22.69,
-     "price": 270.94,
-     "vol": 2511439,
-     "high": 221.55,
-     "low": 208.51,
-     "mcap": 89352449909.0
-    },
-    {
-     "symbol": "AMIX",
-     "name": "Autonomix Medical Inc",
-     "chg": 17.71,
-     "price": 1.24,
-     "vol": 4794801,
-     "high": 1.16,
-     "low": 0.977,
-     "mcap": 2137226.0
+     "chg": 260.9,
+     "price": 1.44,
+     "vol": 135573479,
+     "high": 1.58,
+     "low": 1.37,
+     "mcap": 25187523.0
     },
     {
      "symbol": "PPCB",
      "name": "Propanc Bio",
-     "chg": 14.45,
-     "price": 4.155,
-     "vol": 1023007,
-     "high": 4.0,
-     "low": 3.12,
-     "mcap": 3805136.0
+     "chg": 51.52,
+     "price": 5.5,
+     "vol": 3890471,
+     "high": 5.52,
+     "low": 4.68,
+     "mcap": 4905795.0
+    },
+    {
+     "symbol": "OCC",
+     "name": "Optical Cable",
+     "chg": 35.4,
+     "price": 10.9,
+     "vol": 2418547,
+     "high": 12.2,
+     "low": 10.8,
+     "mcap": 102832739.0
+    },
+    {
+     "symbol": "WOLF",
+     "name": "Wolfspeed Inc",
+     "chg": 29.71,
+     "price": 28.07,
+     "vol": 4518119,
+     "high": 28.39,
+     "low": 26.16,
+     "mcap": 1485402180.0
+    },
+    {
+     "symbol": "XPON",
+     "name": "Expion Energy Inc",
+     "chg": 28.0,
+     "price": 1.28,
+     "vol": 9097176,
+     "high": 1.5,
+     "low": 1.24,
+     "mcap": 1422559.0
+    },
+    {
+     "symbol": "MRNA",
+     "name": "Moderna",
+     "chg": 18.83,
+     "price": 262.41,
+     "vol": 9282560,
+     "high": 262.03,
+     "low": 243.54,
+     "mcap": 99285894845.0
+    },
+    {
+     "symbol": "MWYN",
+     "name": "Marwynn Holdings Inc.",
+     "chg": 13.28,
+     "price": 1.45,
+     "vol": 6565871,
+     "high": 1.81,
+     "low": 1.35,
+     "mcap": 43792595.0
+    },
+    {
+     "symbol": "AMIX",
+     "name": "Autonomix Medical Inc",
+     "chg": 11.96,
+     "price": 1.17,
+     "vol": 14576784,
+     "high": 1.2,
+     "low": 1.12,
+     "mcap": 2433575.0
+    },
+    {
+     "symbol": "NVTS",
+     "name": "Navitas Semiconductor Corp",
+     "chg": 9.1,
+     "price": 7.55,
+     "vol": 1761200,
+     "high": 7.71,
+     "low": 7.48,
+     "mcap": 2064427664.0
+    },
+    {
+     "symbol": "APLD",
+     "name": "Applied Digital",
+     "chg": 8.82,
+     "price": 11.97,
+     "vol": 4738363,
+     "high": 12.22,
+     "low": 11.79,
+     "mcap": 3661938504.0
+    },
+    {
+     "symbol": "TEM",
+     "name": "Tempus AI",
+     "chg": 8.69,
+     "price": 63.44,
+     "vol": 1265062,
+     "high": 64.6,
+     "low": 61.95,
+     "mcap": 11504071245.0
+    },
+    {
+     "symbol": "RCAT",
+     "name": "Red Cat Hldgs Inc",
+     "chg": 8.49,
+     "price": 1.98,
+     "vol": 1363330,
+     "high": 2.135,
+     "low": 1.97,
+     "mcap": 317385675.0
     },
     {
      "symbol": "IREN",
      "name": "IREN Ltd",
+     "chg": 8.38,
+     "price": 13.32,
+     "vol": 19215409,
+     "high": 13.71,
+     "low": 13.14,
+     "mcap": 5767441165.0
+    },
+    {
+     "symbol": "BTDR",
+     "name": "Bitdeer Technologies Group",
+     "chg": 7.74,
+     "price": 3.2,
+     "vol": 1230404,
+     "high": 3.33,
+     "low": 3.16,
+     "mcap": 910061918.0
+    },
+    {
+     "symbol": "GLXY",
+     "name": "Galaxy Digital",
+     "chg": 7.65,
+     "price": 9.71,
+     "vol": 1699923,
+     "high": 9.99,
+     "low": 9.67,
+     "mcap": 3845797251.0
+    },
+    {
+     "symbol": "USAR",
+     "name": "USA Rare Earth Inc",
+     "chg": 7.62,
+     "price": 4.8,
+     "vol": 6680103,
+     "high": 5.15,
+     "low": 4.75,
+     "mcap": 2211492925.0
+    },
+    {
+     "symbol": "CLSK",
+     "name": "Cleanspark Inc",
+     "chg": 7.62,
+     "price": 4.8,
+     "vol": 4571095,
+     "high": 5.16,
+     "low": 4.77,
+     "mcap": 1329902248.0
+    },
+    {
+     "symbol": "ASST",
+     "name": "Strive",
+     "chg": 7.48,
+     "price": 8.76,
+     "vol": 1325473,
+     "high": 8.9,
+     "low": 8.55,
+     "mcap": 1125692722.0
+    },
+    {
+     "symbol": "BMNR",
+     "name": "Bitmine Immersion Technologies Inc",
+     "chg": 7.41,
+     "price": 11.45,
+     "vol": 5694524,
+     "high": 11.53,
+     "low": 11.33,
+     "mcap": 7194789976.0
+    },
+    {
+     "symbol": "CRML",
+     "name": "Critical Metals Corp",
+     "chg": 7.37,
+     "price": 2.33,
+     "vol": 1052597,
+     "high": 2.37,
+     "low": 2.295,
+     "mcap": 451560642.0
+    },
+    {
+     "symbol": "ABSI",
+     "name": "Absci Corp",
+     "chg": 7.36,
+     "price": 8.45,
+     "vol": 2004201,
+     "high": 8.88,
+     "low": 8.35,
+     "mcap": 1508934650.0
+    },
+    {
+     "symbol": "WULF",
+     "name": "Terawulf Inc",
      "chg": 7.16,
-     "price": 13.17,
-     "vol": 4235986,
-     "high": 12.73,
-     "low": 11.26,
-     "mcap": 5215352212.0
+     "price": 10.78,
+     "vol": 6780238,
+     "high": 11.07,
+     "low": 10.7,
+     "mcap": 5401387685.0
+    },
+    {
+     "symbol": "NBIS",
+     "name": "Nebius Group",
+     "chg": 6.64,
+     "price": 99.6,
+     "vol": 4939015,
+     "high": 105.28,
+     "low": 99.46,
+     "mcap": 30704959116.0
+    },
+    {
+     "symbol": "KEEL",
+     "name": "Keel Infrastructure Corp",
+     "chg": 6.52,
+     "price": 1.47,
+     "vol": 2748940,
+     "high": 1.51,
+     "low": 1.47,
+     "mcap": 929900190.0
+    },
+    {
+     "symbol": "ARM",
+     "name": "ARM HOLDINGS PLC",
+     "chg": 6.43,
+     "price": 181.77,
+     "vol": 1311146,
+     "high": 190.5,
+     "low": 181.22,
+     "mcap": 203246500000.0
     }
    ]
   },
@@ -503,5 +693,5 @@
    ]
   }
  },
- "updated": "2026-12-17 08:48 ET"
+ "updated": "2026-12-17 09:38 ET"
 }
