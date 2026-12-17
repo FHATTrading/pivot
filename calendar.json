@@ -2,7 +2,7 @@
  "week_start": "2026-12-14",
  "week_end": "2026-12-18",
  "macro_ok": true,
- "earnings_ok": true,
+ "earnings_ok": false,
  "rows": [
   {
    "date": "2026-12-14",
@@ -143,8 +143,8 @@
   "week_start": "2026-12-21",
   "week_end": "2026-12-25",
   "macro_ok": false,
-  "earnings_ok": true,
+  "earnings_ok": false,
   "rows": []
  },
- "updated": "2026-12-15 08:50 ET"
+ "updated": "2026-12-17 14:07 ET"
 }
