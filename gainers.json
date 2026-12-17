@@ -3,188 +3,68 @@
  "sessions": {
   "pre": {
    "label": "Pre-market",
-   "as_of": "2026-12-16 09:40 ET",
+   "as_of": "2026-12-17 08:48 ET",
    "scanned": 200,
    "rows": [
     {
-     "symbol": "LIDR",
-     "name": "Aeye Inc",
-     "chg": 99.59,
-     "price": 1.17,
-     "vol": 123419832,
-     "high": 1.19,
-     "low": 1.07,
-     "mcap": 51900936.0
+     "symbol": "WIMI",
+     "name": "WiMi Hologram Cloud Inc.",
+     "chg": 268.75,
+     "price": 1.471,
+     "vol": 72297230,
+     "high": 0.445,
+     "low": 0.3375,
+     "mcap": 7335636.0
     },
     {
-     "symbol": "HCAI",
-     "name": "Huachen AI Parking Management Technology Holding Co.",
-     "chg": 58.7,
-     "price": 3.92,
-     "vol": 22232240,
-     "high": 4.08,
-     "low": 3.53,
-     "mcap": 2062886.0
+     "symbol": "XPON",
+     "name": "Expion Energy Inc",
+     "chg": 26.0,
+     "price": 1.26,
+     "vol": 3385156,
+     "high": 1.27,
+     "low": 0.836,
+     "mcap": 1012498.0
     },
     {
-     "symbol": "XENE",
-     "name": "Xenon Pharmaceut",
-     "chg": 25.44,
-     "price": 53.1,
-     "vol": 2260404,
-     "high": 55.44,
-     "low": 52.09,
-     "mcap": 5284278723.0
+     "symbol": "MRNA",
+     "name": "Moderna",
+     "chg": 22.69,
+     "price": 270.94,
+     "vol": 2511439,
+     "high": 221.55,
+     "low": 208.51,
+     "mcap": 89352449909.0
     },
     {
-     "symbol": "NXL",
-     "name": "Nexalin Tech",
-     "chg": 24.82,
-     "price": 1.96,
-     "vol": 11689414,
-     "high": 2.2,
-     "low": 1.88,
-     "mcap": 2485485.0
+     "symbol": "AMIX",
+     "name": "Autonomix Medical Inc",
+     "chg": 17.71,
+     "price": 1.24,
+     "vol": 4794801,
+     "high": 1.16,
+     "low": 0.977,
+     "mcap": 2137226.0
     },
     {
-     "symbol": "GDHG",
-     "name": "Golden Heaven Gr",
-     "chg": 22.66,
-     "price": 1.46,
-     "vol": 8200605,
-     "high": 1.51,
-     "low": 1.36,
-     "mcap": 1266989.0
+     "symbol": "PPCB",
+     "name": "Propanc Bio",
+     "chg": 14.45,
+     "price": 4.155,
+     "vol": 1023007,
+     "high": 4.0,
+     "low": 3.12,
+     "mcap": 3805136.0
     },
     {
-     "symbol": "YMAT",
-     "name": "J-Star Holding",
-     "chg": 21.43,
-     "price": 2.21,
-     "vol": 3820881,
-     "high": 2.22,
-     "low": 2.05,
-     "mcap": 1318525.0
-    },
-    {
-     "symbol": "EXK",
-     "name": "Endeavour Sil",
-     "chg": 15.07,
-     "price": 7.71,
-     "vol": 8493284,
-     "high": 7.88,
-     "low": 7.41,
-     "mcap": 2211336488.0
-    },
-    {
-     "symbol": "TGEN",
-     "name": "Tecogen",
-     "chg": 14.46,
-     "price": 1.9,
-     "vol": 3966470,
-     "high": 2.12,
-     "low": 1.75,
-     "mcap": 60526583.0
-    },
-    {
-     "symbol": "ALKS",
-     "name": "Alkermes Plc",
-     "chg": 14.18,
-     "price": 60.96,
-     "vol": 1110070,
-     "high": 63.74,
-     "low": 60.5,
-     "mcap": 10667403919.0
-    },
-    {
-     "symbol": "FRVO",
-     "name": "Fervo Energy Co.",
-     "chg": 9.93,
-     "price": 14.84,
-     "vol": 2205866,
-     "high": 16.24,
-     "low": 14.79,
-     "mcap": 4788158909.0
-    },
-    {
-     "symbol": "CBRS",
-     "name": "CEREBRAS SYSTEMS INC",
-     "chg": 8.72,
-     "price": 118.47,
-     "vol": 2102602,
-     "high": 122.4,
-     "low": 117.92,
-     "mcap": 29558929196.0
-    },
-    {
-     "symbol": "TMC",
-     "name": "Tmc The Metals Company Inc",
-     "chg": 8.51,
-     "price": 2.04,
-     "vol": 2360995,
-     "high": 2.05,
-     "low": 1.91,
-     "mcap": 864931387.0
-    },
-    {
-     "symbol": "SKIL",
-     "name": "Skillsoft Corp",
-     "chg": 8.43,
-     "price": 1.93,
-     "vol": 2908597,
-     "high": 3.11,
-     "low": 2.0,
-     "mcap": 24695959.0
-    },
-    {
-     "symbol": "STM",
-     "name": "Stmicro",
-     "chg": 7.78,
-     "price": 43.07,
-     "vol": 1997076,
-     "high": 43.8,
-     "low": 43.05,
-     "mcap": 38975175827.0
-    },
-    {
-     "symbol": "AMD",
-     "name": "Advanced Micro Devices Inc",
-     "chg": 7.07,
-     "price": 445.19,
-     "vol": 3864866,
-     "high": 445.78,
-     "low": 437.09,
-     "mcap": 719604682248.0
-    },
-    {
-     "symbol": "CRDO",
-     "name": "CREDO TECHNOLOGY GROUP HOLDING",
-     "chg": 6.75,
-     "price": 90.0,
-     "vol": 1073495,
-     "high": 91.9,
-     "low": 89.02,
-     "mcap": 17281114955.0
-    },
-    {
-     "symbol": "MU",
-     "name": "Micron Technology Inc",
-     "chg": 6.37,
-     "price": 790.58,
-     "vol": 6344378,
-     "high": 799.0,
-     "low": 788.56,
-     "mcap": 1016395758679.0
-    },
-    {
-     "symbol": "AXTI",
-     "name": "Axt Inc",
-     "chg": 6.34,
-     "price": 33.69,
-     "vol": 1293526,
-     "high": 34.9,
-     "low": 33.58,
-     "mcap": 2232259651.0
+     "symbol": "IREN",
+     "name": "IREN Ltd",
+     "chg": 7.16,
+     "price": 13.17,
+     "vol": 4235986,
+     "high": 12.73,
+     "low": 11.26,
+     "mcap": 5215352212.0
     }
    ]
   },
@@ -623,5 +503,5 @@
    ]
   }
  },
- "updated": "2026-12-16 19:20 ET"
+ "updated": "2026-12-17 08:48 ET"
 }
