@@ -3,108 +3,88 @@
  "sessions": {
   "pre": {
    "label": "Pre-market",
-   "as_of": "2026-12-18 09:37 ET",
+   "as_of": "2026-12-21 08:51 ET",
    "scanned": 200,
    "rows": [
     {
-     "symbol": "JUNS",
-     "name": "JUPITER NEUROSCIENCES, INC.",
-     "chg": 226.67,
-     "price": 3.27,
-     "vol": 26209097,
-     "high": 3.35,
-     "low": 2.63,
-     "mcap": 3652171.0
+     "symbol": "MYND",
+     "name": "Mynd.ai, Inc.",
+     "chg": 99.97,
+     "price": 1.532,
+     "vol": 32441891,
+     "high": 0.8,
+     "low": 0.7391,
+     "mcap": 4885823.0
     },
     {
-     "symbol": "OMSW",
-     "name": "Ohmyswift Ltd-A",
-     "chg": 104.39,
-     "price": 1.07,
-     "vol": 155369617,
-     "high": 1.09,
-     "low": 0.8899,
-     "mcap": 36211942.0
+     "symbol": "CSBR",
+     "name": "Champions Oncolo",
+     "chg": 77.17,
+     "price": 11.96,
+     "vol": 3444756,
+     "high": 6.77,
+     "low": 5.65,
+     "mcap": 96305895.0
     },
     {
-     "symbol": "TKLF",
-     "name": "Tokyo Lifestyle Co., Ltd",
-     "chg": 68.95,
-     "price": 2.45,
-     "vol": 41737321,
-     "high": 2.48,
-     "low": 2.25,
-     "mcap": 13223678.0
+     "symbol": "CLDI",
+     "name": "Calidi Biotherapeutics Inc",
+     "chg": 47.37,
+     "price": 1.4,
+     "vol": 4501560,
+     "high": 0.993,
+     "low": 0.7801,
+     "mcap": 3276724.0
     },
     {
-     "symbol": "BDRX",
-     "name": "Biodexa Pharmaceuticals plc",
-     "chg": 67.07,
-     "price": 1.64,
-     "vol": 14535744,
-     "high": 2.18,
-     "low": 1.62,
-     "mcap": 1001244.0
+     "symbol": "ATPC",
+     "name": "Agape Atp Corp",
+     "chg": 36.5,
+     "price": 1.652,
+     "vol": 4606297,
+     "high": 1.284,
+     "low": 1.2,
+     "mcap": 1210757.0
     },
     {
-     "symbol": "CNEY",
-     "name": "Cn Energy Group Inc",
-     "chg": 43.86,
-     "price": 3.999,
-     "vol": 1922320,
-     "high": 2.96,
-     "low": 2.46,
-     "mcap": 82235849.0
+     "symbol": "PETS",
+     "name": "Petmed Express Inc",
+     "chg": 17.87,
+     "price": 1.052,
+     "vol": 1478409,
+     "high": 0.8998,
+     "low": 0.855,
+     "mcap": 19834748.0
     },
     {
-     "symbol": "CGTL",
-     "name": "Creative Global Technology Holdings Limited",
-     "chg": 31.51,
-     "price": 1.92,
-     "vol": 7405791,
-     "high": 1.92,
-     "low": 1.81,
-     "mcap": 3215006.0
+     "symbol": "XE",
+     "name": "X-ENERGY INC",
+     "chg": 16.72,
+     "price": 11.1,
+     "vol": 1390379,
+     "high": 9.56,
+     "low": 8.36,
+     "mcap": 3863019687.0
     },
     {
-     "symbol": "SER",
-     "name": "Serina Therapeutics",
-     "chg": 22.24,
-     "price": 1.919,
-     "vol": 7882517,
-     "high": 2.05,
-     "low": 1.79,
-     "mcap": 51677595.0
+     "symbol": "VBIO",
+     "name": "Valion Bio Inc",
+     "chg": 16.67,
+     "price": 1.96,
+     "vol": 3988086,
+     "high": 1.83,
+     "low": 1.6,
+     "mcap": 963648.0
     },
     {
-     "symbol": "MOBX",
-     "name": "Mobix Labs Inc",
-     "chg": 19.47,
-     "price": 1.29,
-     "vol": 6541055,
-     "high": 1.42,
-     "low": 1.28,
-     "mcap": 4695533.0
-    },
-    {
-     "symbol": "YSXT",
-     "name": "YSX Tech. Co, Ltd",
-     "chg": 15.66,
-     "price": 1.06,
-     "vol": 10551929,
-     "high": 1.07,
-     "low": 1.0,
-     "mcap": 32201325.0
-    },
-    {
-     "symbol": "DGXX",
-     "name": "Digi Power X Inc",
-     "chg": 13.73,
-     "price": 2.32,
-     "vol": 4250054,
-     "high": 2.505,
-     "low": 2.29,
-     "mcap": 253481582.0
+     "symbol": "ONDS",
+     "name": "Ondas Holdings Inc.",
+     "chg": 8.33,
+     "price": 5.07,
+     "vol": 2437471,
+     "high": 4.72,
+     "low": 4.21,
+     "mcap": 2791816232.0
     }
    ]
   },
@@ -533,5 +513,5 @@
    ]
   }
  },
- "updated": "2026-12-18 19:19 ET"
+ "updated": "2026-12-21 08:51 ET"
 }
