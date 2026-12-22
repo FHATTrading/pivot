@@ -210,254 +210,204 @@
   },
   "after": {
    "label": "After-hours",
-   "as_of": "2026-12-21 16:41 ET",
+   "as_of": "2026-12-21 19:23 ET",
    "scanned": 200,
    "rows": [
     {
+     "symbol": "VBIO",
+     "name": "Valion Bio Inc",
+     "chg": 27.58,
+     "price": 1.85,
+     "vol": 10650883,
+     "high": 2.107,
+     "low": 1.37,
+     "mcap": 831720.0
+    },
+    {
      "symbol": "PEPG",
      "name": "PepGen Inc",
-     "chg": 23.29,
-     "price": 5.4,
-     "vol": 2187857,
+     "chg": 21.47,
+     "price": 5.32,
+     "vol": 2791909,
      "high": 4.53,
      "low": 4.185,
      "mcap": 412863420.0
     },
     {
-     "symbol": "CLDI",
-     "name": "Calidi Biotherapeutics Inc",
-     "chg": 9.8,
-     "price": 1.12,
-     "vol": 44735599,
-     "high": 1.4,
-     "low": 1.01,
-     "mcap": 3518167.0
-    },
-    {
      "symbol": "BGLC",
      "name": "Bionexus Gene La",
-     "chg": 8.0,
-     "price": 1.35,
-     "vol": 2498547,
+     "chg": 12.02,
+     "price": 1.4,
+     "vol": 2587605,
      "high": 1.45,
      "low": 0.979,
      "mcap": 4366802.0
     },
     {
-     "symbol": "CABO",
-     "name": "Cable One Inc",
-     "chg": 7.94,
-     "price": 3.4,
-     "vol": 1640342,
-     "high": 4.2,
-     "low": 3.13,
-     "mcap": 17893386.0
-    },
-    {
-     "symbol": "CSAI",
-     "name": "Cloudastructure Inc",
-     "chg": 6.66,
-     "price": 1.589,
-     "vol": 24423347,
-     "high": 1.97,
-     "low": 1.01,
-     "mcap": 1802497.0
-    },
-    {
-     "symbol": "PDM",
-     "name": "Piedmont Realty Trust, Inc",
-     "chg": 5.89,
-     "price": 9.89,
-     "vol": 1144114,
-     "high": 9.41,
-     "low": 9.18,
-     "mcap": 1156522464.0
-    },
-    {
-     "symbol": "ALOY",
-     "name": "Realloys Inc.",
-     "chg": 5.32,
-     "price": 3.613,
-     "vol": 1353536,
-     "high": 3.869,
-     "low": 3.405,
-     "mcap": 239985681.0
-    },
-    {
-     "symbol": "TV",
-     "name": "Grupo Televisa",
-     "chg": 5.29,
-     "price": 1.99,
-     "vol": 2015788,
-     "high": 1.911,
-     "low": 1.85,
-     "mcap": 1009146600.0
-    },
-    {
-     "symbol": "LODE",
-     "name": "Comstock",
-     "chg": 3.92,
-     "price": 1.06,
-     "vol": 2817389,
-     "high": 1.12,
-     "low": 1.01,
-     "mcap": 77577839.0
-    },
-    {
-     "symbol": "MYND",
-     "name": "Mynd.ai, Inc.",
-     "chg": 3.87,
-     "price": 1.319,
-     "vol": 99643539,
-     "high": 1.8,
-     "low": 1.13,
-     "mcap": 8057390.0
-    },
-    {
      "symbol": "ALTI",
      "name": "AlTi Global",
-     "chg": 3.07,
-     "price": 2.35,
-     "vol": 2016801,
+     "chg": 9.68,
+     "price": 2.501,
+     "vol": 2078769,
      "high": 2.41,
      "low": 1.75,
      "mcap": 355551024.0
     },
     {
-     "symbol": "BHVN",
-     "name": "Biohaven",
-     "chg": 2.99,
-     "price": 13.78,
-     "vol": 1126128,
-     "high": 13.9,
-     "low": 13.33,
-     "mcap": 2021166489.0
+     "symbol": "CABO",
+     "name": "Cable One Inc",
+     "chg": 8.89,
+     "price": 3.43,
+     "vol": 1652701,
+     "high": 4.2,
+     "low": 3.13,
+     "mcap": 17893386.0
     },
     {
-     "symbol": "DNA",
-     "name": "Ginkgo Bioworks Holdings Inc",
-     "chg": 2.88,
-     "price": 7.85,
-     "vol": 1936948,
-     "high": 8.09,
-     "low": 7.5,
-     "mcap": 494614849.0
-    },
-    {
-     "symbol": "DUOT",
-     "name": "Duos Technologies Group Inc",
-     "chg": 2.87,
-     "price": 2.87,
-     "vol": 1024997,
-     "high": 2.97,
-     "low": 2.71,
-     "mcap": 95650867.0
+     "symbol": "PDM",
+     "name": "Piedmont Realty Trust, Inc",
+     "chg": 8.03,
+     "price": 10.09,
+     "vol": 1144117,
+     "high": 9.41,
+     "low": 9.18,
+     "mcap": 1156522464.0
     },
     {
      "symbol": "VOYG",
      "name": "Voyager Technologies, Inc.",
-     "chg": 2.78,
-     "price": 24.37,
-     "vol": 2090077,
+     "chg": 6.8,
+     "price": 25.32,
+     "vol": 2115628,
      "high": 24.39,
      "low": 23.02,
      "mcap": 1472352708.0
     },
     {
-     "symbol": "NEOV",
-     "name": "Neovolta",
-     "chg": 2.75,
-     "price": 1.418,
-     "vol": 1393748,
-     "high": 1.52,
-     "low": 1.36,
-     "mcap": 95391778.0
+     "symbol": "LODE",
+     "name": "Comstock",
+     "chg": 5.2,
+     "price": 1.073,
+     "vol": 2817794,
+     "high": 1.12,
+     "low": 1.01,
+     "mcap": 77577839.0
     },
     {
-     "symbol": "BKKT",
-     "name": "Bakkt Inc",
-     "chg": 2.63,
-     "price": 1.95,
-     "vol": 2293579,
-     "high": 2.14,
-     "low": 1.89,
-     "mcap": 85740752.0
+     "symbol": "OLMA",
+     "name": "Olema Oncology Inc",
+     "chg": 4.84,
+     "price": 7.8,
+     "vol": 1109521,
+     "high": 7.79,
+     "low": 7.25,
+     "mcap": 651790596.0
     },
     {
-     "symbol": "VIV",
-     "name": "Telefonica",
-     "chg": 2.44,
-     "price": 13.0,
-     "vol": 1023084,
-     "high": 12.7,
-     "low": 12.49,
-     "mcap": 20276122303.0
+     "symbol": "BDRX",
+     "name": "Biodexa Pharmaceuticals plc",
+     "chg": 4.72,
+     "price": 2.44,
+     "vol": 3460384,
+     "high": 2.57,
+     "low": 2.025,
+     "mcap": 1221476.0
     },
     {
-     "symbol": "XXI",
-     "name": "Twenty One Cap",
-     "chg": 2.27,
-     "price": 4.5,
-     "vol": 2044336,
-     "high": 4.66,
-     "low": 4.23,
-     "mcap": 2474541502.0
+     "symbol": "LXRX",
+     "name": "Lexicon Pharmaceuticals Inc",
+     "chg": 4.49,
+     "price": 1.86,
+     "vol": 1471150,
+     "high": 1.88,
+     "low": 1.78,
+     "mcap": 792517536.0
     },
     {
-     "symbol": "GGAL",
-     "name": "Grupo Financiero",
-     "chg": 2.25,
-     "price": 32.97,
-     "vol": 1677508,
-     "high": 32.88,
-     "low": 31.51,
-     "mcap": 5178561993.0
+     "symbol": "BHVN",
+     "name": "Biohaven",
+     "chg": 4.41,
+     "price": 13.97,
+     "vol": 1126443,
+     "high": 13.9,
+     "low": 13.33,
+     "mcap": 2021166489.0
     },
     {
-     "symbol": "FISN",
-     "name": "DEEP FISSION INC",
-     "chg": 2.16,
-     "price": 3.31,
-     "vol": 1032150,
-     "high": 3.73,
-     "low": 2.965,
-     "mcap": 190867065.0
+     "symbol": "DYN",
+     "name": "Dyne Therapeutics, Inc.",
+     "chg": 4.36,
+     "price": 19.4,
+     "vol": 1919900,
+     "high": 19.39,
+     "low": 18.44,
+     "mcap": 3483523642.0
     },
     {
-     "symbol": "ELDN",
-     "name": "Eledon Pharmaceuticals Inc",
-     "chg": 2.15,
-     "price": 1.236,
-     "vol": 6407947,
-     "high": 1.429,
-     "low": 1.2,
-     "mcap": 102196252.0
+     "symbol": "AGLT",
+     "name": "Agility Robotics, Inc",
+     "chg": 4.33,
+     "price": 16.87,
+     "vol": 9267697,
+     "high": 16.25,
+     "low": 14.21,
+     "mcap": 3914593359.0
     },
     {
-     "symbol": "FMC",
-     "name": "Fmc Corp",
-     "chg": 2.1,
-     "price": 3.89,
-     "vol": 6878569,
-     "high": 4.16,
-     "low": 3.78,
-     "mcap": 592677500.0
+     "symbol": "IFRX",
+     "name": "Inflarx",
+     "chg": 3.81,
+     "price": 1.09,
+     "vol": 1545285,
+     "high": 1.196,
+     "low": 1.03,
+     "mcap": 154736632.0
     },
     {
-     "symbol": "ABEV",
-     "name": "Ambev",
-     "chg": 2.1,
-     "price": 2.675,
-     "vol": 19774055,
-     "high": 2.63,
-     "low": 2.563,
-     "mcap": 40391195940.0
+     "symbol": "KGS",
+     "name": "Kodiak Gas Services Inc",
+     "chg": 3.81,
+     "price": 48.53,
+     "vol": 1185703,
+     "high": 46.83,
+     "low": 45.5,
+     "mcap": 4739396956.0
+    },
+    {
+     "symbol": "SLDB",
+     "name": "Solid Bioscience",
+     "chg": 3.64,
+     "price": 7.52,
+     "vol": 1649782,
+     "high": 7.58,
+     "low": 7.23,
+     "mcap": 809734402.0
+    },
+    {
+     "symbol": "TNDM",
+     "name": "Tandem Diabetes",
+     "chg": 3.5,
+     "price": 17.45,
+     "vol": 2329360,
+     "high": 17.32,
+     "low": 15.72,
+     "mcap": 1176724243.0
+    },
+    {
+     "symbol": "NWCL",
+     "name": "Newcleo PLC",
+     "chg": 3.44,
+     "price": 3.155,
+     "vol": 1442748,
+     "high": 3.78,
+     "low": 3.02,
+     "mcap": 858681597.0
     }
    ]
   },
   "day": {
    "label": "1 Day",
-   "as_of": "2026-12-21 16:41 ET",
+   "as_of": "2026-12-21 19:23 ET",
    "scanned": 200,
    "rows": [
     {
@@ -465,7 +415,7 @@
      "name": "Champions Oncolo",
      "chg": 94.07,
      "price": 13.1,
-     "vol": 28909273,
+     "vol": 29111969,
      "high": 18.03,
      "low": 12.16,
      "mcap": 186904774.0
@@ -475,7 +425,7 @@
      "name": "Diginex Limited",
      "chg": 67.19,
      "price": 9.53,
-     "vol": 1593636,
+     "vol": 1643646,
      "high": 13.91,
      "low": 5.81,
      "mcap": 47878853.0
@@ -485,7 +435,7 @@
      "name": "Mynd.ai, Inc.",
      "chg": 64.91,
      "price": 1.27,
-     "vol": 99643539,
+     "vol": 100194567,
      "high": 1.8,
      "low": 1.13,
      "mcap": 8057390.0
@@ -495,7 +445,7 @@
      "name": "Modular Med Inc",
      "chg": 53.42,
      "price": 1.12,
-     "vol": 1422625,
+     "vol": 1513229,
      "high": 1.16,
      "low": 0.76,
      "mcap": 10905338.0
@@ -505,7 +455,7 @@
      "name": "Cloudastructure Inc",
      "chg": 49.12,
      "price": 1.49,
-     "vol": 24423347,
+     "vol": 24720938,
      "high": 1.97,
      "low": 1.01,
      "mcap": 1802497.0
@@ -515,7 +465,7 @@
      "name": "EUDA Health Holdings Ltd",
      "chg": 46.68,
      "price": 5.74,
-     "vol": 1892493,
+     "vol": 1900398,
      "high": 6.85,
      "low": 4.76,
      "mcap": 17172453.0
@@ -525,7 +475,7 @@
      "name": "Xerox Holdings Corp",
      "chg": 42.67,
      "price": 1.07,
-     "vol": 36909990,
+     "vol": 37664732,
      "high": 1.1,
      "low": 0.7501,
      "mcap": 142533365.0
@@ -535,7 +485,7 @@
      "name": "Agape Atp Corp",
      "chg": 42.15,
      "price": 1.72,
-     "vol": 20056691,
+     "vol": 20228961,
      "high": 1.88,
      "low": 1.5,
      "mcap": 1721076.0
@@ -545,7 +495,7 @@
      "name": "Cars.Com",
      "chg": 31.96,
      "price": 16.93,
-     "vol": 11479466,
+     "vol": 11483273,
      "high": 17.12,
      "low": 16.92,
      "mcap": 881645782.0
@@ -555,7 +505,7 @@
      "name": "Jaguar Health Inc",
      "chg": 31.9,
      "price": 7.07,
-     "vol": 3184009,
+     "vol": 3218720,
      "high": 10.73,
      "low": 5.58,
      "mcap": 3774241.0
@@ -565,7 +515,7 @@
      "name": "Sana Biotechnology, Inc.",
      "chg": 31.86,
      "price": 2.98,
-     "vol": 13047170,
+     "vol": 13110068,
      "high": 3.065,
      "low": 2.54,
      "mcap": 892912153.0
@@ -575,7 +525,7 @@
      "name": "Zevia Pbc",
      "chg": 21.88,
      "price": 1.02,
-     "vol": 1321434,
+     "vol": 1323836,
      "high": 1.05,
      "low": 0.862,
      "mcap": 78936979.0
@@ -585,7 +535,7 @@
      "name": "TEN Holdings, Inc.",
      "chg": 21.59,
      "price": 2.14,
-     "vol": 2137807,
+     "vol": 2161992,
      "high": 2.25,
      "low": 1.61,
      "mcap": 36271243.0
@@ -595,7 +545,7 @@
      "name": "Agility Robotics, Inc",
      "chg": 19.87,
      "price": 16.17,
-     "vol": 8857024,
+     "vol": 9267697,
      "high": 16.25,
      "low": 14.21,
      "mcap": 3914593359.0
@@ -605,7 +555,7 @@
      "name": "Professional Dvrsty Ntwork Inc",
      "chg": 19.11,
      "price": 1.06,
-     "vol": 13498383,
+     "vol": 13587155,
      "high": 1.57,
      "low": 0.9014,
      "mcap": 1467361.0
@@ -615,7 +565,7 @@
      "name": "Vuzix",
      "chg": 18.92,
      "price": 1.32,
-     "vol": 2622279,
+     "vol": 2628904,
      "high": 1.345,
      "low": 1.145,
      "mcap": 112407076.0
@@ -625,7 +575,7 @@
      "name": "AlTi Global",
      "chg": 18.75,
      "price": 2.28,
-     "vol": 2016801,
+     "vol": 2078769,
      "high": 2.41,
      "low": 1.75,
      "mcap": 355551024.0
@@ -635,7 +585,7 @@
      "name": "Navient Corporation",
      "chg": 18.13,
      "price": 6.45,
-     "vol": 4010323,
+     "vol": 4012827,
      "high": 6.57,
      "low": 5.77,
      "mcap": 599095511.0
@@ -645,7 +595,7 @@
      "name": "Ast Spacemobile Inc",
      "chg": 16.75,
      "price": 32.83,
-     "vol": 54495401,
+     "vol": 54756685,
      "high": 35.46,
      "low": 31.78,
      "mcap": 12807299776.0
@@ -655,7 +605,7 @@
      "name": "Faeth Therapeutics, Inc",
      "chg": 16.67,
      "price": 7.7,
-     "vol": 1169796,
+     "vol": 1170642,
      "high": 7.8,
      "low": 6.43,
      "mcap": 198998376.0
@@ -665,7 +615,7 @@
      "name": "Nrx Pharmaceuticals Inc",
      "chg": 16.13,
      "price": 2.52,
-     "vol": 1459034,
+     "vol": 1466237,
      "high": 2.745,
      "low": 2.23,
      "mcap": 111706514.0
@@ -675,7 +625,7 @@
      "name": "Lyntris Inc",
      "chg": 15.67,
      "price": 17.49,
-     "vol": 1584785,
+     "vol": 1586966,
      "high": 17.55,
      "low": 15.08,
      "mcap": 2027954726.0
@@ -685,7 +635,7 @@
      "name": "Petmed Express Inc",
      "chg": 15.45,
      "price": 1.03,
-     "vol": 4233627,
+     "vol": 4287433,
      "high": 1.05,
      "low": 0.949,
      "mcap": 22898219.0
@@ -695,7 +645,7 @@
      "name": "AGNT Inc",
      "chg": 15.15,
      "price": 2.66,
-     "vol": 3164827,
+     "vol": 3165123,
      "high": 2.715,
      "low": 2.305,
      "mcap": 438139266.0
@@ -705,7 +655,7 @@
      "name": "Tronox Holdings Plc",
      "chg": 14.79,
      "price": 1.94,
-     "vol": 4684486,
+     "vol": 4719298,
      "high": 1.97,
      "low": 1.765,
      "mcap": 309827044.0
@@ -713,5 +663,5 @@
    ]
   }
  },
- "updated": "2026-12-21 16:41 ET"
+ "updated": "2026-12-21 19:23 ET"
 }
