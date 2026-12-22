@@ -3,68 +3,118 @@
  "sessions": {
   "pre": {
    "label": "Pre-market",
-   "as_of": "2026-12-22 08:50 ET",
+   "as_of": "2026-12-22 09:39 ET",
    "scanned": 200,
    "rows": [
+    {
+     "symbol": "PMAX",
+     "name": "Powell Max Limited",
+     "chg": 86.33,
+     "price": 2.05,
+     "vol": 38901229,
+     "high": 2.54,
+     "low": 1.88,
+     "mcap": 1790933.0
+    },
     {
      "symbol": "VBIO",
      "name": "Valion Bio Inc",
      "chg": 55.86,
      "price": 2.26,
-     "vol": 14174617,
-     "high": 2.107,
-     "low": 1.37,
-     "mcap": 831720.0
-    },
-    {
-     "symbol": "PMAX",
-     "name": "Powell Max Limited",
-     "chg": 52.73,
-     "price": 1.67,
-     "vol": 2282212,
-     "high": 1.17,
-     "low": 0.99,
-     "mcap": 775601.0
+     "vol": 32816385,
+     "high": 2.38,
+     "low": 2.17,
+     "mcap": 1273564.0
     },
     {
      "symbol": "WYY",
      "name": "Widepoint",
-     "chg": 33.26,
-     "price": 11.66,
-     "vol": 1459379,
-     "high": 9.19,
-     "low": 8.67,
-     "mcap": 87654105.0
+     "chg": 36.91,
+     "price": 11.98,
+     "vol": 4940131,
+     "high": 12.26,
+     "low": 11.01,
+     "mcap": 111646285.0
     },
     {
      "symbol": "JDZG",
      "name": "Jiade Limited",
-     "chg": 26.0,
-     "price": 1.26,
-     "vol": 4474001,
-     "high": 1.09,
-     "low": 0.9225,
-     "mcap": 604910.0
+     "chg": 26.99,
+     "price": 1.27,
+     "vol": 10750174,
+     "high": 1.425,
+     "low": 1.24,
+     "mcap": 829331.0
     },
     {
      "symbol": "XRX",
      "name": "Xerox Holdings Corp",
-     "chg": 8.41,
-     "price": 1.16,
-     "vol": 3627250,
-     "high": 1.1,
-     "low": 0.7501,
-     "mcap": 142533365.0
+     "chg": 14.95,
+     "price": 1.23,
+     "vol": 12272623,
+     "high": 1.3,
+     "low": 1.17,
+     "mcap": 167843028.0
+    },
+    {
+     "symbol": "UAMY",
+     "name": "United States Antimony",
+     "chg": 9.17,
+     "price": 2.38,
+     "vol": 1955981,
+     "high": 2.47,
+     "low": 2.34,
+     "mcap": 357196006.0
+    },
+    {
+     "symbol": "FLO",
+     "name": "Flowers Foods Inc",
+     "chg": 8.98,
+     "price": 4.97,
+     "vol": 2131711,
+     "high": 5.12,
+     "low": 4.89,
+     "mcap": 1047682288.0
     },
     {
      "symbol": "EOSE",
      "name": "Eos Energy Enterprises Inc",
-     "chg": 5.76,
-     "price": 1.47,
-     "vol": 1485009,
-     "high": 1.6,
-     "low": 1.38,
-     "mcap": 509245958.0
+     "chg": 7.91,
+     "price": 1.5,
+     "vol": 5451054,
+     "high": 1.5,
+     "low": 1.43,
+     "mcap": 523937154.0
+    },
+    {
+     "symbol": "MP",
+     "name": "Mp Materials Corporation",
+     "chg": 7.37,
+     "price": 38.47,
+     "vol": 3770284,
+     "high": 39.44,
+     "low": 37.56,
+     "mcap": 7027091865.0
+    },
+    {
+     "symbol": "AMRZ",
+     "name": "Amrize Ltd",
+     "chg": 5.07,
+     "price": 45.54,
+     "vol": 1405311,
+     "high": 45.68,
+     "low": 44.95,
+     "mcap": 24037471529.0
+    },
+    {
+     "symbol": "CRML",
+     "name": "Critical Metals Corp",
+     "chg": 3.81,
+     "price": 2.45,
+     "vol": 2053893,
+     "high": 2.46,
+     "low": 2.36,
+     "mcap": 467098212.0
     }
    ]
   },
@@ -523,5 +573,5 @@
    ]
   }
  },
- "updated": "2026-12-22 08:50 ET"
+ "updated": "2026-12-22 09:39 ET"
 }
