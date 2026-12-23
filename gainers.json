@@ -3,118 +3,108 @@
  "sessions": {
   "pre": {
    "label": "Pre-market",
-   "as_of": "2026-12-22 09:39 ET",
+   "as_of": "2026-12-23 08:49 ET",
    "scanned": 200,
    "rows": [
     {
-     "symbol": "PMAX",
-     "name": "Powell Max Limited",
-     "chg": 86.33,
-     "price": 2.05,
-     "vol": 38901229,
-     "high": 2.54,
-     "low": 1.88,
-     "mcap": 1790933.0
+     "symbol": "HTCR",
+     "name": "HEARTCORE ENTERPRISES INC",
+     "chg": 129.74,
+     "price": 2.53,
+     "vol": 13130532,
+     "high": 1.12,
+     "low": 1.1,
+     "mcap": 1711434.0
     },
     {
-     "symbol": "VBIO",
-     "name": "Valion Bio Inc",
-     "chg": 55.86,
-     "price": 2.26,
-     "vol": 32816385,
-     "high": 2.38,
-     "low": 2.17,
-     "mcap": 1273564.0
-    },
-    {
-     "symbol": "WYY",
-     "name": "Widepoint",
-     "chg": 36.91,
-     "price": 11.98,
-     "vol": 4940131,
-     "high": 12.26,
-     "low": 11.01,
-     "mcap": 111646285.0
+     "symbol": "HIHO",
+     "name": "Highway Hldgs Ltd",
+     "chg": 73.26,
+     "price": 1.07,
+     "vol": 47424157,
+     "high": 0.639,
+     "low": 0.5759,
+     "mcap": 2883807.0
     },
     {
      "symbol": "JDZG",
      "name": "Jiade Limited",
-     "chg": 26.99,
-     "price": 1.27,
-     "vol": 10750174,
-     "high": 1.425,
-     "low": 1.24,
-     "mcap": 829331.0
+     "chg": 39.22,
+     "price": 1.49,
+     "vol": 3828614,
+     "high": 1.48,
+     "low": 1.06,
+     "mcap": 647253.0
     },
     {
-     "symbol": "XRX",
-     "name": "Xerox Holdings Corp",
-     "chg": 14.95,
-     "price": 1.23,
-     "vol": 12272623,
-     "high": 1.3,
-     "low": 1.17,
-     "mcap": 167843028.0
+     "symbol": "RETO",
+     "name": "Reto Eco Solutions Inc",
+     "chg": 28.81,
+     "price": 6.106,
+     "vol": 1029297,
+     "high": 6.35,
+     "low": 4.701,
+     "mcap": 327085.0
     },
     {
-     "symbol": "UAMY",
-     "name": "United States Antimony",
-     "chg": 9.17,
-     "price": 2.38,
-     "vol": 1955981,
-     "high": 2.47,
-     "low": 2.34,
-     "mcap": 357196006.0
+     "symbol": "NUAI",
+     "name": "New Era Energy & Digital, Inc.",
+     "chg": 16.64,
+     "price": 5.96,
+     "vol": 2802525,
+     "high": 5.42,
+     "low": 4.81,
+     "mcap": 718309966.0
     },
     {
-     "symbol": "FLO",
-     "name": "Flowers Foods Inc",
-     "chg": 8.98,
-     "price": 4.97,
-     "vol": 2131711,
-     "high": 5.12,
-     "low": 4.89,
-     "mcap": 1047682288.0
-    },
-    {
-     "symbol": "EOSE",
-     "name": "Eos Energy Enterprises Inc",
-     "chg": 7.91,
-     "price": 1.5,
-     "vol": 5451054,
-     "high": 1.5,
-     "low": 1.43,
-     "mcap": 523937154.0
-    },
-    {
-     "symbol": "MP",
-     "name": "Mp Materials Corporation",
-     "chg": 7.37,
-     "price": 38.47,
-     "vol": 3770284,
-     "high": 39.44,
-     "low": 37.56,
-     "mcap": 7027091865.0
-    },
-    {
-     "symbol": "AMRZ",
-     "name": "Amrize Ltd",
-     "chg": 5.07,
-     "price": 45.54,
-     "vol": 1405311,
-     "high": 45.68,
-     "low": 44.95,
-     "mcap": 24037471529.0
+     "symbol": "JUNS",
+     "name": "JUPITER NEUROSCIENCES, INC.",
+     "chg": 14.44,
+     "price": 3.25,
+     "vol": 1656988,
+     "high": 3.82,
+     "low": 2.051,
+     "mcap": 3744599.0
     },
     {
      "symbol": "CRML",
      "name": "Critical Metals Corp",
-     "chg": 3.81,
-     "price": 2.45,
-     "vol": 2053893,
-     "high": 2.46,
-     "low": 2.36,
-     "mcap": 467098212.0
+     "chg": 13.89,
+     "price": 2.87,
+     "vol": 2459875,
+     "high": 2.88,
+     "low": 2.33,
+     "mcap": 489433470.0
+    },
+    {
+     "symbol": "XRX",
+     "name": "Xerox Holdings Corp",
+     "chg": 12.06,
+     "price": 1.402,
+     "vol": 1933393,
+     "high": 1.36,
+     "low": 0.94,
+     "mcap": 166510941.0
+    },
+    {
+     "symbol": "USAR",
+     "name": "USA Rare Earth Inc",
+     "chg": 7.0,
+     "price": 5.98,
+     "vol": 3817630,
+     "high": 5.94,
+     "low": 5.19,
+     "mcap": 2403141289.0
+    },
+    {
+     "symbol": "MP",
+     "name": "Mp Materials Corporation",
+     "chg": 5.87,
+     "price": 43.23,
+     "vol": 1081693,
+     "high": 42.44,
+     "low": 37.56,
+     "mcap": 7278681460.0
     }
    ]
   },
@@ -533,5 +523,5 @@
    ]
   }
  },
- "updated": "2026-12-22 19:20 ET"
+ "updated": "2026-12-23 08:49 ET"
 }
