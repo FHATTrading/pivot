@@ -3,178 +3,68 @@
  "sessions": {
   "pre": {
    "label": "Pre-market",
-   "as_of": "2026-12-23 09:41 ET",
+   "as_of": "2026-12-24 08:49 ET",
    "scanned": 200,
    "rows": [
     {
-     "symbol": "HTCR",
-     "name": "HEARTCORE ENTERPRISES INC",
-     "chg": 124.18,
-     "price": 2.47,
-     "vol": 37441727,
-     "high": 2.65,
-     "low": 2.22,
-     "mcap": 3510010.0
-    },
-    {
-     "symbol": "HIHO",
-     "name": "Highway Hldgs Ltd",
-     "chg": 76.48,
-     "price": 1.1,
-     "vol": 96374940,
-     "high": 1.2,
-     "low": 0.98,
-     "mcap": 5552011.0
-    },
-    {
-     "symbol": "DDC",
-     "name": "DDC ENTERPRISE LTD",
-     "chg": 62.35,
-     "price": 1.06,
-     "vol": 34342380,
-     "high": 1.07,
-     "low": 0.85,
-     "mcap": 9554802.0
-    },
-    {
-     "symbol": "JDZG",
-     "name": "Jiade Limited",
-     "chg": 33.62,
-     "price": 1.43,
-     "vol": 10182777,
-     "high": 1.45,
-     "low": 1.281,
-     "mcap": 804530.0
-    },
-    {
-     "symbol": "RETO",
-     "name": "Reto Eco Solutions Inc",
-     "chg": 31.41,
-     "price": 6.23,
-     "vol": 2976668,
-     "high": 7.1,
-     "low": 6.14,
-     "mcap": 232790.0
-    },
-    {
-     "symbol": "CLRO",
-     "name": "Clearone Inc",
-     "chg": 26.2,
-     "price": 5.01,
-     "vol": 4921889,
-     "high": 6.32,
-     "low": 4.92,
-     "mcap": 20619423.0
+     "symbol": "XIFR",
+     "name": "XPLR Infrastructure LP",
+     "chg": 96.01,
+     "price": 10.8,
+     "vol": 2332049,
+     "high": 5.56,
+     "low": 5.43,
+     "mcap": 519443100.0
     },
     {
      "symbol": "JUNS",
      "name": "JUPITER NEUROSCIENCES, INC.",
-     "chg": 20.42,
-     "price": 3.42,
-     "vol": 4618294,
+     "chg": 49.98,
+     "price": 4.39,
+     "vol": 7689619,
      "high": 3.5,
-     "low": 2.8,
-     "mcap": 3922599.0
+     "low": 2.79,
+     "mcap": 3876451.0
     },
     {
-     "symbol": "NUAI",
-     "name": "New Era Energy & Digital, Inc.",
-     "chg": 17.81,
-     "price": 6.02,
-     "vol": 12424858,
-     "high": 6.45,
-     "low": 5.83,
-     "mcap": 829373900.0
+     "symbol": "EHGO",
+     "name": "Eshallgo International Inc",
+     "chg": 35.62,
+     "price": 3.82,
+     "vol": 6807527,
+     "high": 4.12,
+     "low": 1.526,
+     "mcap": 3317247.0
     },
     {
-     "symbol": "UPC",
-     "name": "Universe Pharmaceuticals Inc",
-     "chg": 17.36,
-     "price": 1.42,
-     "vol": 1904924,
-     "high": 1.49,
-     "low": 1.25,
-     "mcap": 6406097.0
+     "symbol": "CMRC",
+     "name": "Commerce.com, Inc.",
+     "chg": 26.46,
+     "price": 4.11,
+     "vol": 5272841,
+     "high": 3.49,
+     "low": 3.235,
+     "mcap": 270896180.0
     },
     {
-     "symbol": "CRML",
-     "name": "Critical Metals Corp",
-     "chg": 14.29,
-     "price": 2.88,
-     "vol": 11444309,
-     "high": 3.13,
-     "low": 2.81,
-     "mcap": 605965248.0
+     "symbol": "JDZG",
+     "name": "Jiade Limited",
+     "chg": 25.11,
+     "price": 1.87,
+     "vol": 3145100,
+     "high": 1.6,
+     "low": 1.281,
+     "mcap": 931561.0
     },
     {
-     "symbol": "XRX",
-     "name": "Xerox Holdings Corp",
-     "chg": 13.6,
-     "price": 1.42,
-     "vol": 9041948,
-     "high": 1.44,
-     "low": 1.26,
-     "mcap": 170507203.0
-    },
-    {
-     "symbol": "USAR",
-     "name": "USA Rare Earth Inc",
-     "chg": 8.96,
-     "price": 6.08,
-     "vol": 21138537,
-     "high": 6.4,
-     "low": 5.92,
-     "mcap": 2743370970.0
-    },
-    {
-     "symbol": "ALM",
-     "name": "Almonty Industri",
-     "chg": 5.75,
-     "price": 8.83,
-     "vol": 1618563,
-     "high": 9.24,
-     "low": 8.8,
-     "mcap": 2624563163.0
-    },
-    {
-     "symbol": "UUUU",
-     "name": "Energy Fuels",
-     "chg": 5.42,
-     "price": 6.42,
-     "vol": 5746556,
-     "high": 6.69,
-     "low": 6.4,
-     "mcap": 1757133780.0
-    },
-    {
-     "symbol": "MP",
-     "name": "Mp Materials Corporation",
-     "chg": 5.31,
-     "price": 43.0,
-     "vol": 6884317,
-     "high": 44.37,
-     "low": 42.49,
-     "mcap": 7641278523.0
-    },
-    {
-     "symbol": "TMC",
-     "name": "Tmc The Metals Company Inc",
-     "chg": 4.85,
+     "symbol": "CSAI",
+     "name": "Cloudastructure Inc",
+     "chg": 11.36,
      "price": 2.16,
-     "vol": 2303234,
-     "high": 2.39,
-     "low": 2.15,
-     "mcap": 1037035081.0
-    },
-    {
-     "symbol": "AIIO",
-     "name": "Robo.ai Inc",
-     "chg": 4.72,
-     "price": 8.43,
-     "vol": 1876661,
-     "high": 8.86,
-     "low": 8.26,
-     "mcap": 81908784.0
+     "vol": 1683572,
+     "high": 2.36,
+     "low": 1.65,
+     "mcap": 2346876.0
     }
    ]
   },
@@ -533,5 +423,5 @@
    ]
   }
  },
- "updated": "2026-12-23 19:22 ET"
+ "updated": "2026-12-24 08:49 ET"
 }
