@@ -180,174 +180,104 @@
   },
   "after": {
    "label": "After-hours",
-   "as_of": "2026-12-23 16:39 ET",
+   "as_of": "2026-12-23 19:22 ET",
    "scanned": 200,
    "rows": [
     {
      "symbol": "RGP",
      "name": "Resources Connection",
-     "chg": 37.04,
-     "price": 2.768,
-     "vol": 4519911,
+     "chg": 36.14,
+     "price": 2.74,
+     "vol": 7575904,
      "high": 2.1,
      "low": 2.02,
-     "mcap": 70270136.0
+     "mcap": 70096630.0
+    },
+    {
+     "symbol": "SVAQ",
+     "name": "Silicon Valley Acquisition Corp.",
+     "chg": 27.73,
+     "price": 8.89,
+     "vol": 1133153,
+     "high": 7.73,
+     "low": 6.8,
+     "mcap": 204073812.0
     },
     {
      "symbol": "EHGO",
      "name": "Eshallgo International Inc",
-     "chg": 12.17,
-     "price": 3.152,
-     "vol": 63776502,
+     "chg": 23.13,
+     "price": 3.46,
+     "vol": 67409334,
      "high": 4.12,
      "low": 1.526,
      "mcap": 3317247.0
     },
     {
-     "symbol": "TONT",
-     "name": "Graf Global Corp",
-     "chg": 6.36,
-     "price": 11.49,
-     "vol": 3496351,
-     "high": 10.89,
-     "low": 10.8,
-     "mcap": 152924036.0
+     "symbol": "JDZG",
+     "name": "Jiade Limited",
+     "chg": 6.08,
+     "price": 1.57,
+     "vol": 14463993,
+     "high": 1.6,
+     "low": 1.281,
+     "mcap": 931561.0
     },
     {
-     "symbol": "DGXX",
-     "name": "Digi Power X Inc",
-     "chg": 4.1,
-     "price": 2.259,
-     "vol": 1637396,
-     "high": 2.175,
-     "low": 2.06,
-     "mcap": 219523831.0
-    },
-    {
-     "symbol": "GLND",
-     "name": "GREENLAND ENERGY CO",
-     "chg": 4.03,
-     "price": 1.55,
-     "vol": 1420115,
-     "high": 1.63,
-     "low": 1.48,
-     "mcap": 65284946.0
-    },
-    {
-     "symbol": "CYTK",
-     "name": "Cytokinetics Inc",
-     "chg": 3.92,
-     "price": 52.5,
-     "vol": 1591162,
-     "high": 51.07,
-     "low": 49.89,
-     "mcap": 7032033158.0
-    },
-    {
-     "symbol": "RLAY",
-     "name": "Relay Therapeutics, Inc.",
-     "chg": 3.85,
-     "price": 26.95,
-     "vol": 3924607,
-     "high": 26.13,
-     "low": 25.05,
-     "mcap": 5736107841.0
-    },
-    {
-     "symbol": "GLNG",
-     "name": "Golar LNG",
-     "chg": 3.52,
-     "price": 45.6,
-     "vol": 1222032,
-     "high": 44.86,
-     "low": 44.03,
-     "mcap": 4498015500.0
-    },
-    {
-     "symbol": "KDK",
-     "name": "Kodiak AI, Inc.",
-     "chg": 3.05,
+     "symbol": "TMQ",
+     "name": "Trilogy Metals",
+     "chg": 4.64,
      "price": 1.35,
-     "vol": 4598920,
-     "high": 1.385,
-     "low": 1.26,
-     "mcap": 266329101.0
+     "vol": 3369455,
+     "high": 1.44,
+     "low": 1.28,
+     "mcap": 233955959.0
     },
     {
-     "symbol": "ZNTL",
-     "name": "Zentalis Pharmaceuticals, Inc.",
-     "chg": 2.98,
-     "price": 1.308,
-     "vol": 1004512,
-     "high": 1.345,
-     "low": 1.26,
-     "mcap": 124797646.0
+     "symbol": "TRU",
+     "name": "TransUnion",
+     "chg": 4.44,
+     "price": 75.0,
+     "vol": 1158014,
+     "high": 72.36,
+     "low": 71.4,
+     "mcap": 13694167000.0
     },
     {
-     "symbol": "VSTS",
-     "name": "Vestis Corporation",
-     "chg": 2.86,
-     "price": 17.13,
-     "vol": 1463935,
-     "high": 17.06,
-     "low": 16.64,
-     "mcap": 2200591339.0
+     "symbol": "SLDB",
+     "name": "Solid Bioscience",
+     "chg": 3.87,
+     "price": 7.25,
+     "vol": 1637411,
+     "high": 7.12,
+     "low": 6.7,
+     "mcap": 779041506.0
     },
     {
-     "symbol": "RETO",
-     "name": "Reto Eco Solutions Inc",
-     "chg": 2.8,
-     "price": 5.14,
-     "vol": 17795425,
-     "high": 10.2,
-     "low": 4.8,
-     "mcap": 232790.0
+     "symbol": "EBC",
+     "name": "Eastern Bankshares, Inc.",
+     "chg": 3.55,
+     "price": 19.08,
+     "vol": 2338616,
+     "high": 18.5,
+     "low": 18.25,
+     "mcap": 4138551838.0
     },
     {
-     "symbol": "TONX",
-     "name": "TON Strategy",
-     "chg": 2.65,
-     "price": 1.74,
-     "vol": 2025406,
-     "high": 1.91,
-     "low": 1.57,
-     "mcap": 93952769.0
-    },
-    {
-     "symbol": "LAES",
-     "name": "Sealsq Corp",
-     "chg": 2.47,
-     "price": 2.49,
-     "vol": 36309062,
-     "high": 2.71,
-     "low": 2.38,
-     "mcap": 543459630.0
-    },
-    {
-     "symbol": "PACB",
-     "name": "Pacific Biosc",
-     "chg": 2.41,
-     "price": 1.7,
-     "vol": 9124888,
-     "high": 1.69,
-     "low": 1.54,
-     "mcap": 517893738.0
-    },
-    {
-     "symbol": "GEVO",
-     "name": "Gevo Inc",
-     "chg": 2.31,
-     "price": 1.729,
-     "vol": 2519399,
-     "high": 1.738,
-     "low": 1.675,
-     "mcap": 415592083.0
+     "symbol": "IE",
+     "name": "Ivanhoe Electric Inc.",
+     "chg": 3.54,
+     "price": 5.85,
+     "vol": 3478280,
+     "high": 5.83,
+     "low": 5.49,
+     "mcap": 901890691.0
     }
    ]
   },
   "day": {
    "label": "1 Day",
-   "as_of": "2026-12-23 16:39 ET",
+   "as_of": "2026-12-23 19:22 ET",
    "scanned": 200,
    "rows": [
     {
@@ -355,17 +285,17 @@
      "name": "HEARTCORE ENTERPRISES INC",
      "chg": 141.42,
      "price": 2.66,
-     "vol": 63821271,
+     "vol": 64930839,
      "high": 2.84,
      "low": 2.12,
-     "mcap": 4085200.0
+     "mcap": 4131799.0
     },
     {
      "symbol": "EHGO",
      "name": "Eshallgo International Inc",
      "chg": 95.14,
      "price": 2.81,
-     "vol": 63776803,
+     "vol": 67409334,
      "high": 4.12,
      "low": 1.526,
      "mcap": 3317247.0
@@ -375,7 +305,7 @@
      "name": "Jiade Limited",
      "chg": 38.32,
      "price": 1.48,
-     "vol": 13983526,
+     "vol": 14463993,
      "high": 1.6,
      "low": 1.281,
      "mcap": 931561.0
@@ -385,17 +315,17 @@
      "name": "Clearone Inc",
      "chg": 37.03,
      "price": 5.44,
-     "vol": 15072967,
+     "vol": 15121018,
      "high": 6.4,
      "low": 4.92,
-     "mcap": 19700202.0
+     "mcap": 19994235.0
     },
     {
      "symbol": "MDXG",
      "name": "Mimedx Group Inc",
      "chg": 19.86,
      "price": 3.5,
-     "vol": 4914011,
+     "vol": 4922256,
      "high": 3.69,
      "low": 3.265,
      "mcap": 510739568.0
@@ -405,47 +335,47 @@
      "name": "Fermi Inc.",
      "chg": 19.79,
      "price": 2.24,
-     "vol": 37158490,
+     "vol": 37246037,
      "high": 2.24,
      "low": 1.85,
-     "mcap": 1445552766.0
+     "mcap": 1449175705.0
     },
     {
      "symbol": "EVGO",
      "name": "Evgo Inc.",
      "chg": 18.55,
      "price": 1.47,
-     "vol": 5313722,
+     "vol": 5370481,
      "high": 1.49,
      "low": 1.335,
-     "mcap": 461374383.0
+     "mcap": 462949040.0
     },
     {
      "symbol": "ALOY",
      "name": "Realloys Inc.",
      "chg": 18.48,
      "price": 4.68,
-     "vol": 6435242,
+     "vol": 6548812,
      "high": 5.2,
      "low": 4.35,
-     "mcap": 326394520.0
+     "mcap": 327444020.0
     },
     {
      "symbol": "NWCL",
      "name": "Newcleo PLC",
      "chg": 18.35,
      "price": 3.16,
-     "vol": 1161295,
+     "vol": 1161577,
      "high": 3.449,
      "low": 2.69,
-     "mcap": 968571875.0
+     "mcap": 967041746.0
     },
     {
      "symbol": "UP",
      "name": "Wheels Up Experience Inc",
      "chg": 18.35,
      "price": 1.29,
-     "vol": 1524527,
+     "vol": 1531536,
      "high": 1.56,
      "low": 1.09,
      "mcap": 46938768.0
@@ -455,27 +385,27 @@
      "name": "Universe Pharmaceuticals Inc",
      "chg": 18.18,
      "price": 1.43,
-     "vol": 2495033,
+     "vol": 2516771,
      "high": 1.5,
      "low": 1.25,
-     "mcap": 7134633.0
+     "mcap": 7184877.0
     },
     {
      "symbol": "CSAI",
      "name": "Cloudastructure Inc",
      "chg": 14.79,
      "price": 1.94,
-     "vol": 5917067,
+     "vol": 5987771,
      "high": 2.36,
      "low": 1.65,
-     "mcap": 2334778.0
+     "mcap": 2346876.0
     },
     {
      "symbol": "SA",
      "name": "Seabridge",
      "chg": 14.54,
      "price": 24.65,
-     "vol": 2153386,
+     "vol": 2164970,
      "high": 24.94,
      "low": 22.47,
      "mcap": 2664168376.0
@@ -485,27 +415,27 @@
      "name": "SCHMID Group N.V.",
      "chg": 14.47,
      "price": 2.61,
-     "vol": 1691188,
+     "vol": 1693547,
      "high": 2.72,
      "low": 2.23,
-     "mcap": 163608759.0
+     "mcap": 163922788.0
     },
     {
      "symbol": "CRML",
      "name": "Critical Metals Corp",
      "chg": 14.29,
      "price": 2.88,
-     "vol": 79443752,
+     "vol": 81687825,
      "high": 3.58,
      "low": 2.775,
-     "mcap": 557410340.0
+     "mcap": 559352537.0
     },
     {
      "symbol": "LFMD",
      "name": "Lifemd Inc",
      "chg": 12.44,
      "price": 2.17,
-     "vol": 1006817,
+     "vol": 1008224,
      "high": 2.25,
      "low": 1.95,
      "mcap": 104884426.0
@@ -515,17 +445,17 @@
      "name": "Eos Energy Enterprises Inc",
      "chg": 12.21,
      "price": 1.47,
-     "vol": 25263288,
+     "vol": 25418136,
      "high": 1.52,
      "low": 1.305,
-     "mcap": 536723258.0
+     "mcap": 538555078.0
     },
     {
      "symbol": "BRUN",
      "name": "BOOST RUN INC",
      "chg": 12.17,
      "price": 4.7,
-     "vol": 3166014,
+     "vol": 3170283,
      "high": 4.77,
      "low": 3.9,
      "mcap": 395651362.0
@@ -535,17 +465,17 @@
      "name": "New Era Energy & Digital, Inc.",
      "chg": 11.94,
      "price": 5.72,
-     "vol": 41265225,
+     "vol": 41347065,
      "high": 6.45,
      "low": 5.31,
-     "mcap": 805463034.0
+     "mcap": 804057339.0
     },
     {
      "symbol": "DBI",
      "name": "Designer Brands Inc",
      "chg": 11.9,
      "price": 4.23,
-     "vol": 2222193,
+     "vol": 2238033,
      "high": 4.385,
      "low": 3.79,
      "mcap": 216557189.0
@@ -555,7 +485,7 @@
      "name": "Cypherpunk Technologies Inc",
      "chg": 11.9,
      "price": 12.08,
-     "vol": 4087249,
+     "vol": 4124200,
      "high": 12.14,
      "low": 9.86,
      "mcap": 180042240.0
@@ -565,27 +495,27 @@
      "name": "ParaZero Technologies Ltd",
      "chg": 11.57,
      "price": 2.7,
-     "vol": 1449384,
+     "vol": 1459120,
      "high": 2.9,
      "low": 2.09,
-     "mcap": 4060536.0
+     "mcap": 4045553.0
     },
     {
      "symbol": "LX",
      "name": "Lexinfintch Hold",
      "chg": 11.44,
      "price": 1.05,
-     "vol": 2035963,
+     "vol": 2038296,
      "high": 1.11,
      "low": 0.93,
-     "mcap": 172203746.0
+     "mcap": 173027687.0
     },
     {
      "symbol": "ANT",
      "name": "Anthropic PBC",
      "chg": 10.92,
      "price": 152.91,
-     "vol": 150980010,
+     "vol": 154577387,
      "high": 153.07,
      "low": 140.38,
      "mcap": 2024784156195.0
@@ -595,13 +525,13 @@
      "name": "Almonty Industri",
      "chg": 10.3,
      "price": 9.21,
-     "vol": 18878513,
+     "vol": 19166561,
      "high": 9.72,
      "low": 8.8,
-     "mcap": 2621713475.0
+     "mcap": 2624563163.0
     }
    ]
   }
  },
- "updated": "2026-12-23 16:39 ET"
+ "updated": "2026-12-23 19:22 ET"
 }
