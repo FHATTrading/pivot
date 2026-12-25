@@ -1,0 +1,36 @@
+name: Update AI earnings calendar (weekly)
+
+on:
+  schedule:
+    - cron: '23 23 * * 0'   # every Sunday 23:23 UTC (18:23 EST / 19:23 EDT), ready for the week ahead
+  workflow_dispatch:         # "Run workflow" button for a manual refresh
+  push:
+    paths:
+      - scripts/build_ai_earnings.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-earnings
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build ai_earnings.json
+        run: python3 scripts/build_ai_earnings.py --force
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- ai_earnings.json; then echo "No change"; exit 0; fi
+          git config user.name "fhat-calendar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ai_earnings.json
+          git commit -m "Update AI earnings calendar"
+          git pull --rebase -q
+          git push
