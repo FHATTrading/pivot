@@ -115,6 +115,7 @@ td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:
     <a href="https://www.linkedin.com/in/yingshan-han-b00088249/" target="_blank" rel="noopener"><i style="background:#0a66c2">in</i>LinkedIn</a>
     <a href="https://zenodo.org/search?q=creators.name%3A%22Han%2C%20Yingshan%22&amp;sort=newest" target="_blank" rel="noopener"><i style="background:#1f5fa8">Z</i>Zenodo reports</a>
     <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=12798349" target="_blank" rel="noopener"><i style="background:#0f3d6e">SSRN</i>SSRN papers</a>
+    <a href="lrc/"><i style="background:#b4975a">♪</i>Lyric Tap Timer</a>
   </nav>
   <div class="grid">
     <div class="card ladder">
@@ -164,12 +165,15 @@ td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:
       <p class="cal-kick">FHAT · AI earnings ahead, with weights</p>
       <h2 id="aiTitle">AI earnings that can move SOXL <span id="aiRange"></span></h2>
       <p class="cal-meta" id="aiMeta">Loading AI earnings dates…</p>
+      <div class="cal-chips" role="group" aria-label="Week">
+        <button type="button" class="chip" id="aiPrev" aria-label="Previous week">&#9664; Prev</button><button type="button" class="chip" data-a="this" aria-pressed="false">This Week</button><button type="button" class="chip" data-a="next" aria-pressed="false">Next Week</button><button type="button" class="chip" id="aiNext" aria-label="Following week">Next &#9654;</button><button type="button" class="chip" data-a="all" aria-pressed="false">All 13 weeks</button>
+      </div>
       <div class="cal-act"><button type="button" id="aiImg">Copy image</button><button type="button" class="ghost" id="aiCopy">Copy table</button><button type="button" class="ghost" id="aiShow">Show saveable image</button></div>
       <div id="aiMsg" role="status" style="font-size:14px;font-weight:700;min-height:20px;color:#166534;margin-top:6px"></div>
       <img id="aiSnap" alt="AI earnings calendar image (right-click or long-press to save)" style="display:none;max-width:100%;margin-top:10px;border:1px solid #d9dde3">
     </div>
     <div class="cal-scroll"><table id="aiTb"><thead><tr><th>Date</th><th>Time (ET)</th><th>Company</th><th>EPS est. / Status</th><th>Weight</th><th class="y">Why it matters for SOXL</th></tr></thead><tbody></tbody></table></div>
-    <div class="cal-foot"><b>Weight:</b> ★★★★★ can set the week's direction for chips · ★★★★ can move a single day sharply · ★★★ shapes the open or intraday rhythm · ★★ minor. Weights are rule-based by company tier, not statistics. <b>Est.</b> = date not yet announced, estimated from the same quarter last year (same weekday); it is replaced by the confirmed date once published. Weeks without AI earnings are not shown. <b>Sources:</b> Nasdaq earnings calendar and earnings history. Updated automatically.</div>
+    <div class="cal-foot"><b>Weight:</b> ★★★★★ can set the week's direction for chips · ★★★★ can move a single day sharply · ★★★ shapes the open or intraday rhythm · ★★ minor. Weights are rule-based by company tier, not statistics. <b>Est.</b> = date not yet announced, estimated from the same quarter last year (same weekday); it is replaced by the confirmed date once published. One week is shown at a time; use the arrows or All 13 weeks. Copy image and Copy table copy the week shown. <b>Sources:</b> Nasdaq earnings calendar and earnings history. Updated automatically.</div>
   </section>
   <section class="card cal" id="gain" aria-labelledby="gainTitle">
     <div class="cal-hd">
@@ -194,6 +198,7 @@ td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:
     <a href="https://www.linkedin.com/in/yingshan-han-b00088249/" target="_blank" rel="noopener"><i style="background:#0a66c2">in</i>LinkedIn</a>
     <a href="https://zenodo.org/search?q=creators.name%3A%22Han%2C%20Yingshan%22&amp;sort=newest" target="_blank" rel="noopener"><i style="background:#1f5fa8">Z</i>Zenodo reports</a>
     <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=12798349" target="_blank" rel="noopener"><i style="background:#0f3d6e">SSRN</i>SSRN papers</a>
+    <a href="lrc/"><i style="background:#b4975a">♪</i>Lyric Tap Timer</a>
   </nav>
   <p class="note" style="text-align:center;margin-top:24px">For reference only; not investment advice. © FHAT Project</p>
   <p class="note" id="gcStats" style="text-align:center;margin-top:6px;display:none"></p>
@@ -293,7 +298,7 @@ $('showImg').addEventListener('click',()=>{const s=$('snap');s.style.display=s.s
   function render(){
     const d=DATA;if(!d)return;
     const days=range(RANGE);
-    document.querySelectorAll('.cal-chips .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===RANGE?'true':'false'));
+    document.querySelectorAll('#week .cal-chips .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===RANGE?'true':'false'));
     document.getElementById('calCustom').classList.toggle('on',RANGE==='custom');
     rng.textContent=days.length===1?'('+days[0]+' '+dow(days[0])+')':'('+days[0]+' to '+md(days[days.length-1])+')';
     let html='',miss=false;CAL={rows:d.rows,days,cov:d.cov};
@@ -316,7 +321,7 @@ $('showImg').addEventListener('click',()=>{const s=$('snap');s.style.display=s.s
     if(!wk)return 'Outside the calendar data (last week to next week)';
     if(wk.macro_ok===false)return 'US data schedule not published yet';
     return 'No major scheduled release'}
-  document.querySelectorAll('.cal-chips .chip').forEach(b=>b.addEventListener('click',()=>{RANGE=b.dataset.r;
+  document.querySelectorAll('#week .cal-chips .chip').forEach(b=>b.addEventListener('click',()=>{RANGE=b.dataset.r;
     if(RANGE==='custom'&&!document.getElementById('calFrom').value){const w=weekDays(monOf(todayET));document.getElementById('calFrom').value=w[0];document.getElementById('calTo').value=w[4]}
     render()}));
   ['calFrom','calTo'].forEach(id=>document.getElementById(id).addEventListener('change',render));
@@ -386,20 +391,30 @@ $('showImg').addEventListener('click',()=>{const s=$('snap');s.style.display=s.s
   const monday=iso=>{const t=new Date(iso+'T12:00:00Z');t.setUTCDate(t.getUTCDate()-((t.getUTCDay()+6)%7));return t.toISOString().slice(0,10)};
   const nowET=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}));
   const todayET=nowET.getFullYear()+'-'+String(nowET.getMonth()+1).padStart(2,'0')+'-'+String(nowET.getDate()).padStart(2,'0');
-  let AI=null;
+  let AI=null,WK=null;
+  const addD=(iso,n)=>{const t=new Date(iso+'T12:00:00Z');t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10)};
+  const wdT=new Date(todayET+'T12:00:00Z').getUTCDay();
+  const THIS=monday(wdT===6||wdT===0?addD(todayET,2):todayET),NEXT=addD(THIS,7);
   const NAVY='#0f172a',GOLD='#b4975a',BAND=['#ffffff','#eaf0f7'],STAR='#b45309';
-  function flat(){const wk=[];AI.rows.forEach(r=>{const m=monday(r.date);if(!wk.includes(m))wk.push(m)});
-    return AI.rows.map((r,i)=>{const wi=wk.indexOf(monday(r.date)),prev=AI.rows[i-1];const w=Math.max(1,Math.min(5,r.w|0));
+  const ROWS=()=>WK==='all'?AI.rows:AI.rows.filter(r=>monday(r.date)===WK);
+  function flat(){const wk=[];const RS=ROWS();RS.forEach(r=>{const m=monday(r.date);if(!wk.includes(m))wk.push(m)});
+    return RS.map((r,i)=>{const wi=wk.indexOf(monday(r.date)),prev=RS[i-1];const w=Math.max(1,Math.min(5,r.w|0));
       return {r,wi,first:!prev||monday(prev.date)!==monday(r.date),w,est:!!r.est,c:[md(r.date)+' '+dow(r.date),r.time,r.event,r.fp||'—','★'.repeat(w)+'☆'.repeat(5-w)],why:r.why||''}})}
   fetch('ai_earnings.json?v='+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
-    AI=d;rng.textContent='('+d.start+' to '+md(d.end)+')';
+    AI=d;WK=THIS;render()}).catch(()=>{meta.textContent='AI earnings dates are temporarily unavailable.'});
+  function render(){const d=AI;if(!d)return;
+    rng.textContent=WK==='all'?'('+d.start+' to '+md(d.end)+')':'(week of '+WK+' to '+md(addD(WK,4))+')';
+    document.querySelectorAll('#ai .chip[data-a]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.a==='all'&&WK==='all')||(b.dataset.a==='this'&&WK===THIS)||(b.dataset.a==='next'&&WK===NEXT)?'true':'false'));
     meta.textContent='Data as of '+d.updated+(d.ok===false?' · part of the Nasdaq feed was unavailable at last update':'');
     let html='';
     flat().forEach((x,i)=>{const r=x.r;
       const cls=' d'+(x.wi%2)+(x.first&&i?' dfirst':'')+(r.date<todayET?' past':'')+(r.date===todayET?' today':'')+(x.est?' est':'')+(x.w>=4?' hi':'');
       html+=`<tr class="${cls.trim()}"><td>${x.c[0]}</td><td class="t">${esc(r.time)}</td><td class="e">${esc(r.event)}</td><td class="f">${esc(x.c[3])}</td><td class="w" aria-label="${x.w} of 5">${x.c[4]}</td><td class="y">${esc(x.why)}</td></tr>`});
-    tb.innerHTML=html||'<tr class="none"><td>—</td><td class="t">—</td><td class="e">No AI earnings in the next 13 weeks</td><td class="f"></td><td class="w">—</td><td class="y">—</td></tr>';
-  }).catch(()=>{meta.textContent='AI earnings dates are temporarily unavailable.'});
+    tb.innerHTML=html||'<tr class="none"><td>—</td><td class="t">—</td><td class="e">'+(WK==='all'?'No AI earnings in the next 13 weeks':'No AI earnings this week')+'</td><td class="f"></td><td class="w">—</td><td class="y">—</td></tr>';
+    $('aiSnap').style.display='none';amsg('')}
+  document.querySelectorAll('#ai .chip[data-a]').forEach(b=>b.addEventListener('click',()=>{if(!AI)return;WK=b.dataset.a==='all'?'all':b.dataset.a==='next'?NEXT:THIS;render()}));
+  $('aiPrev').addEventListener('click',()=>{if(!AI)return;WK=addD(WK==='all'?THIS:WK,-7);render()});
+  $('aiNext').addEventListener('click',()=>{if(!AI)return;WK=addD(WK==='all'?THIS:WK,7);render()});
   const amsg=(t,bad)=>{const m=$('aiMsg');m.textContent=t;m.style.color=bad?'#b91c1c':'#166534'};
   const HEAD=['Date','Time (ET)','Company','EPS est. / Status','Weight','Why it matters for SOXL'];
   function tableHTML(){
