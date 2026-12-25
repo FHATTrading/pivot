@@ -23,7 +23,9 @@ ET = ZoneInfo('America/New_York')
 CAL_URL = 'https://api.nasdaq.com/api/calendar/earnings?date={}'
 SUR_URL = 'https://api.nasdaq.com/api/company/{}/earnings-surprise'
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36',
-      'Accept': 'application/json, text/plain, */*'}
+      'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'en-US,en;q=0.9',
+      'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'}
+DEAD = {'n': 0}   # consecutive failed requests; after 4 the source is treated as unreachable
 WEEKS = 13
 
 # symbol -> (name, weight, group)
@@ -51,14 +53,16 @@ ETIME = {'time-after-hours': ('After close', 'after-hours move carries into the 
          'time-pre-market': ('Before open', 'pre-market move sets the open.', '07:00')}
 TBA = ('TBA', 'time not confirmed.', '23:00')
 
-def get_json(url, tries=3):
+def get_json(url, tries=2):
+    if DEAD['n'] >= 4: raise RuntimeError('Nasdaq unreachable from this runner; skipped')
     last = None
     for _ in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-                return json.loads(r.read().decode('utf-8'))
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=12) as r:
+                d = json.loads(r.read().decode('utf-8')); DEAD['n'] = 0; return d
         except Exception as e:
             last = e
+    DEAD['n'] += 1
     raise last
 
 def window(today):
@@ -127,7 +131,9 @@ def main():
     today = date.fromisoformat(a.today) if a.today else now.date()
     start, end, days = window(today)
     found, failed = fetch_calendar(days, seed)
-    if len(failed) > len(days) // 2: sys.exit('Nasdaq calendar unavailable; keeping the old ai_earnings.json')
+    if len(failed) > len(days) // 2:
+        print('Nasdaq calendar unavailable; keeping the old ai_earnings.json')
+        return
     rows = []
     for s, (ds, t, eps) in found.items(): rows.append(row(s, ds, t, eps, False))
     # keep confirmed rows from the last build for days that failed this time
