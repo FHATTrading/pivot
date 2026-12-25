@@ -173,7 +173,7 @@ td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:
       <img id="aiSnap" alt="AI earnings calendar image (right-click or long-press to save)" style="display:none;max-width:100%;margin-top:10px;border:1px solid #d9dde3">
     </div>
     <div class="cal-scroll"><table id="aiTb"><thead><tr><th>Date</th><th>Time (ET)</th><th>Company</th><th>EPS est. / Status</th><th>Weight</th><th class="y">Why it matters for SOXL</th></tr></thead><tbody></tbody></table></div>
-    <div class="cal-foot"><b>Weight:</b> ★★★★★ can set the week's direction for chips · ★★★★ can move a single day sharply · ★★★ shapes the open or intraday rhythm · ★★ minor. Weights are rule-based by company tier, not statistics. <b>Est.</b> = date not yet announced, estimated from the same quarter last year (same weekday); it is replaced by the confirmed date once published. One week is shown at a time; use the arrows or All 13 weeks. Copy image and Copy table copy the week shown. <b>Sources:</b> Nasdaq earnings calendar and earnings history. Updated automatically.</div>
+    <div class="cal-foot"><b>Weight:</b> ★★★★★ can set the week's direction for chips · ★★★★ can move a single day sharply · ★★★ shapes the open or intraday rhythm · ★★ minor. Weights are rule-based by company tier, not statistics. <b>Est.</b> = date not yet announced, estimated from the same quarter last year (same weekday); it is replaced by the confirmed date once published. One week is shown at a time; use the arrows or All 13 weeks. Copy image and Copy table copy the week shown. <b>Sources:</b> company investor-relations announcements; unannounced dates estimated from last year. Updated weekly.</div>
   </section>
   <section class="card cal" id="gain" aria-labelledby="gainTitle">
     <div class="cal-hd">
@@ -446,7 +446,7 @@ $('showImg').addEventListener('click',()=>{const s=$('snap');s.style.display=s.s
     x.fillStyle='#d9dde3';x.fillRect(0,y,W,1);
     x.fillStyle='#4b5563';x.font=F(600,15);
     x.fillText('Weights are rule-based by company tier, not statistics. Est. = not yet announced; estimated from the same quarter last year.',24,y+FOOT/2-12);
-    x.fillText(meta.textContent+'  ·  Source: Nasdaq  ·  fhattrading.github.io/pivot',24,y+FOOT/2+12);
+    x.fillText(meta.textContent+'  ·  Source: company IR + estimates  ·  fhattrading.github.io/pivot',24,y+FOOT/2+12);
     x.strokeStyle='#0b0b0b';x.lineWidth=3;x.strokeRect(1.5,1.5,W-3,H-3);
     return cv}
   $('aiCopy').addEventListener('click',async()=>{
