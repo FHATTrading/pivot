@@ -1,88 +1,28 @@
 {
- "start": "2026-11-30",
- "end": "2027-02-26",
- "updated": "2026-11-30 13:58 ET",
- "updated_iso": "2026-11-30T13:58-05:00",
+ "start": "2026-12-21",
+ "end": "2027-03-19",
+ "updated": "2026-12-25 17:42 ET",
+ "updated_iso": "2026-12-25T17:42-05:00",
  "ok": true,
  "rows": [
   {
-   "date": "2026-12-01",
-   "time": "After close",
-   "event": "Marvell (MRVL) earnings",
-   "sym": "MRVL",
-   "fp": "EPS est. $0.79",
-   "w": 4,
-   "why": "Direct read on AI chip demand; can move the whole chip sector; after-hours move carries into the next open.",
-   "est": false
-  },
-  {
-   "date": "2026-12-02",
-   "time": "After close",
-   "event": "Salesforce (CRM) earnings",
-   "sym": "CRM",
-   "fp": "EPS est. $2.41",
-   "w": 3,
-   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals; after-hours move carries into the next open.",
-   "est": false
-  },
-  {
-   "date": "2026-12-02",
-   "time": "After close",
-   "event": "Snowflake (SNOW) earnings",
-   "sym": "SNOW",
-   "fp": "EPS est. ($0.32)",
-   "w": 2,
-   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals; after-hours move carries into the next open.",
-   "est": false
-  },
-  {
-   "date": "2026-12-09",
-   "time": "After close",
-   "event": "Broadcom (AVGO) earnings",
-   "sym": "AVGO",
-   "fp": "EPS est. $3.45",
-   "w": 4,
-   "why": "Direct read on AI chip demand; can move the whole chip sector; after-hours move carries into the next open.",
-   "est": false
-  },
-  {
-   "date": "2026-12-09",
-   "time": "After close",
-   "event": "Adobe (ADBE) earnings",
-   "sym": "ADBE",
-   "fp": "EPS est. $5.11",
-   "w": 2,
-   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals; after-hours move carries into the next open.",
-   "est": false
-  },
-  {
-   "date": "2026-12-14",
-   "time": "After close",
-   "event": "Oracle (ORCL) earnings",
-   "sym": "ORCL",
-   "fp": "EPS est. $1.56",
-   "w": 3,
-   "why": "AI capex guidance sets the demand outlook for GPUs, custom chips and memory; can move the whole chip sector; after-hours move carries into the next open.",
-   "est": false
-  },
-  {
-   "date": "2026-12-17",
-   "time": "After close",
-   "event": "Micron (MU) earnings",
-   "sym": "MU",
-   "fp": "EPS est. $37.95",
-   "w": 4,
-   "why": "Direct read on AI chip demand; can move the whole chip sector; after-hours move carries into the next open.",
-   "est": false
-  },
-  {
-   "date": "2027-01-21",
-   "time": "TBA",
+   "date": "2027-01-14",
+   "time": "Est.",
    "event": "TSMC (TSM) earnings",
    "sym": "TSM",
-   "fp": "EPS est. $5.17",
+   "fp": "Not yet announced; last year 01-15",
    "w": 4,
-   "why": "Direct read on AI chip demand; can move the whole chip sector; time not confirmed.",
+   "why": "Direct read on AI chip demand; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-01-27",
+   "time": "Before open",
+   "event": "ASML (ASML) earnings",
+   "sym": "ASML",
+   "fp": "Date confirmed by ASML",
+   "w": 4,
+   "why": "Direct read on AI chip demand; can move the whole chip sector; pre-market move sets the open.",
    "est": false
   },
   {
@@ -103,16 +43,6 @@
    "fp": "Not yet announced; last year 01-28",
    "w": 5,
    "why": "AI capex guidance sets the demand outlook for GPUs, custom chips and memory; can move the whole chip sector. Date estimated from last year.",
-   "est": true
-  },
-  {
-   "date": "2027-01-27",
-   "time": "Est.",
-   "event": "ASML (ASML) earnings",
-   "sym": "ASML",
-   "fp": "Not yet announced; last year 01-28",
-   "w": 4,
-   "why": "Direct read on AI chip demand; can move the whole chip sector. Date estimated from last year.",
    "est": true
   },
   {
@@ -256,6 +186,26 @@
    "est": true
   },
   {
+   "date": "2027-02-24",
+   "time": "Est.",
+   "event": "Salesforce (CRM) earnings",
+   "sym": "CRM",
+   "fp": "Not yet announced; last year 02-25",
+   "w": 3,
+   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-02-24",
+   "time": "Est.",
+   "event": "Snowflake (SNOW) earnings",
+   "sym": "SNOW",
+   "fp": "Not yet announced; last year 02-25",
+   "w": 2,
+   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals. Date estimated from last year.",
+   "est": true
+  },
+  {
    "date": "2027-02-25",
    "time": "Est.",
    "event": "Dell (DELL) earnings",
@@ -273,6 +223,56 @@
    "fp": "Not yet announced; last year 02-26",
    "w": 3,
    "why": "AI data-center build-out (networking, servers, power); read-through to chip orders. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-03-03",
+   "time": "Est.",
+   "event": "Broadcom (AVGO) earnings",
+   "sym": "AVGO",
+   "fp": "Not yet announced; last year 03-04",
+   "w": 4,
+   "why": "Direct read on AI chip demand; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-03-04",
+   "time": "Est.",
+   "event": "Marvell (MRVL) earnings",
+   "sym": "MRVL",
+   "fp": "Not yet announced; last year 03-05",
+   "w": 4,
+   "why": "Direct read on AI chip demand; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-03-09",
+   "time": "Est.",
+   "event": "Oracle (ORCL) earnings",
+   "sym": "ORCL",
+   "fp": "Not yet announced; last year 03-10",
+   "w": 3,
+   "why": "AI capex guidance sets the demand outlook for GPUs, custom chips and memory; can move the whole chip sector. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-03-11",
+   "time": "Est.",
+   "event": "Adobe (ADBE) earnings",
+   "sym": "ADBE",
+   "fp": "Not yet announced; last year 03-12",
+   "w": 2,
+   "why": "AI adoption and monetization; moves AI sentiment more than chip fundamentals. Date estimated from last year.",
+   "est": true
+  },
+  {
+   "date": "2027-03-17",
+   "time": "Est.",
+   "event": "Micron (MU) earnings",
+   "sym": "MU",
+   "fp": "Not yet announced; last year 03-18",
+   "w": 4,
+   "why": "Direct read on AI chip demand; can move the whole chip sector. Date estimated from last year.",
    "est": true
   }
  ]
