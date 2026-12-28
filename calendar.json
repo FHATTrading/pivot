@@ -5,6 +5,15 @@
  "earnings_ok": false,
  "rows": [
   {
+   "date": "2026-12-28",
+   "time": "09:30",
+   "event": "President Trump Speaks",
+   "fp": "",
+   "w": 2,
+   "why": "Medium-impact US release.",
+   "src": "ff"
+  },
+  {
    "date": "2026-12-30",
    "time": "14:00",
    "event": "FOMC meeting minutes",
@@ -74,5 +83,5 @@
   "earnings_ok": false,
   "rows": []
  },
- "updated": "2026-12-27 08:24 ET"
+ "updated": "2026-12-28 17:38 ET"
 }
